@@ -1,0 +1,5 @@
+<map id="core::string::is_upper" name="core::string::is_upper">
+<area shape="rect" id="Node000001" title="Checks if a character is uppercase." alt="" coords="212,5,371,31"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1string.html#a5f4ec8c62618a6847fa1af98100c9c7d" title="Converts a character to lowercase." alt="" coords="5,5,164,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,21,164,21,164,15,198,15"/>
+</map>

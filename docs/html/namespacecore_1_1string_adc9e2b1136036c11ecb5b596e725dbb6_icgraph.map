@@ -1,0 +1,5 @@
+<map id="core::string::is_space" name="core::string::is_space">
+<area shape="rect" id="Node000001" title="Checks if a character is a whitespace." alt="" coords="211,5,369,31"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1string.html#a3f5d432f9b3309b0ffb875a1cb88ccf4" title="Checks if a character is punctuation." alt="" coords="5,5,163,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,21,163,21,163,15,197,15"/>
+</map>

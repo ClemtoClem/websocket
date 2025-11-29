@@ -1,0 +1,31 @@
+<map id="core::vector_t::empty" name="core::vector_t::empty">
+<area shape="rect" id="Node000001" title="Checks if the vector is empty." alt="" coords="216,327,377,352"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1string.html#add50d7e3b161868f24893a8cba4e3870" title="Converts a string_t to an address." alt="" coords="11,5,163,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="289,313,277,257,255,185,239,146,219,109,195,74,166,44,149,33,152,29,170,40,199,71,223,106,244,144,260,183,283,256,294,312"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1string.html#a1f1a2ec248f5e1cdb2909d0a21013beb" title="Converts a string_t to a character." alt="" coords="11,55,162,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="287,314,272,267,248,207,213,146,191,118,166,93,148,82,151,78,170,89,195,114,218,143,253,205,277,265,292,312"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1string.html#a37dd29c7175e57a6a0a8ea0ca9f372c2" title="Converts a string_t to a float." alt="" coords="15,104,159,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="283,315,266,277,241,230,208,183,166,143,147,132,149,127,170,139,212,179,246,227,271,274,288,313"/>
+<area shape="rect" id="Node000005" href="$namespacecore_1_1string.html#a73b9d572e48f7972d7ef5f0980360f57" title="Converts a string_t to a f64." alt="" coords="15,153,159,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="279,316,233,254,202,221,167,192,144,181,147,176,169,188,206,217,237,250,283,313"/>
+<area shape="rect" id="Node000006" href="$namespacecore_1_1string.html#aad941d78f7cd8876078e6e3bc13b1185" title="Converts a string_t to a ld." alt="" coords="21,203,153,228"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="271,319,225,280,167,242,140,231,142,226,169,237,228,275,274,315"/>
+<area shape="rect" id="Node000007" href="$namespacecore_1_1string.html#a475986caa4b621d52c304d1f3334a84e" title="Converts a string_t to a 16&#45;bit signed integer." alt="" coords="13,252,160,277"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="252,324,167,291,132,280,134,275,169,286,254,319"/>
+<area shape="rect" id="Node000008" href="$namespacecore_1_1string.html#a60b68549d8770013b179e7c5c483ed4d" title="Converts a string_t to a 32&#45;bit signed integer." alt="" coords="13,301,160,327"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="202,331,160,325,161,320,203,325"/>
+<area shape="rect" id="Node000009" href="$namespacecore_1_1string.html#ace3a2de76ddbf15ed4ff0db3ef936827" title="Converts a string_t to a 64&#45;bit signed integer." alt="" coords="13,351,160,376"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="203,353,161,358,160,352,202,347"/>
+<area shape="rect" id="Node000010" href="$namespacecore_1_1string.html#ace1b72a78c120912cb05b95b806e5678" title="Converts a string_t to an 8&#45;bit signed integer." alt="" coords="17,400,156,425"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="252,359,169,390,130,402,129,397,167,385,250,354"/>
+<area shape="rect" id="Node000011" href="$namespacecore_1_1string.html#a3c0783654cf334967652c6d1ddb5a2b8" title="Converts a string_t to a 16&#45;bit unsigned integer." alt="" coords="13,449,160,475"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="274,363,227,402,169,439,139,452,137,447,167,434,224,397,270,359"/>
+<area shape="rect" id="Node000012" href="$namespacecore_1_1string.html#a2b38997e5b551118d58b385fe04e9f42" title="Converts a string_t to a 32&#45;bit unsigned integer." alt="" coords="13,499,160,524"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="283,365,237,426,205,460,169,488,144,501,141,496,167,484,202,456,233,423,278,362"/>
+<area shape="rect" id="Node000013" href="$namespacecore_1_1string.html#a31e054b182b684a78fe89e1e1c2d6e22" title="Converts a string_t to a 64&#45;bit unsigned integer." alt="" coords="13,548,160,573"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="288,366,271,403,245,450,211,497,170,537,146,550,144,546,166,533,207,493,241,447,266,401,283,363"/>
+<area shape="rect" id="Node000014" href="$namespacecore_1_1string.html#a97015e438ae0de960de9654f720022af" title="Converts a string_t to an 8&#45;bit unsigned integer." alt="" coords="17,597,156,623"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="291,367,277,414,252,473,217,534,195,562,170,587,149,599,146,595,166,583,191,558,213,531,248,470,272,412,286,365"/>
+<area shape="rect" id="Node000015" href="$namespacecore_1_1string.html#a97c835affb5b9b515d5bb31174ee556e" title="Converts a string_t to a wide character." alt="" coords="5,647,168,672"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="294,366,282,422,259,494,243,533,223,570,199,605,170,636,150,649,147,644,166,632,194,602,218,567,238,530,254,492,277,420,289,365"/>
+</map>

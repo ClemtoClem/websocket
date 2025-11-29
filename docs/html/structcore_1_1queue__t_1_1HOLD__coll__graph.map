@@ -1,0 +1,6 @@
+<map id="core::queue_t&lt; V &gt;::HOLD" name="core::queue_t&lt; V &gt;::HOLD">
+<area shape="rect" id="Node000001" title="Structure to hold queue state." alt="" coords="5,137,155,177"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1queue__t_1_1NODE.html" title="Node structure for the queue." alt="" coords="5,5,155,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,59,83,137,77,137,77,59"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="169,14,178,18,181,26,173,35,155,39,154,34,171,31,176,25,174,22,167,19"/>
+</map>

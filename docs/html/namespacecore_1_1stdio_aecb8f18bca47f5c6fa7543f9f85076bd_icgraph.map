@@ -1,0 +1,5 @@
+<map id="core::stdio::set_position" name="core::stdio::set_position">
+<area shape="rect" id="Node000001" title="Sets the cursor position in the terminal." alt="" coords="196,5,373,31"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1stdio.html#aeb2768333fc183b72dbf505126a3cb08" title="Moves the cursor to a specific position in the terminal." alt="" coords="5,5,148,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,21,148,21,148,15,182,15"/>
+</map>

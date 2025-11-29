@@ -1,0 +1,10 @@
+<map id="core::stdio::error" name="core::stdio::error">
+<area shape="rect" id="Node000001" title="Logs an error message with red color." alt="" coords="5,31,135,56"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1stdio.html#ab3883aea11d3ef00175a7d43ca4f6f1a" title="Sets the foreground color for text." alt="" coords="183,5,352,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,32,169,28,169,33,135,38"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1stdio.html#a8529a1f3a74d5182bdb2478ca231c4fd" title="Resets text formatting." alt="" coords="202,55,333,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="135,49,189,55,188,60,135,54"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1stdio.html#a82f155df4bf3c6a996e52b09868aab89" title="Applies text formatting based on the specified format." alt="" coords="400,55,543,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="333,65,386,65,386,70,333,70"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="438,56,431,46,435,36,448,30,471,28,500,32,511,41,507,45,497,37,471,33,450,35,438,40,436,46,442,53"/>
+</map>

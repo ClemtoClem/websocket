@@ -1,0 +1,13 @@
+<map id="core::stdio::reset" name="core::stdio::reset">
+<area shape="rect" id="Node000001" title="Resets text formatting." alt="" coords="205,104,336,129"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1stdio.html#a97e7d2d2233af4ed10759fc444108b48" title="Logs a completion message with green color." alt="" coords="16,5,147,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="241,98,202,70,156,44,128,33,130,28,158,40,204,66,244,93"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1stdio.html#a85366b3d8a69332002e680aef3a60cc4" title="Logs an error message with red color." alt="" coords="17,55,146,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="208,103,131,83,132,78,209,98"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1stdio.html#ad14cf0c0eaeff0b3f3ee36c043635dbf" title="Logs an informational message with cyan color." alt="" coords="20,104,143,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="192,119,143,119,143,114,192,114"/>
+<area shape="rect" id="Node000005" href="$namespacecore_1_1stdio.html#a87818994e7bb26f5ad9aaa6e082ca89b" title="Logs a warning message with yellow color." alt="" coords="16,153,147,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="209,135,132,156,131,151,208,130"/>
+<area shape="rect" id="Node000006" href="$classcore_1_1stdio_1_1ostream__t.html#abfb430c9941331c048da141391f92710" title=" " alt="" coords="5,203,157,243"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="242,140,159,192,132,206,129,201,156,188,239,135"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="core::type::move" name="core::type::move">
+<area shape="rect" id="Node000001" title="Moves a value by removing its reference." alt="" coords="225,104,357,129"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1type.html#a9389f5cb1275d21d12bfcde2359272c0" title="Forwards a value by removing its reference." alt="" coords="19,5,164,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="262,98,222,70,176,44,146,33,148,28,178,40,225,66,265,93"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1pipe__t.html#a165afd5ac58cd0a17ca565c4d62248f6" title="Move assignment operator for pipe_t." alt="" coords="5,55,177,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="225,103,143,83,144,77,227,98"/>
+<area shape="rect" id="Node000004" href="$classcore_1_1ptr__t.html#ac1b9f32adbbf4cb7c3ed394379734714" title="Move assignment operator." alt="" coords="10,104,173,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="211,119,173,119,173,114,211,114"/>
+<area shape="rect" id="Node000005" href="$classcore_1_1pipe__t.html#a6194a49c21fca3d3b833457467727dea" title="Move constructor for pipe_t." alt="" coords="18,153,165,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="227,135,144,156,143,151,225,130"/>
+<area shape="rect" id="Node000006" href="$classcore_1_1ptr__t.html#a2cb4dea56cbc2a764303c13a0e69ba04" title="Move constructor." alt="" coords="28,203,155,228"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="264,140,225,167,178,192,145,205,143,200,176,188,222,162,261,136"/>
+</map>

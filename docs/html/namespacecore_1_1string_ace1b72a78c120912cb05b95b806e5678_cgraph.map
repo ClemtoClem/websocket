@@ -1,0 +1,5 @@
+<map id="core::string::to_s8" name="core::string::to_s8">
+<area shape="rect" id="Node000001" title="Converts a string_t to an 8&#45;bit signed integer." alt="" coords="5,5,144,31"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1vector__t.html#aecca8f97de6930e9504a68a6e9927ef9" title="Checks if the vector is empty." alt="" coords="192,5,353,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,15,178,15,178,21,144,21"/>
+</map>

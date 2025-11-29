@@ -1,0 +1,5 @@
+<map id="core::ptr_t::make" name="core::ptr_t::make">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,137,31"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1mem.html#a790032686ffff0fec6afa2094f44f768" title="Sets the bytes of the block of memory pointed by pointer to the specified value." alt="" coords="185,5,301,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,15,172,15,172,21,138,21"/>
+</map>

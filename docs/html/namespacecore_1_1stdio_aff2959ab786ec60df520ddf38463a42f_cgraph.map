@@ -1,0 +1,6 @@
+<map id="core::stdio::inverse" name="core::stdio::inverse">
+<area shape="rect" id="Node000001" title="Enables inverse text formatting." alt="" coords="5,29,152,55"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1stdio.html#a82f155df4bf3c6a996e52b09868aab89" title="Applies text formatting based on the specified format." alt="" coords="200,29,343,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,39,186,39,186,45,152,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="240,31,233,21,236,11,250,5,271,3,298,6,309,15,305,19,296,11,271,8,251,10,240,15,238,20,244,28"/>
+</map>

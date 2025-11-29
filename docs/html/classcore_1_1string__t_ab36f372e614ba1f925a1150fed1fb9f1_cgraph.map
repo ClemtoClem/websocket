@@ -1,0 +1,5 @@
+<map id="core::string_t::reverse" name="core::string_t::reverse">
+<area shape="rect" id="Node000001" title="Reverses the string." alt="" coords="5,13,169,38"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1vector__t.html#a57178e5b05075e5706a9715ba9e719c1" title="Gets the allocated size of the vector." alt="" coords="217,5,372,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,23,203,23,203,28,170,28"/>
+</map>

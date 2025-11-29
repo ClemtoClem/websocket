@@ -1,0 +1,5 @@
+<map id="core::ptr_t::get" name="core::ptr_t::get">
+<area shape="rect" id="Node000001" title="Gets the raw pointer to the data." alt="" coords="205,13,323,38"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1string__t.html#a91cca73796698ca672ef8d87202963c3" title="Verify length of string." alt="" coords="5,5,157,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,28,158,28,158,23,192,23"/>
+</map>

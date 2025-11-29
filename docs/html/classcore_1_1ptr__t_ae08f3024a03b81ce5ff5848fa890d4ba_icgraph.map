@@ -1,0 +1,10 @@
+<map id="core::ptr_t::count" name="core::ptr_t::count">
+<area shape="rect" id="Node000001" title="Gets the reference count." alt="" coords="409,55,541,80"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1function__t.html#a2399b16f0f3596a884e3ce64f8146c85" title="Gets the reference count." alt="" coords="195,5,361,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="410,54,329,33,330,28,412,49"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1file__t.html#a04c32171d86ade81585cff0ffbaf6428" title=" " alt="" coords="216,55,340,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="395,70,341,70,341,65,395,65"/>
+<area shape="rect" id="Node000004" href="$classcore_1_1file__t.html#ad3492a5a20ff7ffad8ddd0fd8b0675df" title=" " alt="" coords="5,80,147,105"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="412,86,362,94,249,100,147,99,147,94,248,95,361,89,411,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="203,79,147,86,147,81,202,74"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="core::stdio::ostream_t::operator&lt;&lt;" name="core::stdio::ostream_t::operator&lt;&lt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,47,157,87"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1type.html#a58c6231054ebda57e14db71cc03c1833" title=" " alt="" coords="205,5,368,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,47,219,31,220,37,158,52"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1stdio.html#ac69e54780abba78416762c48cb4f97ee" title="Prints a message to stdout." alt="" coords="223,55,350,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="158,65,209,65,209,70,158,70"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1string.html#aea282f06cdaad4b1303536482e8e779b" title=" " alt="" coords="218,105,355,145"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="154,85,205,99,204,104,153,90"/>
+</map>

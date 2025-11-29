@@ -1,0 +1,5 @@
+<map id="core::type::is_void_t&lt; T &gt;" name="core::type::is_void_t&lt; T &gt;">
+<area shape="rect" id="Node000001" title="Checks if a type is void." alt="" coords="16,79,157,119"/>
+<area shape="rect" id="Node000002" href="$structcore_1_1type_1_1false__type.html" title="Represents a false type." alt="" coords="5,5,168,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,44,89,79,84,79,84,44"/>
+</map>

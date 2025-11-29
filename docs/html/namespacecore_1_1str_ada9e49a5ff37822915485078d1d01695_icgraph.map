@@ -1,0 +1,11 @@
+<map id="core::str::len" name="core::str::len">
+<area shape="rect" id="Node000001" title="Calculates the length of a C&#45;style string." alt="" coords="235,80,337,105"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1str.html#ace059ae475c970351324e06d9756f3e9" title="Calculates the length of a string stored in a ptr_t." alt="" coords="45,5,147,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="250,75,186,44,147,32,148,27,188,40,252,71"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1string__t.html#ad43e465b1bf1fcff263726cbd54cffc5" title="Assignment operator." alt="" coords="5,55,187,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="221,87,186,82,187,77,221,81"/>
+<area shape="rect" id="Node000004" href="$classcore_1_1string__t.html#a3f1c3f3cb7f82cd59719d4ebe60a6900" title="Constructor from a C&#45;style string." alt="" coords="14,104,178,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="221,103,178,109,178,104,221,98"/>
+<area shape="rect" id="Node000005" href="$classcore_1_1string__t.html#a91cca73796698ca672ef8d87202963c3" title="Verify length of string." alt="" coords="20,154,172,194"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="250,114,188,143,155,156,153,151,186,138,247,109"/>
+</map>

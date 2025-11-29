@@ -1,0 +1,7 @@
+<map id="core::string::is_alpha" name="core::string::is_alpha">
+<area shape="rect" id="Node000001" title="Checks if a character is alphabetic." alt="" coords="421,5,579,31"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1string.html#a2e53c8606358d3f6bfbee7836dba76fe" title="Checks if a character is alphanumeric." alt="" coords="211,5,373,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="407,21,373,21,373,15,407,15"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1string.html#a3f5d432f9b3309b0ffb875a1cb88ccf4" title="Checks if a character is punctuation." alt="" coords="5,5,163,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="197,21,163,21,163,15,197,15"/>
+</map>

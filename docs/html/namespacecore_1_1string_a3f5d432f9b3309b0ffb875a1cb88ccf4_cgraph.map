@@ -1,0 +1,13 @@
+<map id="core::string::is_punct" name="core::string::is_punct">
+<area shape="rect" id="Node000001" title="Checks if a character is punctuation." alt="" coords="5,79,163,104"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1string.html#a2e53c8606358d3f6bfbee7836dba76fe" title="Checks if a character is alphanumeric." alt="" coords="211,29,373,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,76,224,55,225,61,139,81"/>
+<area shape="rect" id="Node000005" href="$namespacecore_1_1string.html#a3ffa9c90042e14f0c80bbdfffa20884c" title="Checks if a character is printable." alt="" coords="217,79,367,104"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="163,89,203,89,203,94,163,94"/>
+<area shape="rect" id="Node000006" href="$namespacecore_1_1string.html#adc9e2b1136036c11ecb5b596e725dbb6" title="Checks if a character is a whitespace." alt="" coords="213,128,371,153"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="139,101,225,122,224,127,138,107"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1string.html#ad580a64ef167165587524ae584ebfe32" title="Checks if a character is alphabetic." alt="" coords="421,5,579,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="374,30,407,26,408,31,374,35"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1string.html#ae82358ae9e8b4e583fe85940e7640d4e" title="Checks if a character is a digit." alt="" coords="425,55,575,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="374,49,411,54,411,59,374,55"/>
+</map>

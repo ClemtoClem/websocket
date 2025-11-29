@@ -1,0 +1,5 @@
+<map id="core::type::is_lvalue_reference_t&lt; T &amp; &gt;" name="core::type::is_lvalue_reference_t&lt; T &amp; &gt;">
+<area shape="rect" id="Node000001" title="Specialization of is_lvalue_reference_t for lvalue references." alt="" coords="7,79,161,119"/>
+<area shape="rect" id="Node000002" href="$structcore_1_1type_1_1true__type.html" title="Represents a true type." alt="" coords="5,5,163,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,44,87,79,81,79,81,44"/>
+</map>

@@ -1,0 +1,37 @@
+<map id="core::type::false_type" name="core::type::false_type">
+<area shape="rect" id="Node000001" title="Represents a false type." alt="" coords="5,525,168,550"/>
+<area shape="rect" id="Node000002" href="$structcore_1_1type_1_1is__array__t.html" title=" " alt="" coords="230,5,377,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,511,87,425,92,368,103,305,118,239,142,173,173,111,214,55,229,43,232,47,218,59,177,114,146,175,124,240,108,306,98,369,92,426,90,511"/>
+<area shape="rect" id="Node000003" href="$structcore_1_1type_1_1is__character__t.html" title="Checks if a type is a character type." alt="" coords="216,69,391,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="86,511,92,435,110,331,126,275,149,219,177,166,214,119,229,107,233,111,218,123,182,169,153,221,132,276,115,332,97,436,91,511"/>
+<area shape="rect" id="Node000004" href="$structcore_1_1type_1_1is__const__reference__t.html" title="Checks if a type is a const reference." alt="" coords="229,133,377,173"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="88,511,97,446,118,358,134,312,156,266,182,222,214,183,230,171,233,176,218,187,186,225,160,268,139,314,123,360,102,447,93,511"/>
+<area shape="rect" id="Node000005" href="$structcore_1_1type_1_1is__const__t.html" title="Checks if a type is const." alt="" coords="229,197,377,237"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="90,510,103,456,126,386,163,312,186,278,214,247,231,235,234,240,218,251,191,281,167,315,131,388,108,458,95,512"/>
+<area shape="rect" id="Node000006" href="$structcore_1_1type_1_1is__different__t_3_01T_00_01T_01_4.html" title=" " alt="" coords="219,261,387,301"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="94,510,110,467,136,414,170,359,214,311,232,299,235,304,218,315,174,362,140,417,115,469,99,512"/>
+<area shape="rect" id="Node000007" href="$structcore_1_1type_1_1is__floating__point__t.html" title=" " alt="" coords="222,325,385,365"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="100,511,145,444,177,407,214,375,235,363,238,368,218,379,181,411,149,448,104,514"/>
+<area shape="rect" id="Node000008" href="$structcore_1_1type_1_1is__integral__t.html" title=" " alt="" coords="222,389,385,429"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="111,514,157,476,215,439,240,427,242,432,217,444,160,481,114,518"/>
+<area shape="rect" id="Node000009" href="$structcore_1_1type_1_1is__lvalue__reference__t.html" title="Checks if a type is an lvalue reference." alt="" coords="227,453,380,493"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="143,518,234,491,236,496,145,523"/>
+<area shape="rect" id="Node000010" href="$structcore_1_1type_1_1is__member__ptr__t.html" title="Checks if a type is a member pointer." alt="" coords="219,517,387,557"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="182,535,219,535,219,540,182,540"/>
+<area shape="rect" id="Node000011" href="$structcore_1_1type_1_1is__ptr__t.html" title="Checks if a type is a pointer." alt="" coords="238,581,369,621"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="145,552,239,580,237,585,143,557"/>
+<area shape="rect" id="Node000012" href="$structcore_1_1type_1_1is__reference__t.html" title="Checks if a type is a reference." alt="" coords="216,645,391,685"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="114,557,160,594,217,631,242,643,240,648,215,636,157,598,111,561"/>
+<area shape="rect" id="Node000013" href="$structcore_1_1type_1_1is__rvalue__reference__t.html" title="Checks if a type is an rvalue reference." alt="" coords="226,709,381,749"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="104,560,149,627,181,663,218,695,238,707,235,711,214,699,177,667,145,630,100,563"/>
+<area shape="rect" id="Node000014" href="$structcore_1_1type_1_1is__same__t.html" title=" " alt="" coords="229,773,378,813"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="99,563,115,605,140,658,174,712,218,759,235,771,232,775,214,763,170,715,136,661,110,607,94,565"/>
+<area shape="rect" id="Node000015" href="$structcore_1_1type_1_1is__signed__t.html" title="Checks if a type is signed." alt="" coords="225,837,381,877"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="95,563,108,617,131,687,167,760,191,793,218,823,234,835,231,839,214,827,186,797,163,762,126,689,103,618,90,564"/>
+<area shape="rect" id="Node000016" href="$structcore_1_1type_1_1is__unsigned__t.html" title="Checks if a type is unsigned." alt="" coords="217,901,389,941"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="93,563,102,628,123,715,139,761,160,807,186,849,218,887,233,899,230,903,214,891,182,853,156,809,134,763,118,716,97,629,88,564"/>
+<area shape="rect" id="Node000017" href="$structcore_1_1type_1_1is__void__t.html" title="Checks if a type is void." alt="" coords="233,965,374,1005"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="91,564,97,639,115,742,132,798,153,853,182,905,218,951,234,964,231,968,214,955,177,908,149,856,126,800,110,744,92,640,86,564"/>
+<area shape="rect" id="Node000018" href="$structcore_1_1type_1_1is__volatile__t.html" title="Checks if a type is volatile." alt="" coords="222,1029,385,1069"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="90,564,92,649,98,706,108,769,124,835,146,900,177,961,218,1015,232,1027,229,1031,214,1019,173,964,142,902,118,836,103,770,92,707,87,649,84,564"/>
+</map>

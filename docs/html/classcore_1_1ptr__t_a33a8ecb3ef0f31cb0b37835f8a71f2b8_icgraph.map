@@ -1,0 +1,7 @@
+<map id="core::ptr_t::null" name="core::ptr_t::null">
+<area shape="rect" id="Node000001" title="Checks if the pointer is null." alt="" coords="272,31,392,56"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1function__t.html#a514001ec50fae1b1f76a5120e50da79c" title="Checks if the function_t is empty." alt="" coords="28,5,201,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="258,37,201,31,202,25,258,32"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1function__t.html#af5e983c4bf862baded2b60d02530090a" title="Boolean conversion operator." alt="" coords="5,55,224,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="258,54,224,58,224,53,258,49"/>
+</map>

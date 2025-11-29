@@ -1,0 +1,6 @@
+<map id="core::pipe_t::_write" name="core::pipe_t::_write">
+<area shape="rect" id="Node000001" title="Writes raw data to the pipe." alt="" coords="192,5,339,31"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1pipe__t.html#ab1f315b32e2aac1afd4ed5f3a3eb8ecc" title="Writes data to the pipe." alt="" coords="5,5,144,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,30,145,29,145,24,178,24"/>
+<area shape="poly" id="edge2_Node000002_Node000001" title=" " alt="" coords="158,6,192,7,192,12,158,12"/>
+</map>

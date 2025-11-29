@@ -1,0 +1,10 @@
+<map id="core::file_t::read_char" name="core::file_t::read_char">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,168,55"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1file__t.html#a29553d40183491d05bbaebd6cc71b01d" title=" " alt="" coords="216,29,343,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,39,202,39,202,45,168,45"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1file__t.html#af945206de26d0cb382a939353a5c67d3" title=" " alt="" coords="391,29,515,55"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="343,39,377,39,377,45,343,45"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="424,31,418,21,421,11,433,5,453,3,476,6,486,15,483,19,474,11,453,8,435,10,425,15,423,20,429,28"/>
+<area shape="rect" id="Node000004" href="$classcore_1_1file__t.html#afd4e0ac447413e1b0506966cfaf2a5ab" title=" " alt="" coords="563,29,684,55"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="515,39,549,39,549,45,515,45"/>
+</map>

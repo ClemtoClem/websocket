@@ -1,0 +1,8 @@
+<map id="max" name="max">
+<area shape="rect" id="Node000001" title="Returns the maximum of two values." alt="" coords="5,29,56,55"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="13,30,10,21,12,12,19,5,31,3,44,6,51,15,46,18,41,11,31,8,21,10,17,14,15,20,18,28"/>
+<area shape="rect" id="Node000002" href="$coroutine_8hpp.html#ade46c907d4d4387c1ee6eb44a837bfc0" title="Returns the minimum of two values." alt="" coords="104,29,151,55"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="56,47,90,48,90,53,56,53"/>
+<area shape="poly" id="edge3_Node000002_Node000001" title=" " alt="" coords="103,37,70,36,70,30,104,32"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="110,30,107,21,109,12,116,5,127,3,141,6,147,15,143,18,138,11,127,8,118,10,113,14,112,20,115,28"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="core::type::is_ptr_t&lt; T * &gt;" name="core::type::is_ptr_t&lt; T * &gt;">
+<area shape="rect" id="Node000001" title="Specialization of is_ptr for pointer types." alt="" coords="19,79,149,119"/>
+<area shape="rect" id="Node000002" href="$structcore_1_1type_1_1true__type.html" title="Represents a true type." alt="" coords="5,5,163,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,44,87,79,81,79,81,44"/>
+</map>

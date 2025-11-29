@@ -1,0 +1,22 @@
+<map id="core::stdio::format" name="core::stdio::format">
+<area shape="rect" id="Node000001" title="Applies text formatting based on the specified format." alt="" coords="424,80,567,105"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="531,70,521,62,495,59,474,61,462,65,460,71,466,78,462,82,455,72,459,62,472,56,495,53,524,57,535,66"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1stdio.html#ab834ccbeaae82cd6dec04a02dbd807c0" title="Enables bold text formatting." alt="" coords="227,5,354,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="453,77,375,45,340,33,342,28,377,39,455,72"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1stdio.html#aff2959ab786ec60df520ddf38463a42f" title="Enables inverse text formatting." alt="" coords="217,55,364,80"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="410,85,364,79,364,74,411,80"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1stdio.html#a8529a1f3a74d5182bdb2478ca231c4fd" title="Resets text formatting." alt="" coords="225,104,356,129"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="411,105,357,112,356,106,410,100"/>
+<area shape="rect" id="Node000010" href="$namespacecore_1_1stdio.html#a334edf03cbc1273d291708d02d236182" title="Enables underscore text formatting." alt="" coords="205,153,376,179"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="453,113,377,143,338,156,336,151,375,138,451,108"/>
+<area shape="rect" id="Node000005" href="$namespacecore_1_1stdio.html#a97e7d2d2233af4ed10759fc444108b48" title="Logs a completion message with green color." alt="" coords="16,5,147,31"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="219,101,204,94,189,81,179,68,170,56,156,44,133,33,135,28,159,40,174,52,183,65,192,77,207,89,222,97"/>
+<area shape="rect" id="Node000006" href="$namespacecore_1_1stdio.html#a85366b3d8a69332002e680aef3a60cc4" title="Logs an error message with red color." alt="" coords="17,55,146,80"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="222,103,135,83,137,77,224,98"/>
+<area shape="rect" id="Node000007" href="$namespacecore_1_1stdio.html#ad14cf0c0eaeff0b3f3ee36c043635dbf" title="Logs an informational message with cyan color." alt="" coords="20,104,143,129"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="211,119,143,119,143,114,211,114"/>
+<area shape="rect" id="Node000008" href="$namespacecore_1_1stdio.html#a87818994e7bb26f5ad9aaa6e082ca89b" title="Logs a warning message with yellow color." alt="" coords="16,153,147,179"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="224,135,137,156,135,151,222,130"/>
+<area shape="rect" id="Node000009" href="$classcore_1_1stdio_1_1ostream__t.html#abfb430c9941331c048da141391f92710" title=" " alt="" coords="5,203,157,243"/>
+<area shape="poly" id="edge9_Node000004_Node000009" title=" " alt="" coords="218,137,207,143,192,154,183,166,174,179,159,192,136,206,133,201,156,188,170,175,179,163,188,151,204,138,216,132"/>
+</map>

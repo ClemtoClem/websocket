@@ -1,0 +1,9 @@
+<map id="core::stdio::ostream_t::operator&lt;&lt;" name="core::stdio::ostream_t::operator&lt;&lt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,23,157,63"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1string__t.html#a7184ece4441c08619e5664eee9262529" title="Gets the C&#45;style string." alt="" coords="205,5,341,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,31,191,26,192,31,158,36"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1stdio.html#ac69e54780abba78416762c48cb4f97ee" title="Prints a message to stdout." alt="" coords="210,55,337,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="158,50,197,55,196,60,157,55"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1ptr__t.html#a4d411bf2e66bebdeafdd68b3dc57752b" title="Checks if the ptr_t has a value." alt="" coords="389,5,552,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="342,15,376,15,376,21,342,21"/>
+</map>

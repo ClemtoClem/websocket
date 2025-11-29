@@ -1,0 +1,5 @@
+<map id="core::function_t::operator bool" name="core::function_t::operator bool">
+<area shape="rect" id="Node000001" title="Boolean conversion operator." alt="" coords="5,5,224,31"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1ptr__t.html#a33a8ecb3ef0f31cb0b37835f8a71f2b8" title="Checks if the pointer is null." alt="" coords="272,5,392,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,15,258,15,258,21,225,21"/>
+</map>

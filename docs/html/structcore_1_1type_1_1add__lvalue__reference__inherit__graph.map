@@ -1,0 +1,5 @@
+<map id="core::type::add_lvalue_reference&lt; T &gt;" name="core::type::add_lvalue_reference&lt; T &gt;">
+<area shape="rect" id="Node000001" title="Adds lvalue reference qualifier to a type." alt="" coords="35,5,202,45"/>
+<area shape="rect" id="Node000002" href="$structcore_1_1type_1_1add__reference.html" title="Adds reference qualifier to a type." alt="" coords="5,93,232,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,59,121,93,116,93,116,59"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="clamp" name="clamp">
+<area shape="rect" id="Node000001" title="Clamps a value between a minimum and a maximum." alt="" coords="5,55,68,80"/>
+<area shape="rect" id="Node000002" href="$coroutine_8hpp.html#a7e38f853f3323ee20f96273b6dc57c4f" title="Returns the maximum of two values." alt="" coords="116,29,167,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="67,57,102,49,103,54,69,62"/>
+<area shape="rect" id="Node000003" href="$coroutine_8hpp.html#ade46c907d4d4387c1ee6eb44a837bfc0" title="Returns the minimum of two values." alt="" coords="215,29,261,55"/>
+<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="68,67,115,68,166,63,201,54,202,59,167,69,115,73,68,72"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="124,30,121,21,123,12,130,5,141,3,155,6,161,15,157,18,152,11,141,8,132,10,127,14,126,20,129,28"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="167,47,201,48,200,53,167,53"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="214,37,180,36,180,30,214,32"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="221,30,217,21,219,12,226,5,238,3,252,6,258,15,254,18,249,11,238,8,229,10,224,14,223,20,226,28"/>
+</map>
