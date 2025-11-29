@@ -21,8 +21,10 @@ inline optional_t<Value> map_t<Key, Value>::get(u64 index) {
 template <typename Key, typename Value>
 inline optional_t<Value> map_t<Key, Value>::at(const Key& key) {
     for (u64 i = 0; i < obj->queue_.size(); ++i) {
-        if (obj->queue_[i].first == key) {
-            return optional_t<Value>(obj->queue_[i].second);
+        if (obj->queue_[i].has_value()) {
+            if (obj->queue_[i].value().first == key) {
+                return optional_t<Value>(obj->queue_[i].value().second);
+            }
         }
     }
     return optional_t<Value>(); // Return an empty optional
@@ -36,8 +38,10 @@ inline optional_t<Value> map_t<Key, Value>::operator[](const Key &key) {
 template <typename Key, typename Value>
 inline bool map_t<Key, Value>::contains(const Key& key) const {
     for (u64 i = 0; i < obj->queue_.size(); ++i) {
-        if (obj->queue_[i].first == key) {
-            return true;
+        if (obj->queue_[i].has_value()) {
+            if (obj->queue_[i].value().first == key) {
+                return true;
+            }
         }
     }
     return false;
@@ -46,9 +50,11 @@ inline bool map_t<Key, Value>::contains(const Key& key) const {
 template <typename Key, typename Value>
 inline bool map_t<Key, Value>::remove(const Key& key) {
     for (u64 i = 0; i < obj->queue_.size(); ++i) {
-        if (obj->queue_[i].first == key) {
-            obj->queue_.remove(i); // Remove the element at index i
-            return true;
+        if (obj->queue_[i].has_value()) {
+            if (obj->queue_[i].value().first == key) {
+                obj->queue_.remove(i); // Remove the element at index i
+                return true;
+            }
         }
     }
     return false;

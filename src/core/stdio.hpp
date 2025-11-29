@@ -5,7 +5,7 @@
 
 #include "coroutine.hpp"
 #include "string.hpp"
-#include "type.hpp"
+#include "types.hpp"
 #include "utf.hpp"
 #include <stdio.h>
 #include <string.h>

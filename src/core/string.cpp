@@ -153,7 +153,7 @@ string_t string_t::reverse() const noexcept {
     return reversed;
 }
 
-string_t string_t::replace(function_t<bool,char> func, const char& targ) const noexcept {
+string_t string_t::replace(function_t<bool(char)> func, const char& targ) const noexcept {
     string_t result(*this);
     for (u64 i = 0; i < result.size(); ++i) {
         if (func(result[i])) {
@@ -163,7 +163,7 @@ string_t string_t::replace(function_t<bool,char> func, const char& targ) const n
     return result;
 }
 
-string_t string_t::sort(function_t<bool,char,char> func) const noexcept {
+string_t string_t::sort(function_t<bool(char,char)> func) const noexcept {
     string_t sorted(*this);
     for (u64 i = 0; i < sorted.size(); ++i) {
         for (u64 j = i + 1; j < sorted.size(); ++j) {

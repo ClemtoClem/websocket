@@ -1,6 +1,10 @@
-#ifndef HTTP_PARSER_HPP
-#define HTTP_PARSER_HPP
+#ifndef CORE_NET_HTTP_PARSER_HPP
+#define CORE_NET_HTTP_PARSER_HPP
+
+/* ========================================================================= */
 
 
 
-#endif /* HTTP_PARSER_HPP */
+/* ========================================================================= */
+
+#endif /* CORE_NET_HTTP_PARSER_HPP */

@@ -190,14 +190,14 @@ public:
      * @param targ The replacement character.
      * @return The modified string_t.
      */
-    string_t replace(function_t<bool,char> func, const char& targ) const noexcept;
+    string_t replace(function_t<bool(char)> func, const char& targ) const noexcept;
 
     /**
      * @brief Sorts the string using a comparison function.
      * @param func The comparison function.
      * @return The sorted string_t.
      */
-    string_t sort(function_t<bool,char,char> func) const noexcept;
+    string_t sort(function_t<bool(char, char)> func) const noexcept;
 
     /* --------------------------------------------------------------------- */
 

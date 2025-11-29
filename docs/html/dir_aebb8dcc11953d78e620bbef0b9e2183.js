@@ -31,7 +31,7 @@ var dir_aebb8dcc11953d78e620bbef0b9e2183 =
     [ "string.hpp", "string_8hpp.html", "string_8hpp" ],
     [ "string.inl", "string_8inl.html", "string_8inl" ],
     [ "thread.hpp", "thread_8hpp.html", "thread_8hpp" ],
-    [ "type.hpp", "type_8hpp.html", "type_8hpp" ],
+    [ "types.hpp", "type_8hpp.html", "type_8hpp" ],
     [ "utf.cpp", "utf_8cpp.html", "utf_8cpp" ],
     [ "utf.hpp", "utf_8hpp.html", "utf_8hpp" ],
     [ "vector.hpp", "vector_8hpp.html", "vector_8hpp" ],

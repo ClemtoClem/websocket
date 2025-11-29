@@ -141,7 +141,7 @@ TEST(atomic, {
     EXPECT_EQ((a.load() & 0x10), 0x10);
 
     a ^= 0xF;
-    EXPECT_EQ(a.load(), ((50 & 0x3F | 0x10) ^ 0xF));
+    EXPECT_EQ(a.load(), (((50 & 0x3F) | 0x10) ^ 0xF));
 })
 
 TEST(thread_pipe_semaphore, {

@@ -1,10 +1,14 @@
-#ifndef FUNCTION_HPP
-#define FUNCTION_HPP
+#ifndef CORE_FUNCTION_HPP
+#define CORE_FUNCTION_HPP
 
 #include "coroutine.hpp"
 #include "ptr.hpp"
 
 namespace core {
+
+// Définition principale (pour une signature de fonction)
+template<typename Signature>
+class function_t;
 
 /**
  * @class function_t
@@ -15,7 +19,8 @@ namespace core {
  * @tparam V The return type of the function.
  * @tparam T The types of the function arguments.
  */
-template<class V, class... T > class function_t {
+template<typename V, typename... T>
+class function_t<V(T...)> {
 public:
 
     /**
@@ -144,4 +149,4 @@ private:
 
 }
 
-#endif /* FUNCTION_HPP */
+#endif /* CORE_FUNCTION_HPP */

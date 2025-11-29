@@ -1,5 +1,5 @@
-#ifndef MEMORY_HPP
-#define MEMORY_HPP
+#ifndef CORE_MEMORY_HPP
+#define CORE_MEMORY_HPP
 
 /* ========================================================================= */
 
@@ -579,4 +579,4 @@ ld to_ld(const ptr_t<char> &str) noexcept;
 
 /* ========================================================================= */
 
-#endif // MEMORY_HPP
+#endif // CORE_MEMORY_HPP

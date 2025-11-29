@@ -75,7 +75,7 @@ public:
     }
 
 private:
-    function_t<void> function_;
+    function_t<void()> function_;
 
 #if _KERNEL == CORE_KERNEL_WINDOWS
     HANDLE thread_handle_;

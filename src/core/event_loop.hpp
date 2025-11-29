@@ -27,8 +27,8 @@ namespace core {
         // Enregistre un handle pour un événement
         void register_handle(
             io_handle_t* handle, 
-            function_t<void> on_readable,
-            function_t<void> on_writable
+            function_t<void()> on_readable,
+            function_t<void()> on_writable
         );
 
         // Désenregistre un handle

@@ -1,5 +1,5 @@
 #include "memory.hpp"
-#include "type.hpp"
+#include "types.hpp"
 #include "ptr.hpp"
 
 /* ========================================================================= */

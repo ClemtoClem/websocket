@@ -16,8 +16,8 @@ namespace core {
 // Structure pour lier un handle à ses callbacks
 struct monitored_handle_t {
     io_handle_t* handle;
-    function_t<void> on_readable;
-    function_t<void> on_writable;
+    function_t<void()> on_readable;
+    function_t<void()> on_writable;
 };
 
 // Map pour lier un file descriptor (int) à sa structure
@@ -42,8 +42,8 @@ event_loop_t::~event_loop_t() {
 
 void event_loop_t::register_handle(
     io_handle_t* handle, 
-    function_t<void> on_readable,
-    function_t<void> on_writable
+    function_t<void()> on_readable,
+    function_t<void()> on_writable
 ) {
     int fd = handle->get_fd();
     monitored_handle_t info = {handle, on_readable, on_writable};
