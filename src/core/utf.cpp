@@ -3,8 +3,8 @@
 namespace core {
 namespace string {
     
-    string_t utf32_to_utf8(u32 codepoint) {
-        string_t utf8(5);
+    String utf32_to_utf8(u32 codepoint) {
+        String utf8(5);
         if (codepoint <= 0x7F)
             utf8[0] = static_cast<char>(codepoint);
         else if (codepoint <= 0x7FF) {

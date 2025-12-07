@@ -2,18 +2,18 @@
 
 namespace core::net {
 
-client_t::client_t() {
+Client::Client() {
 }
 
-client_t::~client_t()
+Client::~Client()
 {
 }
 
-void client_t::get(const string_t &url, client_callback_t callback)
+void Client::get(const String &url, ClientCallback callback)
 {
 }
 
-void client_t::post(const string_t &url, const string_t &body, const string_t &content_type, client_callback_t callback)
+void Client::post(const String &url, const String &body, const String &content_type, ClientCallback callback)
 {
 }
 

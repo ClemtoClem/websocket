@@ -4,8 +4,8 @@
 namespace core {
 
 template<typename T>
-T atomic_t<T>::load() const noexcept {
-    static_assert(type::is_integral<T>(), "atomic_t<T> only supports integer types");
+T Atomic<T>::load() const noexcept {
+    static_assert(type::is_integral<T>(), "Atomic<T> only supports integer types");
 #if _KERNEL == CORE_KERNEL_WINDOWS
     if constexpr (sizeof(T) == 4)
         return InterlockedCompareExchange(reinterpret_cast<volatile LONG*>(&value_), 0, 0);
@@ -17,8 +17,8 @@ T atomic_t<T>::load() const noexcept {
 }
 
 template<typename T>
-void atomic_t<T>::store(T value) noexcept {
-    static_assert(type::is_integral<T>(), "atomic_t<T> only supports integer types");
+void Atomic<T>::store(T value) noexcept {
+    static_assert(type::is_integral<T>(), "Atomic<T> only supports integer types");
 #if _KERNEL == CORE_KERNEL_WINDOWS
     if constexpr (sizeof(T) == 4)
         InterlockedExchange(reinterpret_cast<volatile LONG*>(&value_), value);
@@ -30,8 +30,8 @@ void atomic_t<T>::store(T value) noexcept {
 }
 
 template<typename T>
-T atomic_t<T>::exchange(T value) noexcept {
-    static_assert(type::is_integral<T>(), "atomic_t<T> only supports integer types");
+T Atomic<T>::exchange(T value) noexcept {
+    static_assert(type::is_integral<T>(), "Atomic<T> only supports integer types");
 #if _KERNEL == CORE_KERNEL_WINDOWS
     if constexpr (sizeof(T) == 4)
         return InterlockedExchange(reinterpret_cast<volatile LONG*>(&value_), value);
@@ -43,8 +43,8 @@ T atomic_t<T>::exchange(T value) noexcept {
 }
 
 template<typename T>
-bool atomic_t<T>::compare_exchange(T expected, T desired) noexcept {
-    static_assert(type::is_integral<T>(), "atomic_t<T> only supports integer types");
+bool Atomic<T>::compare_exchange(T expected, T desired) noexcept {
+    static_assert(type::is_integral<T>(), "Atomic<T> only supports integer types");
 #if _KERNEL == CORE_KERNEL_WINDOWS
     if constexpr (sizeof(T) == 4)
         return InterlockedCompareExchange(reinterpret_cast<volatile LONG*>(&value_), desired, expected) == expected;
@@ -56,8 +56,8 @@ bool atomic_t<T>::compare_exchange(T expected, T desired) noexcept {
 }
 
 template<typename T>
-T atomic_t<T>::fetch_add(T delta) noexcept {
-    static_assert(type::is_integral<T>(), "atomic_t<T> only supports integer types");
+T Atomic<T>::fetch_add(T delta) noexcept {
+    static_assert(type::is_integral<T>(), "Atomic<T> only supports integer types");
 #if _KERNEL == CORE_KERNEL_WINDOWS
     if constexpr (sizeof(T) == 4)
         return InterlockedExchangeAdd(reinterpret_cast<volatile LONG*>(&value_), delta);
@@ -69,62 +69,62 @@ T atomic_t<T>::fetch_add(T delta) noexcept {
 }
 
 template<typename T>
-T atomic_t<T>::fetch_sub(T delta) noexcept {
+T Atomic<T>::fetch_sub(T delta) noexcept {
     return fetch_add(-delta);
 }
 
 // --------- OPERATORS -----------
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator=(const T& value) noexcept {
+Atomic<T> Atomic<T>::operator=(const T& value) noexcept {
     store(value);
     return *this;
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator=(const atomic_t& other) noexcept {
+Atomic<T> Atomic<T>::operator=(const Atomic& other) noexcept {
     store(other.load());
     return *this;
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator++() noexcept {
+Atomic<T> Atomic<T>::operator++() noexcept {
     fetch_add(1);
     return *this;
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator--() noexcept {
+Atomic<T> Atomic<T>::operator--() noexcept {
     fetch_sub(1);
     return *this;
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator+=(const T& value) noexcept {
+Atomic<T> Atomic<T>::operator+=(const T& value) noexcept {
     fetch_add(value);
     return *this;
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator+=(const atomic_t& other) noexcept {
+Atomic<T> Atomic<T>::operator+=(const Atomic& other) noexcept {
     fetch_add(other.load());
     return *this;
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator-=(const T& value) noexcept {
+Atomic<T> Atomic<T>::operator-=(const T& value) noexcept {
     fetch_sub(value);
     return *this;
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator-=(const atomic_t& other) noexcept {
+Atomic<T> Atomic<T>::operator-=(const Atomic& other) noexcept {
     fetch_sub(other.load());
     return *this;
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator&=(const T& value) noexcept {
+Atomic<T> Atomic<T>::operator&=(const T& value) noexcept {
     T old = load();
     T result;
     do {
@@ -134,12 +134,12 @@ atomic_t<T> atomic_t<T>::operator&=(const T& value) noexcept {
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator&=(const atomic_t& other) noexcept {
+Atomic<T> Atomic<T>::operator&=(const Atomic& other) noexcept {
     return *this &= other.load();
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator|=(const T& value) noexcept {
+Atomic<T> Atomic<T>::operator|=(const T& value) noexcept {
     T old = load();
     T result;
     do {
@@ -149,12 +149,12 @@ atomic_t<T> atomic_t<T>::operator|=(const T& value) noexcept {
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator|=(const atomic_t& other) noexcept {
+Atomic<T> Atomic<T>::operator|=(const Atomic& other) noexcept {
     return *this |= other.load();
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator^=(const T& value) noexcept {
+Atomic<T> Atomic<T>::operator^=(const T& value) noexcept {
     T old = load();
     T result;
     do {
@@ -164,7 +164,7 @@ atomic_t<T> atomic_t<T>::operator^=(const T& value) noexcept {
 }
 
 template<typename T>
-atomic_t<T> atomic_t<T>::operator^=(const atomic_t& other) noexcept {
+Atomic<T> Atomic<T>::operator^=(const Atomic& other) noexcept {
     return *this ^= other.load();
 }
 

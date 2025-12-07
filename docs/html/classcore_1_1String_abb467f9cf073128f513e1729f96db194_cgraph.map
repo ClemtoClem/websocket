@@ -1,0 +1,5 @@
+<map id="core::String::insert" name="core::String::insert">
+<area shape="rect" id="Node000001" title="Inserts a C&#45;style string at a specified index." alt="" coords="5,5,147,31"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1str.html#af9caed6614e2f8d2e52202c114077de1" title="Copies a C&#45;style string." alt="" coords="195,5,309,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,15,181,15,181,21,147,21"/>
+</map>

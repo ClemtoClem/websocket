@@ -12,7 +12,7 @@
 namespace core {
 
 /**
- * @class queue_t
+ * @class Queue
  * @brief A generic queue implementation.
  *
  * This class provides a generic queue implementation with various functionalities
@@ -21,44 +21,27 @@ namespace core {
  * @tparam V The type of elements stored in the queue.
  */
 template <class V>
-class queue_t {
-protected:
+class Queue {
+public:
     /**
-     * @class OBJECT
+     * @struct NODE
      * @brief Node structure for the queue.
-     *
      * Each node contains data and pointers to the next and previous nodes.
      */
-    class OBJECT {
-    public:
-        OBJECT *next = nullptr; /**< Pointer to the next node. */
-        OBJECT *prev = nullptr; /**< Pointer to the previous node. */
-        V data;               /**< Data stored in the node. */
+    struct NODE {
+        NODE *next = nullptr; /**< Pointer to the next node. */
+        NODE *prev = nullptr; /**< Pointer to the previous node. */
+        V data{};               /**< Data stored in the node. */
 
         /**
-         * @brief Constructor for OBJECT.
+         * @brief Constructor for NODE.
          * @param value The data value to be stored in the node.
          */
-        OBJECT(V value) : data(value) {}
+        NODE(V value) : data(value) {}
     };
-
-    /**
-     * @struct HOLD
-     * @brief Structure to hold queue state.
-     *
-     * Contains pointers to the first, active, and last nodes, and the length of the queue.
-     */
-    struct HOLD {
-        OBJECT *first = nullptr;  /**< Pointer to the first node. */
-        OBJECT *active = nullptr; /**< Pointer to the active node. */
-        OBJECT *last = nullptr;   /**< Pointer to the last node. */
-        u64 size = 0;        /**< Length of the queue. */
-    };
-
-    ptr_t<HOLD> obj; /**< Pointer to the queue state structure. */
 
 public:
-    queue_t();
+    Queue();
 
     /* --------------------------------------------------------------------- */
 
@@ -157,30 +140,30 @@ public:
      * @param len The length of the sub-queue.
      * @return A new queue containing the sub-queue.
      */
-    queue_t<V> sub(u64 begin, u64 len);
+    Queue<V> sub(u64 begin, u64 len);
 
     /* --------------------------------------------------------------------- */
 
     /**
      * @brief Accesses the value at a specified index.
      * @param index The index of the value to access.
-     * @return A optional_t to the value at the specified index.
+     * @return A Optional to the value at the specified index.
      */
-    optional_t<V> at(u64 index);
+    Optional<V> at(u64 index);
 
     /**
      * @brief Accesses the value at a specified index.
      * @param index The index of the value to access.
-     * @return A optional_t to the value at the specified index.
+     * @return A Optional to the value at the specified index.
      */
-    optional_t<V> operator[](u64 index);
+    Optional<V> operator[](u64 index);
 
     /**
      * @brief Retrieves the node at a specified index.
      * @param index The index of the node to retrieve.
      * @return Pointer to the node at the specified index.
      */
-    OBJECT* get(u64 index);
+    NODE* get(u64 index);
 
     /* --------------------------------------------------------------------- */
 
@@ -188,31 +171,48 @@ public:
      * @brief Starts iteration from the top of the queue.
      * @return Pointer to the first node.
      */
-    OBJECT* iter_from_top();
+    NODE* iter_from_top();
 
     /**
      * @brief Starts iteration from the back of the queue.
      * @return Pointer to the last node.
      */
-    OBJECT* iter_from_back();
+    NODE* iter_from_back();
 
     /**
      * @brief Moves to the next node in the queue.
      * @return Pointer to the next node.
      */
-    OBJECT* next() const noexcept;
+    NODE* next() const noexcept;
 
     /**
      * @brief Moves to the previous node in the queue.
      * @return Pointer to the previous node.
      */
-    OBJECT* prev() const noexcept;
+    NODE* prev() const noexcept;
 
     /**
      * @brief Retrieves the active node.
      * @return Pointer to the active node.
      */
-    OBJECT* get();
+    NODE* get();
+
+protected:
+
+    /**
+     * @struct HOLD
+     * @brief Structure to hold queue state.
+     * Contains pointers to the first, active, and last nodes, and the length of the queue.
+     */
+    struct HOLD {
+        NODE *first = nullptr;  /**< Pointer to the first node. */
+        NODE *active = nullptr; /**< Pointer to the active node. */
+        NODE *last = nullptr;   /**< Pointer to the last node. */
+        u64   size = 0;         /**< Length of the queue. */
+    };
+
+    Pointer<HOLD> hold_; /**< Pointer to the queue state structure. */
+
 };
 
 }

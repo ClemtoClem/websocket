@@ -1,0 +1,5 @@
+<map id="core::Semaphore::wait" name="core::Semaphore::wait">
+<area shape="rect" id="Node000001" title="Waits on the semaphore." alt="" coords="5,5,173,31"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Atomic.html#aaf96da058100cbc682fd23a280612dd3" title=" " alt="" coords="221,5,396,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,15,208,15,208,21,174,21"/>
+</map>

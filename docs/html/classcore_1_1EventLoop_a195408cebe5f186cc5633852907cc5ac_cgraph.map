@@ -1,0 +1,7 @@
+<map id="core::EventLoop::register_handle" name="core::EventLoop::register_handle">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,23,189,63"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1IOHandle.html#a3cf6880a5b4965881f12d5d8b20f986b" title=" " alt="" coords="237,5,404,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,30,223,26,224,32,190,36"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1stdio.html#a3bc1ccaff08f3ae1bab05608ae632675" title="Prints an error message to stderr." alt="" coords="259,55,383,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="190,51,245,57,244,62,189,56"/>
+</map>

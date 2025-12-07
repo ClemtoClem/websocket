@@ -1,0 +1,7 @@
+<map id="core::Pointer::make" name="core::Pointer::make">
+<area shape="rect" id="Node000001" title=" " alt="" coords="203,42,351,67"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1CircularVector.html#a3bf44ad8ea56fe3682c17d39c70d07a2" title=" " alt="" coords="5,5,155,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,44,155,39,156,34,190,39"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1Vector.html#ab3b27aea5036fd1aebad69b44007c35c" title="Constructor from a single element." alt="" coords="6,70,154,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="190,70,155,75,154,69,189,64"/>
+</map>

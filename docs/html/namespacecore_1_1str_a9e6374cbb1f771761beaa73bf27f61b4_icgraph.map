@@ -1,5 +1,0 @@
-<map id="core::str::to_s32" name="core::str::to_s32">
-<area shape="rect" id="Node000001" title="Converts a string stored in a ptr_t to a 32&#45;bit signed integer." alt="" coords="200,5,327,31"/>
-<area shape="rect" id="Node000002" href="$namespacecore_1_1string.html#a60b68549d8770013b179e7c5c483ed4d" title="Converts a string_t to a 32&#45;bit signed integer." alt="" coords="5,5,152,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,21,153,21,153,15,186,15"/>
-</map>

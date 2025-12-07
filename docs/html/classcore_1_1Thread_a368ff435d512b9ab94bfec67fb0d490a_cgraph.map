@@ -1,0 +1,5 @@
+<map id="core::Thread::~Thread" name="core::Thread::~Thread">
+<area shape="rect" id="Node000001" title="Destructor for Thread." alt="" coords="5,5,172,31"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Thread.html#a9ba3b9a5127dcfa0ee2c5f315d6a648d" title="Joins the thread." alt="" coords="220,5,355,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,15,206,15,206,21,173,21"/>
+</map>

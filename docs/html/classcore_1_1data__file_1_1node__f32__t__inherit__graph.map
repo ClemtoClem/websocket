@@ -1,0 +1,7 @@
+<map id="core::data_file::NodeF32" name="core::data_file::NodeF32">
+<area shape="rect" id="Node000001" title=" " alt="" coords="6,167,161,207"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1data__file_1_1node__value__t.html" title=" " alt="" coords="6,79,161,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,133,86,166,81,166,81,133"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1data__file_1_1Node.html" title=" " alt="" coords="5,5,161,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="86,44,86,79,81,79,81,44"/>
+</map>

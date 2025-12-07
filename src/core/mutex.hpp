@@ -16,16 +16,16 @@
 
 /* ========================================================================= */
 
-class mutex_t {
+class Mutex {
     /**
      * @brief Constructor
      */
-    mutex_t(bool isRecursive = false);
+    Mutex(bool isRecursive = false);
 
     /**
      * @brief Destructor
      */
-    ~mutex_t();
+    ~Mutex();
 
     /**
      * @brief Lock

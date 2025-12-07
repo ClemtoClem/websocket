@@ -12,31 +12,31 @@
 
 namespace core::net {
 
-class server_t {
+class Server {
 private:
-    //event_loop_t loop_;
-    //tcp_socket_t listen_socket_; // Le socket d'écoute
-    //router_t router_;
+    //EventLoop loop_;
+    //TCPSocket listen_socket_; // Le socket d'écoute
+    //Router router_;
     
     // Map des connexions actives
-    // map_t<int_fd, client_connection_t> active_connections_;
+    // Map<int_fd, client_connection_t> active_connections_;
 
 public:
-    server_t();
+    Server();
     
     // Fonctions pour définir les routes
-    void get(const string_t& path, handler_t handler);
-    void post(const string_t& path, handler_t handler);
+    void get(const String& path, Handler handler);
+    void post(const String& path, Handler handler);
 
     // Lance le serveur
-    void listen(const string_t& host, u16 port);
+    void listen(const String& host, u16 port);
 
 private:
     // Appelé par l'event loop quand un client se connecte
     void on_new_connection();
     
     // Appelé par l'event loop quand un client envoie des données
-    void on_client_data(int client_fd, string_t data);
+    void on_client_data(int client_fd, String data);
 };
 
 } /* namespace core::net */

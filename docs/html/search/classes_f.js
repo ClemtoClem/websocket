@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['thread_5ft_0',['thread_t',['../classcore_1_1thread__t.html',1,'core']]],
-  ['true_5ftype_1',['true_type',['../structcore_1_1type_1_1true__type.html',1,'core::type']]]
+  ['semaphore_0',['Semaphore',['../classcore_1_1Semaphore.html',1,'core']]],
+  ['server_1',['Server',['../classcore_1_1net_1_1Server.html',1,'core::net']]],
+  ['string_2',['String',['../classcore_1_1String.html',1,'core']]]
 ];

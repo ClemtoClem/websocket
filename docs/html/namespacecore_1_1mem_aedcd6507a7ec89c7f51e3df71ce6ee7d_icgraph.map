@@ -1,5 +1,5 @@
 <map id="core::mem::copy" name="core::mem::copy">
-<area shape="rect" id="Node000001" title="Copies n bytes from the memory area src to the memory area dest." alt="" coords="180,5,311,31"/>
-<area shape="rect" id="Node000002" href="$classcore_1_1ptr__t.html#ab8c2f112ed9cf709e53a530f00feb950" title="Creates a copy of the ptr_t." alt="" coords="5,5,132,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="166,21,132,21,132,15,166,15"/>
+<area shape="rect" id="Node000001" title="Copies n bytes from the memory area src to the memory area dest." alt="" coords="196,5,327,31"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Pointer.html#a10b5fae0cfd58eacd0cf1575a2e7071b" title="Creates a copy of the Pointer." alt="" coords="5,5,148,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,21,148,21,148,15,182,15"/>
 </map>

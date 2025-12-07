@@ -11,18 +11,18 @@ namespace core {
  * @tparam T The type of the value.
  */
 template <typename T>
-class optional_t {
+class Optional {
 public:
     /**
      * @brief Default constructor. Creates an empty optional.
      */
-    optional_t() : has_value_(false) {}
+    Optional() : has_value_(false) {}
 
     /**
      * @brief Constructor that initializes the optional with a value.
      * @param value The value to store.
      */
-    optional_t(const T& value) : has_value_(true), value_(value) {}
+    Optional(const T& value) : has_value_(true), value_(value) {}
 
     /**
      * @brief Checks if the optional has a value.

@@ -1,5 +1,29 @@
 var searchData=
 [
-  ['optional_5ft_0',['optional_t',['../classcore_1_1optional__t.html',1,'core']]],
-  ['ostream_5ft_1',['ostream_t',['../classcore_1_1stdio_1_1ostream__t.html',1,'core::stdio']]]
+  ['node_0',['Node',['../classcore_1_1data__file_1_1Node.html',1,'core::data_file']]],
+  ['nodebool_1',['NodeBool',['../classcore_1_1data__file_1_1NodeBool.html',1,'core::data_file']]],
+  ['nodef32_2',['NodeF32',['../classcore_1_1data__file_1_1NodeF32.html',1,'core::data_file']]],
+  ['nodef64_3',['NodeF64',['../classcore_1_1data__file_1_1NodeF64.html',1,'core::data_file']]],
+  ['nodenone_4',['NodeNone',['../classcore_1_1data__file_1_1NodeNone.html',1,'core::data_file']]],
+  ['nodes16_5',['NodeS16',['../classcore_1_1data__file_1_1NodeS16.html',1,'core::data_file']]],
+  ['nodes32_6',['NodeS32',['../classcore_1_1data__file_1_1NodeS32.html',1,'core::data_file']]],
+  ['nodes64_7',['NodeS64',['../classcore_1_1data__file_1_1NodeS64.html',1,'core::data_file']]],
+  ['nodes8_8',['NodeS8',['../classcore_1_1data__file_1_1NodeS8.html',1,'core::data_file']]],
+  ['nodeu16_9',['NodeU16',['../classcore_1_1data__file_1_1NodeU16.html',1,'core::data_file']]],
+  ['nodeu32_10',['NodeU32',['../classcore_1_1data__file_1_1NodeU32.html',1,'core::data_file']]],
+  ['nodeu64_11',['NodeU64',['../classcore_1_1data__file_1_1NodeU64.html',1,'core::data_file']]],
+  ['nodeu8_12',['NodeU8',['../classcore_1_1data__file_1_1NodeU8.html',1,'core::data_file']]],
+  ['nodevalue_13',['NodeValue',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20bool_20_3e_14',['NodeValue&lt; bool &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20f32_20_3e_15',['NodeValue&lt; f32 &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20f64_20_3e_16',['NodeValue&lt; f64 &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20s16_20_3e_17',['NodeValue&lt; s16 &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20s32_20_3e_18',['NodeValue&lt; s32 &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20s64_20_3e_19',['NodeValue&lt; s64 &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20s8_20_3e_20',['NodeValue&lt; s8 &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20string_20_3e_21',['NodeValue&lt; String &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20u16_20_3e_22',['NodeValue&lt; u16 &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20u32_20_3e_23',['NodeValue&lt; u32 &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20u64_20_3e_24',['NodeValue&lt; u64 &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]],
+  ['nodevalue_3c_20u8_20_3e_25',['NodeValue&lt; u8 &gt;',['../classcore_1_1data__file_1_1NodeValue.html',1,'core::data_file']]]
 ];

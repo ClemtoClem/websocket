@@ -1,7 +1,0 @@
-<map id="core::ptr_t::ptr_t" name="core::ptr_t::ptr_t">
-<area shape="rect" id="Node000001" title="Move constructor." alt="" coords="5,5,132,31"/>
-<area shape="rect" id="Node000002" href="$namespacecore_1_1type.html#ace0e215671dc2f398bc4ed923c75ec09" title="Moves a value by removing its reference." alt="" coords="180,5,312,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,15,166,15,166,21,132,21"/>
-<area shape="rect" id="Node000003" href="$namespacecore_1_1type.html#a58c6231054ebda57e14db71cc03c1833" title=" " alt="" coords="360,5,523,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="312,15,346,15,346,21,312,21"/>
-</map>

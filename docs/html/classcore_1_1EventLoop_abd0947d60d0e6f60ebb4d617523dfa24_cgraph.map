@@ -1,0 +1,7 @@
+<map id="core::EventLoop::unregister_handle" name="core::EventLoop::unregister_handle">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,23,205,63"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1IOHandle.html#a3cf6880a5b4965881f12d5d8b20f986b" title=" " alt="" coords="253,5,420,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,30,239,26,240,31,206,35"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1stdio.html#a3bc1ccaff08f3ae1bab05608ae632675" title="Prints an error message to stderr." alt="" coords="275,55,399,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="206,51,261,57,260,62,205,56"/>
+</map>

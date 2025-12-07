@@ -1,0 +1,6 @@
+<map id="core::Pipe::close_reader" name="core::Pipe::close_reader">
+<area shape="rect" id="Node000001" title="Closes the pipe reader." alt="" coords="5,29,183,55"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Pipe.html#af99db701b3e8b45263ceaec46a7e8efb" title="Closes the pipe." alt="" coords="231,29,359,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,39,217,39,217,45,183,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="262,31,255,21,258,11,272,5,295,3,323,6,334,16,330,20,320,11,295,8,273,10,262,15,260,20,266,28"/>
+</map>

@@ -1176,7 +1176,7 @@ namespace type {
         T buffer[N];
 
         /**
-         * @brief array_t index operator.
+         * @brief Array index operator.
          * @param i The index.
          * @return Reference to the element at the specified index.
          */
@@ -1233,7 +1233,7 @@ namespace type {
      * @param object The ptr to cast.
      * @return The casted ptr.
      */
-    template< class T, class V > T* cast(ptr_t<V>& object) { if(object==nullptr) { return nullptr; } return (T*)(object); }
+    template< class T, class V > T* cast(Pointer<V>& object) { if(object==nullptr) { return nullptr; } return (T*)(object); }
 
     /**
      * @brief Casts a pointer to a different type.
@@ -1259,7 +1259,7 @@ namespace type {
      * @param object The ptr to bind.
      * @return The bound ptr.
      */
-    template<class T> ptr_t<T> bind(ptr_t<T>& object) { if(object==nullptr) { return nullptr; } return object.copy(); }
+    template<class T> Pointer<T> bind(Pointer<T>& object) { if(object==nullptr) { return nullptr; } return object.copy(); }
 
     /**
      * @brief Binds a pointer to a new ptr.
@@ -1267,7 +1267,7 @@ namespace type {
      * @param object The pointer to bind.
      * @return The bound ptr.
      */
-    template<class T> ptr_t<T> bind(T* object) { if(object==nullptr) { return nullptr; } return new T(*object); }
+    template<class T> Pointer<T> bind(T* object) { if(object==nullptr) { return nullptr; } return new T(*object); }
 
     /**
      * @brief Binds a value to a new ptr.
@@ -1275,7 +1275,7 @@ namespace type {
      * @param object The value to bind.
      * @return The bound ptr.
      */
-    template<class T> ptr_t<T> bind(T object) { return new T(object); }
+    template<class T> Pointer<T> bind(T object) { return new T(object); }
 
 } /* namespace type */
 } /* namespace core */

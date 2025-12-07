@@ -44,6 +44,8 @@ var NAVTREE =
         [ "Functions", "functions_func.html", "functions_func" ],
         [ "Variables", "functions_vars.html", null ],
         [ "Typedefs", "functions_type.html", null ],
+        [ "Enumerations", "functions_enum.html", null ],
+        [ "Enumerator", "functions_eval.html", null ],
         [ "Related Symbols", "functions_rela.html", null ]
       ] ]
     ] ],
@@ -63,12 +65,14 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"classcore_1_1function__t.html#af9c8b3dd011a696b34dd2e1cba67aecd",
-"classcore_1_1string__t.html#a34eda39317eba4b17b7daaf2df6daa9f",
-"functions_w.html",
-"namespacecore_1_1str.html#a38bad9b5e160506a6ead98a6a67443ab",
-"string_8inl.html#ace3a2de76ddbf15ed4ff0db3ef936827",
-"structcore_1_1type_1_1is__unsigned__t_3_01u8_01_4.html"
+"classcore_1_1Function_3_01V_07T_8_8_8_08_4.html#a0078cdfa3c92934c91341c3e7d942640",
+"classcore_1_1Semaphore.html#adf1c9c6383cfdfbddc383d5c021091b7",
+"classcore_1_1data__file_1_1NodeValue.html#ad546cb493fa928e98465cdc84a56b5db",
+"http__parser_8hpp_source.html",
+"namespacecore_1_1stdio.html#aff2959ab786ec60df520ddf38463a42f",
+"string_8hpp.html#a51ffeae994205be82260ed87a9669b8b",
+"structcore_1_1type_1_1is__lower__than.html",
+"test_8hpp.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

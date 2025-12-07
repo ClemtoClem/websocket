@@ -1,5 +1,0 @@
-<map id="core::string_t::compare" name="core::string_t::compare">
-<area shape="rect" id="Node000001" title="Compares this string_t with another string_t." alt="" coords="5,5,177,31"/>
-<area shape="rect" id="Node000002" href="$namespacecore_1_1str.html#a4c47d601b1f2be4ca2c2285f0e4e62ab" title="Compares two C&#45;style strings." alt="" coords="225,5,336,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,15,212,15,212,21,178,21"/>
-</map>

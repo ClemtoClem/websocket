@@ -1,15 +1,18 @@
 var searchData=
 [
   ['elif_0',['elif',['../coroutine_8hpp.html#a536da5a9011e776134af73232c4b3ce2',1,'coroutine.hpp']]],
-  ['emit_1',['emit',['../classcore_1_1function__t.html#ac8524996330b4430403b0e5940478c6a',1,'core::function_t']]],
-  ['empty_2',['empty',['../classcore_1_1array__t.html#aa24f001312496913db7c7c033367a4ec',1,'core::array_t::empty()'],['../classcore_1_1circular__vector__t.html#ac2f3768c9115f9e6eda8cd92af22f02b',1,'core::circular_vector_t::empty()'],['../classcore_1_1function__t.html#a514001ec50fae1b1f76a5120e50da79c',1,'core::function_t::empty()'],['../classcore_1_1map__t.html#a665bab09a702a209c668bb52b848dc39',1,'core::map_t::empty()'],['../classcore_1_1ptr__t.html#a7a8d5f2e364a32c25d23cf4b67a691a6',1,'core::ptr_t::empty()'],['../classcore_1_1queue__t.html#a38002bf4d2f21bbe23c922faaae96e4f',1,'core::queue_t::empty()'],['../classcore_1_1vector__t.html#aecca8f97de6930e9504a68a6e9927ef9',1,'core::vector_t::empty()']]],
+  ['emit_1',['emit',['../classcore_1_1Function_3_01V_07T_8_8_8_08_4.html#ab5bb925bf0b96314b0709caee8dcddce',1,'core::Function&lt; V(T...)&gt;']]],
+  ['empty_2',['empty',['../classcore_1_1Array.html#a0e421422aaa353cd52b888e46e49e1b5',1,'core::Array::empty()'],['../classcore_1_1CircularVector.html#a257f377da33d7ae9c9369c9be8884482',1,'core::CircularVector::empty()'],['../classcore_1_1Function_3_01V_07T_8_8_8_08_4.html#a398059d10503e680d8b90e9e00863f02',1,'core::Function&lt; V(T...)&gt;::empty()'],['../classcore_1_1Map.html#a67df693216098211e75be5722ed9cd04',1,'core::Map::empty()'],['../classcore_1_1Pointer.html#a931c3758d8bde2a7ce595a7dd303fe79',1,'core::Pointer::empty()'],['../classcore_1_1Queue.html#ae1dd4f10dddd6a1cc10f37bf4525e081',1,'core::Queue::empty()'],['../classcore_1_1Vector.html#a85a7a062114fc9b5928bab837fcd2620',1,'core::Vector::empty()']]],
   ['enable_5fif_3',['enable_if',['../structcore_1_1type_1_1enable__if.html',1,'core::type']]],
   ['enable_5fif_3c_20true_2c_20t_20_3e_4',['enable_if&lt; true, T &gt;',['../structcore_1_1type_1_1enable__if_3_01true_00_01T_01_4.html',1,'core::type']]],
-  ['end_5',['end',['../classcore_1_1circular__vector__t.html#a48a48bae36ddd39b4a591e00de828c36',1,'core::circular_vector_t::end()'],['../classcore_1_1vector__t.html#a2751f7bc27ced67a2787f51c39105e1a',1,'core::vector_t::end()'],['../structcore_1_1type_1_1list.html#ad82a4589ee848b6b204fa5cbd38e7ca8',1,'core::type::list::end()'],['../classcore_1_1ptr__t.html#aee44341bdcd70adfa7e9a3202d8f7dfb',1,'core::ptr_t::end()'],['../classcore_1_1array__t.html#af625660211b5c5335f9d51bdc112dbfc',1,'core::array_t::end()']]],
-  ['error_6',['error',['../namespacecore_1_1stdio.html#a7fc1e17587dd34da24961add95707059a62dfda6c684dc250003633f1f53267f6',1,'core::stdio::ERROR'],['../namespacecore_1_1stdio.html#a85366b3d8a69332002e680aef3a60cc4',1,'core::stdio::error(const char *msg)']]],
-  ['exchange_7',['exchange',['../classcore_1_1atomic__t.html#aca8f09b889a70013bc070f25b314581e',1,'core::atomic_t']]],
-  ['expect_5feq_8',['EXPECT_EQ',['../test_8hpp.html#a7c198106d8a380a0b194d16c918943d2',1,'test.hpp']]],
-  ['expect_5ffalse_9',['EXPECT_FALSE',['../test_8hpp.html#aeb6c7ae89f440c90c1a1815951c836da',1,'test.hpp']]],
-  ['expect_5fne_10',['EXPECT_NE',['../test_8hpp.html#a0828352e85c58571df671b7d8a590317',1,'test.hpp']]],
-  ['expect_5ftrue_11',['EXPECT_TRUE',['../test_8hpp.html#ac33e7cdfb5d44a7a0f0ab552eb5c3c6a',1,'test.hpp']]]
+  ['end_5',['end',['../classcore_1_1Array.html#a80eb6b6b4a3b0fab1c62f96f587770cd',1,'core::Array::end()'],['../classcore_1_1Vector.html#a14f0c564c7e46941561101243dad02db',1,'core::Vector::end()'],['../structcore_1_1type_1_1list.html#ad82a4589ee848b6b204fa5cbd38e7ca8',1,'core::type::list::end()'],['../classcore_1_1Pointer.html#a8781f4decee9c68f9b1f566838c11eeb',1,'core::Pointer::end()'],['../classcore_1_1CircularVector.html#a0c93a15091447a9561b6d17c90e49289',1,'core::CircularVector::end()']]],
+  ['error_6',['error',['../namespacecore_1_1stdio.html#a85366b3d8a69332002e680aef3a60cc4',1,'core::stdio::error(const char *msg)'],['../namespacecore_1_1stdio.html#a7fc1e17587dd34da24961add95707059a62dfda6c684dc250003633f1f53267f6',1,'core::stdio::ERROR']]],
+  ['event_5floop_2ecpp_7',['event_loop.cpp',['../event__loop_8cpp.html',1,'']]],
+  ['event_5floop_2ehpp_8',['event_loop.hpp',['../event__loop_8hpp.html',1,'']]],
+  ['eventloop_9',['eventloop',['../classcore_1_1EventLoop.html#adbd1cef1a239898d5e176586f87322cb',1,'core::EventLoop::EventLoop()'],['../classcore_1_1EventLoop.html',1,'core::EventLoop']]],
+  ['exchange_10',['exchange',['../classcore_1_1Atomic.html#a2fce275c045233da665fc654c87c67f1',1,'core::Atomic']]],
+  ['expect_5feq_11',['EXPECT_EQ',['../test_8hpp.html#a7c198106d8a380a0b194d16c918943d2',1,'test.hpp']]],
+  ['expect_5ffalse_12',['EXPECT_FALSE',['../test_8hpp.html#aeb6c7ae89f440c90c1a1815951c836da',1,'test.hpp']]],
+  ['expect_5fne_13',['EXPECT_NE',['../test_8hpp.html#a0828352e85c58571df671b7d8a590317',1,'test.hpp']]],
+  ['expect_5ftrue_14',['EXPECT_TRUE',['../test_8hpp.html#ac33e7cdfb5d44a7a0f0ab552eb5c3c6a',1,'test.hpp']]]
 ];

@@ -1,9 +1,0 @@
-<map id="core::file_t::free" name="core::file_t::free">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,129,80"/>
-<area shape="rect" id="Node000002" href="$classcore_1_1file__t.html#aab2f16041f21eb517cb6078b56ed25e1" title=" " alt="" coords="185,5,317,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,52,189,32,190,37,116,57"/>
-<area shape="rect" id="Node000003" href="$classcore_1_1ptr__t.html#ae08f3024a03b81ce5ff5848fa890d4ba" title="Gets the reference count." alt="" coords="185,55,317,80"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="130,65,171,65,171,70,130,70"/>
-<area shape="rect" id="Node000004" href="$classcore_1_1file__t.html#a4577f44c73647911e64dd55616bd4015" title=" " alt="" coords="177,104,324,129"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="116,77,190,98,189,103,114,83"/>
-</map>

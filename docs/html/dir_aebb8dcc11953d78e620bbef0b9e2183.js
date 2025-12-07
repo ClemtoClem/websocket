@@ -1,5 +1,8 @@
 var dir_aebb8dcc11953d78e620bbef0b9e2183 =
 [
+    [ "data_files", "dir_560386200eedfbcfec3e3b42a2f9d4a5.html", "dir_560386200eedfbcfec3e3b42a2f9d4a5" ],
+    [ "net", "dir_73cb4d11b06c10448caf49ed02a351c4.html", "dir_73cb4d11b06c10448caf49ed02a351c4" ],
+    [ "system", "dir_81c0eb580ec169d40a39b9eb818bd54f.html", "dir_81c0eb580ec169d40a39b9eb818bd54f" ],
     [ "array.hpp", "array_8hpp.html", "array_8hpp" ],
     [ "array.inl", "array_8inl.html", null ],
     [ "atomic.hpp", "atomic_8hpp.html", "atomic_8hpp" ],
@@ -7,6 +10,8 @@ var dir_aebb8dcc11953d78e620bbef0b9e2183 =
     [ "circular_vector.hpp", "circular__vector_8hpp.html", "circular__vector_8hpp" ],
     [ "circular_vector.inl", "circular__vector_8inl.html", null ],
     [ "coroutine.hpp", "coroutine_8hpp.html", "coroutine_8hpp" ],
+    [ "event_loop.cpp", "event__loop_8cpp.html", "event__loop_8cpp" ],
+    [ "event_loop.hpp", "event__loop_8hpp.html", "event__loop_8hpp" ],
     [ "file.hpp", "file_8hpp.html", "file_8hpp" ],
     [ "fs.hpp", "fs_8hpp.html", null ],
     [ "function.hpp", "function_8hpp.html", "function_8hpp" ],
@@ -31,7 +36,7 @@ var dir_aebb8dcc11953d78e620bbef0b9e2183 =
     [ "string.hpp", "string_8hpp.html", "string_8hpp" ],
     [ "string.inl", "string_8inl.html", "string_8inl" ],
     [ "thread.hpp", "thread_8hpp.html", "thread_8hpp" ],
-    [ "types.hpp", "type_8hpp.html", "type_8hpp" ],
+    [ "types.hpp", "types_8hpp.html", "types_8hpp" ],
     [ "utf.cpp", "utf_8cpp.html", "utf_8cpp" ],
     [ "utf.hpp", "utf_8hpp.html", "utf_8hpp" ],
     [ "vector.hpp", "vector_8hpp.html", "vector_8hpp" ],

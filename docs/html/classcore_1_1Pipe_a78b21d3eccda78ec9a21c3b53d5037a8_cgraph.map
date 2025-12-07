@@ -1,0 +1,7 @@
+<map id="core::Pipe::Pipe" name="core::Pipe::Pipe">
+<area shape="rect" id="Node000001" title="Move constructor for Pipe." alt="" coords="5,5,128,31"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1type.html#ace0e215671dc2f398bc4ed923c75ec09" title="Moves a value by removing its reference." alt="" coords="176,5,308,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,15,162,15,162,21,128,21"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1type.html#a58c6231054ebda57e14db71cc03c1833" title=" " alt="" coords="356,5,519,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="308,15,342,15,342,21,308,21"/>
+</map>

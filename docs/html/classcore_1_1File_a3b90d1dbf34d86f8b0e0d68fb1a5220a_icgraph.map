@@ -1,0 +1,18 @@
+<map id="core::File::pos" name="core::File::pos">
+<area shape="rect" id="Node000001" title=" " alt="" coords="724,43,836,68"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1File.html#ae7c63f86223547c676d63a7925870642" title=" " alt="" coords="553,5,676,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="710,42,671,33,672,28,711,37"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1File.html#a2ce309de9cd17896f75f1b0a2d46dd15" title=" " alt="" coords="557,79,672,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="711,73,673,82,672,76,710,68"/>
+<area shape="poly" id="edge8_Node000003_Node000003" title=" " alt="" coords="644,68,635,60,615,57,597,59,588,64,586,70,591,77,587,80,581,70,584,61,596,54,615,52,637,55,647,64"/>
+<area shape="rect" id="Node000004" href="$classcore_1_1File.html#acdb034cc24cff25fe68c0a36af5d7273" title=" " alt="" coords="387,79,505,104"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="544,94,506,94,506,89,544,89"/>
+<area shape="rect" id="Node000005" href="$classcore_1_1File.html#a5d702eb87a5b2f513caec6c96a579536" title=" " alt="" coords="196,53,328,79"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="373,84,328,78,329,72,373,79"/>
+<area shape="rect" id="Node000008" href="$classcore_1_1File.html#a80cd3ea3aa9f7b4aa4fa0f9e6b746ad8" title=" " alt="" coords="185,103,339,128"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="373,103,339,108,338,103,373,98"/>
+<area shape="rect" id="Node000006" href="$classcore_1_1File.html#a17d9d8fba65901c69162f19843a5b684" title=" " alt="" coords="9,29,134,55"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="182,59,134,53,135,47,183,53"/>
+<area shape="rect" id="Node000007" href="$classcore_1_1File.html#a5d103d5df0a2ef882f4e3ac00e7393ca" title=" " alt="" coords="5,79,137,104"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="183,79,138,85,137,80,182,74"/>
+</map>

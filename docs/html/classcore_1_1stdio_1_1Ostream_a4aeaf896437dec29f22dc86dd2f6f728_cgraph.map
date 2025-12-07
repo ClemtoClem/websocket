@@ -1,0 +1,7 @@
+<map id="core::stdio::Ostream::Ostream" name="core::stdio::Ostream::Ostream">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,23,160,63"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1stdio.html#ab3883aea11d3ef00175a7d43ca4f6f1a" title="Sets the foreground color for text." alt="" coords="208,5,377,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,31,194,27,195,32,160,37"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1stdio.html#ac69e54780abba78416762c48cb4f97ee" title="Prints a message to stdout." alt="" coords="229,55,356,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="160,49,216,56,215,61,160,55"/>
+</map>

@@ -1,5 +1,5 @@
 var vector_8hpp =
 [
-    [ "core::vector_t< T >", "classcore_1_1vector__t.html", "classcore_1_1vector__t" ],
-    [ "core::vector_t< T >::OBJECT", "structcore_1_1vector__t_1_1NODE.html", "structcore_1_1vector__t_1_1NODE" ]
+    [ "core::Vector< T >", "classcore_1_1Vector.html", "classcore_1_1Vector" ],
+    [ "core::Vector< T >::HOLD", "structcore_1_1Vector_1_1OBJECT.html", "structcore_1_1Vector_1_1OBJECT" ]
 ];

@@ -1,9 +1,0 @@
-<map id="core::string_t::operator+=" name="core::string_t::operator+=">
-<area shape="rect" id="Node000001" title="Concatenates another string_t to this string_t." alt="" coords="5,63,197,88"/>
-<area shape="rect" id="Node000002" href="$namespacecore_1_1str.html#a074237c8c4bbd8ddc9eb5c523e2d89c7" title="Concatenates two C&#45;style strings." alt="" coords="271,5,374,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,60,259,32,260,37,152,65"/>
-<area shape="rect" id="Node000003" href="$classcore_1_1vector__t.html#aa291642dd80889f2f866c483ad486253" title="Resizes the vector to a specified size." alt="" coords="245,55,400,95"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="198,73,231,73,231,78,198,78"/>
-<area shape="rect" id="Node000004" href="$classcore_1_1vector__t.html#a57178e5b05075e5706a9715ba9e719c1" title="Gets the allocated size of the vector." alt="" coords="245,119,400,159"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="147,86,241,113,239,118,146,91"/>
-</map>

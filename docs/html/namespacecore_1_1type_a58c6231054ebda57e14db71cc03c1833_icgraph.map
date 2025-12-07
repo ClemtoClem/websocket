@@ -2,33 +2,33 @@
 <area shape="rect" id="Node000001" title=" " alt="" coords="468,431,631,457"/>
 <area shape="rect" id="Node000002" href="$namespacecore_1_1type.html#a993db757a2027c4d8c9ee17a3e096517" title="Adds rvalue reference to a value." alt="" coords="243,5,409,45"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="544,418,537,347,518,251,502,200,480,149,453,101,418,59,403,48,406,43,422,55,457,98,485,147,507,198,523,250,542,347,550,417"/>
-<area shape="rect" id="Node000003" href="$namespacecore_1_1type.html#a830b521cb9bd5a93b0c491fb8266b419" title="Binds a pointer to a new ptr." alt="" coords="265,70,387,95"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1type.html#ad097601f039cdfd32e586dca2fe2429d" title="Binds a pointer to a new ptr." alt="" coords="265,70,387,95"/>
 <area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="543,418,534,355,514,271,497,227,476,184,450,143,418,109,403,99,386,92,388,87,406,94,422,105,454,140,481,181,502,225,519,270,540,354,549,417"/>
-<area shape="rect" id="Node000004" href="$namespacecore_1_1type.html#afc087b1e236533639e5629d1ae32f783" title="Binds a value to a new ptr." alt="" coords="265,119,387,145"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1type.html#a44acee8fc8631c2cf2b106a4ffc41f7b" title="Binds a value to a new ptr." alt="" coords="265,119,387,145"/>
 <area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="542,419,530,364,507,293,491,256,471,220,447,187,418,158,403,148,387,142,388,137,406,144,422,154,451,183,475,217,496,254,512,291,535,363,547,418"/>
-<area shape="rect" id="Node000005" href="$namespacecore_1_1type.html#aa61b682aa819b4cba708c48648963ab6" title="Casts a ptr to a different type." alt="" coords="265,169,387,194"/>
+<area shape="rect" id="Node000005" href="$namespacecore_1_1type.html#a45560b712f2c869cd015caf3ea13bed3" title="Casts a ptr to a different type." alt="" coords="265,169,387,194"/>
 <area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="539,419,524,373,500,315,465,257,443,230,418,208,386,192,389,187,422,203,447,227,469,254,505,313,529,371,544,417"/>
 <area shape="rect" id="Node000006" href="$namespacecore_1_1type.html#a99b78146ecbf7e59419aaba53f692c91" title="Casts a pointer to a different type." alt="" coords="265,218,387,243"/>
 <area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="535,419,518,383,493,338,459,294,419,257,386,242,389,237,421,252,463,291,497,335,523,380,540,417"/>
 <area shape="rect" id="Node000007" href="$namespacecore_1_1type.html#a3c39afab8813a9aa38461c4c3b9108ec" title="Casts a value to a different type." alt="" coords="265,267,387,293"/>
 <area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="530,422,484,364,453,333,419,308,387,294,389,289,421,303,457,329,488,360,534,418"/>
-<area shape="rect" id="Node000008" href="$classcore_1_1atomic__t.html#a8eeda7ff602514b432447a096b40879b" title=" " alt="" coords="236,317,416,357"/>
+<area shape="rect" id="Node000008" href="$classcore_1_1Atomic.html#acfc21a0241da91c9808f1815ca95249b" title=" " alt="" coords="241,317,411,357"/>
 <area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="516,426,471,399,419,372,390,360,392,355,421,367,473,394,519,421"/>
 <area shape="rect" id="Node000009" href="$namespacecore_1_1type.html#a04da313edf01e6657dd42e6a264bcb3f" title="Copies a value by removing its reference." alt="" coords="263,382,389,407"/>
 <area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="478,431,384,410,385,405,479,426"/>
 <area shape="rect" id="Node000011" href="$structcore_1_1type_1_1list.html#ad82a4589ee848b6b204fa5cbd38e7ca8" title="Gets the end iterator of the list." alt="" coords="253,431,399,457"/>
 <area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="454,447,400,447,400,441,454,441"/>
-<area shape="rect" id="Node000012" href="$classcore_1_1atomic__t.html#abf510217b83bf9dd20afb22226f0d63d" title=" " alt="" coords="233,481,419,506"/>
+<area shape="rect" id="Node000012" href="$classcore_1_1Atomic.html#ae0d4838b8a62624bd093bcfef37d901a" title=" " alt="" coords="238,481,414,506"/>
 <area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="479,462,385,483,384,478,478,457"/>
 <area shape="rect" id="Node000014" href="$namespacecore_1_1type.html#a46249cd57b43e0b44c7bfb9fdfc2a244" title=" " alt="" coords="245,531,407,571"/>
 <area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="518,466,473,493,421,520,389,533,387,528,419,515,470,488,515,462"/>
-<area shape="rect" id="Node000015" href="$classcore_1_1atomic__t.html#a0770a5f715bdfbb771191e32d01ffcd0" title=" " alt="" coords="251,595,401,621"/>
+<area shape="rect" id="Node000015" href="$classcore_1_1Atomic.html#afb6206c53c219d3dbf5675958b4817a1" title=" " alt="" coords="256,595,396,621"/>
 <area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="534,470,488,528,457,559,421,585,393,598,391,593,419,580,453,555,484,524,530,466"/>
 <area shape="rect" id="Node000017" href="$namespacecore_1_1type.html#ace0e215671dc2f398bc4ed923c75ec09" title="Moves a value by removing its reference." alt="" coords="260,645,392,670"/>
 <area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="540,471,523,507,497,552,463,596,422,634,394,648,391,644,418,630,459,593,492,549,518,505,535,468"/>
-<area shape="rect" id="Node000023" href="$classcore_1_1stdio_1_1ostream__t.html#a3f5e97960970e40bfa6066ac10916763" title=" " alt="" coords="250,695,402,735"/>
+<area shape="rect" id="Node000023" href="$classcore_1_1stdio_1_1Ostream.html#ab268bea4d54841638fb8198dafc1debd" title=" " alt="" coords="249,695,403,735"/>
 <area shape="poly" id="edge22_Node000001_Node000023" title=" " alt="" coords="543,471,528,516,503,573,468,632,446,659,422,683,402,697,399,692,418,679,442,656,463,629,498,571,523,514,538,469"/>
-<area shape="rect" id="Node000024" href="$structcore_1_1type_1_1list.html#a42fb6fa920de5a624588cde99a67dfd5" title="array_t index operator." alt="" coords="232,759,420,785"/>
+<area shape="rect" id="Node000024" href="$structcore_1_1type_1_1list.html#a42fb6fa920de5a624588cde99a67dfd5" title="Array index operator." alt="" coords="232,759,420,785"/>
 <area shape="poly" id="edge23_Node000001_Node000024" title=" " alt="" coords="547,471,536,529,514,604,497,643,477,682,452,717,422,749,401,761,399,757,418,745,448,714,472,679,492,641,509,602,531,527,542,470"/>
 <area shape="rect" id="Node000025" href="$structcore_1_1type_1_1list.html#a21477465046da2fdf5d613efcd23e952" title="Gets the size of the list." alt="" coords="251,809,401,834"/>
 <area shape="poly" id="edge24_Node000001_Node000025" title=" " alt="" coords="549,471,541,537,521,626,504,673,483,719,456,762,422,799,402,812,399,808,418,795,451,759,478,716,499,671,516,624,536,536,544,470"/>
@@ -36,18 +36,18 @@
 <area shape="poly" id="edge25_Node000001_Node000026" title=" " alt="" coords="551,471,545,545,527,647,511,701,489,755,459,805,422,849,392,866,390,861,418,845,455,802,484,753,506,700,522,645,540,544,545,470"/>
 <area shape="rect" id="Node000010" href="$namespacecore_1_1type.html#af3157f16a00f0d74d9452e4c83773970" title="Forwards a value by removing its reference." alt="" coords="22,382,167,407"/>
 <area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="249,397,168,397,168,392,249,392"/>
-<area shape="rect" id="Node000013" href="$classcore_1_1semaphore__t.html#a559f34dea2caeaaa5591592bcfd0ee1b" title="Posts to the semaphore." alt="" coords="5,481,184,506"/>
-<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="219,496,184,496,184,491,219,491"/>
-<area shape="rect" id="Node000016" href="$classcore_1_1semaphore__t.html#aacd649bf0d851eecec202e4964bb132e" title="Gets the current count of the semaphore." alt="" coords="19,531,170,571"/>
-<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="260,595,169,572,171,567,262,589"/>
+<area shape="rect" id="Node000013" href="$classcore_1_1Semaphore.html#adf1c9c6383cfdfbddc383d5c021091b7" title="Posts to the semaphore." alt="" coords="11,481,179,506"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="224,496,179,496,179,491,224,491"/>
+<area shape="rect" id="Node000016" href="$classcore_1_1Semaphore.html#aa4badb5105e4afc88437b71019848360" title="Gets the current count of the semaphore." alt="" coords="14,531,175,571"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="260,595,175,573,176,568,262,589"/>
 <area shape="rect" id="Node000018" href="$namespacecore_1_1type.html#a9389f5cb1275d21d12bfcde2359272c0" title="Forwards a value by removing its reference." alt="" coords="22,595,167,621"/>
 <area shape="poly" id="edge17_Node000017_Node000018" title=" " alt="" coords="252,644,155,623,156,618,253,639"/>
-<area shape="rect" id="Node000019" href="$classcore_1_1pipe__t.html#a165afd5ac58cd0a17ca565c4d62248f6" title="Move assignment operator for pipe_t." alt="" coords="9,645,181,670"/>
-<area shape="poly" id="edge18_Node000017_Node000019" title=" " alt="" coords="246,660,181,660,181,655,246,655"/>
-<area shape="rect" id="Node000020" href="$classcore_1_1ptr__t.html#ac1b9f32adbbf4cb7c3ed394379734714" title="Move assignment operator." alt="" coords="13,694,176,719"/>
+<area shape="rect" id="Node000019" href="$classcore_1_1Pipe.html#aa0090e4dd2ac2227d9bfa4a7c99886ed" title="Move assignment operator for Pipe." alt="" coords="15,645,175,670"/>
+<area shape="poly" id="edge18_Node000017_Node000019" title=" " alt="" coords="246,660,175,660,175,655,246,655"/>
+<area shape="rect" id="Node000020" href="$classcore_1_1Pointer.html#a3d2a583787430b47c632757fac25749c" title="Move assignment operator." alt="" coords="5,694,184,719"/>
 <area shape="poly" id="edge19_Node000017_Node000020" title=" " alt="" coords="253,675,156,697,155,691,252,670"/>
-<area shape="rect" id="Node000021" href="$classcore_1_1pipe__t.html#a6194a49c21fca3d3b833457467727dea" title="Move constructor for pipe_t." alt="" coords="21,743,168,769"/>
+<area shape="rect" id="Node000021" href="$classcore_1_1Pipe.html#a78b21d3eccda78ec9a21c3b53d5037a8" title="Move constructor for Pipe." alt="" coords="33,743,156,769"/>
 <area shape="poly" id="edge20_Node000017_Node000021" title=" " alt="" coords="249,677,233,685,219,696,210,708,201,721,185,733,157,746,155,741,183,728,197,717,206,705,215,693,231,680,247,673"/>
-<area shape="rect" id="Node000022" href="$classcore_1_1ptr__t.html#a2cb4dea56cbc2a764303c13a0e69ba04" title="Move constructor." alt="" coords="31,793,158,818"/>
-<area shape="poly" id="edge21_Node000017_Node000022" title=" " alt="" coords="249,675,234,685,223,696,216,708,211,733,205,758,197,771,186,783,160,798,157,793,182,779,193,768,200,756,205,731,211,706,219,693,230,681,246,670"/>
+<area shape="rect" id="Node000022" href="$classcore_1_1Pointer.html#a1c4d8af5924e01a79782831a503b47dc" title="Move constructor." alt="" coords="15,793,174,818"/>
+<area shape="poly" id="edge21_Node000017_Node000022" title=" " alt="" coords="249,675,234,685,223,696,216,708,211,733,205,758,197,771,186,783,167,795,164,790,182,779,193,768,200,756,205,731,211,706,219,693,230,681,246,670"/>
 </map>

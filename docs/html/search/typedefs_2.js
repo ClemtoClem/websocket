@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['larger_5ftype_0',['larger_type',['../structcore_1_1type_1_1max.html#af4258db8c9007c3458cd4d267669f47a',1,'core::type::max']]],
-  ['ld_1',['ld',['../coroutine_8hpp.html#a52eb8ebd51523f9793a2f527790f0892',1,'coroutine.hpp']]]
+  ['handler_0',['Handler',['../namespacecore_1_1net.html#ae54fe5e592d8c49f040bbd45a17d6d32',1,'core::net']]],
+  ['headers_1',['Headers',['../namespacecore_1_1net.html#a80376b19619619fd75f87df6c657c408',1,'core::net']]]
 ];

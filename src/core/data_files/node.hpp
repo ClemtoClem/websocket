@@ -8,12 +8,12 @@
 
 namespace core::data_file {
 
-class node_t {
+class Node {
 public:
     enum Type {
         NONE,
         ARRAY,
-        OBJECT,
+        NODE,
         BOOL,
         S8, U8,
         S16, U16,
@@ -23,40 +23,44 @@ public:
         STRING
     };
 
-    string_t get_name() const { return name_; }
-    ptr_t<node_t> get_parent() const { return parent_; }
-    optional_t<ptr_t<node_t>> get_child(const string_t& name) const {
-        return childs_.at(name);
+    String get_name() const { return hold_.name; }
+    Pointer<Node> get_parent() const { return hold_.parent; }
+    Optional<Pointer<Node>> get_child(const String& name) const {
+        return hold_.childs.at(name);
     }
 
 protected:
-    node_t(Type type, const string_t& name) : type_(type), name_(name) {}
+    Node(Type type, const String& name) noexcept {
+        hold_ = Pointer<HOLD>(new HOLD{});
+    }
 
-    virtual ~node_t() {};
-
-    struct OBJECT {
-        Type type_;
-        string_t name_;
-        ptr_t<node_t> parent_;
-        map_t<string_t, ptr_t<node_t>> childs_;
+    virtual ~Node() {
+        // Destruction automatique par Pointer
     };
 
-    ptr_t<OBJECT> obj;
+    struct HOLD {
+        Type type;
+        String name;
+        Pointer<Node> parent;
+        Map<String, Pointer<Node>> childs;
+    };
 
-    void _copy_(const node_t& other) noexcept {
-        obj = other.obj;
+    Pointer<HOLD> hold_;
+
+    void _copy_(const Node& other) noexcept {
+        hold_ = other.hold_;
     }
 };
 
-class node_none_t: public node_t {
+class NodeNone: public Node {
 public:
-    node_none_t(const string_t& name) : node_t(Type::NONE, name) {}
+    NodeNone(const String& name) : Node(Type::NONE, name) {}
 };
 
 template<typename T>
-class node_value_t: public node_t {
+class NodeValue: public Node {
 public:
-    node_value_t(Type type, const string_t& name, T value) : node_t(type, name), value_(value) {}
+    NodeValue(Type type, const String& name, T value) : Node(type, name), value_(value) {}
 
     T get_value() const { return value_; }
 
@@ -65,68 +69,74 @@ protected:
     T value_;
 };
 
-class node_bool_t: public node_value_t<bool> {
+class NodeBool: public NodeValue<bool> {
 public:
-    node_bool_t(const string_t& name, bool value = false) : node_value_t(node_t::Type::BOOL, name, value) {}
+    NodeBool(const String& name, bool value = false) : NodeValue(Node::Type::BOOL, name, value) {}
 };
 
-class node_s8_t: public node_value_t<s8> {
+class NodeS8: public NodeValue<s8> {
 public:
-    node_s8_t(const string_t& name, s8 value = 0) : node_value_t(node_t::Type::S8, name, value) {}
-
-};
-
-class node_u8_t: public node_value_t<u8> {
-public:
-    node_u8_t(const string_t& name, u8 value = 0) : node_value_t(node_t::Type::U8, name, value) {}
+    NodeS8(const String& name, s8 value = 0) : NodeValue(Node::Type::S8, name, value) {}
 
 };
 
-class node_s16_t: public node_value_t<s16> {
+class NodeU8: public NodeValue<u8> {
 public:
-    node_s16_t(const string_t& name, s16 value = 0) : node_value_t(node_t::Type::S16, name, value) {}
+    NodeU8(const String& name, u8 value = 0) : NodeValue(Node::Type::U8, name, value) {}
 
 };
 
-class node_u16_t: public node_value_t<u16> {
+class NodeS16: public NodeValue<s16> {
 public:
-    node_u16_t(const string_t& name, u16 value = 0) : node_value_t(node_t::Type::U16, name, value) {}
+    NodeS16(const String& name, s16 value = 0) : NodeValue(Node::Type::S16, name, value) {}
 
 };
 
-class node_s32_t: public node_value_t<s32> {
+class NodeU16: public NodeValue<u16> {
 public:
-    node_s32_t(const string_t& name, s32 value = 0) : node_value_t(node_t::Type::S32, name, value) {}
+    NodeU16(const String& name, u16 value = 0) : NodeValue(Node::Type::U16, name, value) {}
 
 };
 
-class node_u32_t: public node_value_t<u32> {
+class NodeS32: public NodeValue<s32> {
 public:
-    node_u32_t(const string_t& name, u32 value = 0) : node_value_t(node_t::Type::U32, name, value) {}
+    NodeS32(const String& name, s32 value = 0) : NodeValue(Node::Type::S32, name, value) {}
 
 };
 
-class node_s64_t: public node_value_t<s64> {
+class NodeU32: public NodeValue<u32> {
 public:
-    node_s64_t(const string_t& name, s64 value = 0) : node_value_t(node_t::Type::S64, name, value) {}
+    NodeU32(const String& name, u32 value = 0) : NodeValue(Node::Type::U32, name, value) {}
 
 };
 
-class node_u64_t: public node_value_t<u64> {
+class NodeS64: public NodeValue<s64> {
 public:
-    node_u64_t(const string_t& name, u64 value = 0) : node_value_t(node_t::Type::U64, name, value) {}
+    NodeS64(const String& name, s64 value = 0) : NodeValue(Node::Type::S64, name, value) {}
 
 };
 
-class node_f32_t: public node_value_t<f32> {
+class NodeU64: public NodeValue<u64> {
 public:
-    node_f32_t(const string_t& name, f32 value = 0.0f) : node_value_t(node_t::Type::F32, name, value) {}
+    NodeU64(const String& name, u64 value = 0) : NodeValue(Node::Type::U64, name, value) {}
 
 };
 
-class node_f64_t: public node_value_t<f64> {
+class NodeF32: public NodeValue<f32> {
 public:
-    node_f64_t(const string_t& name, f64 value = 0.0) : node_value_t(node_t::Type::F64, name, value) {}
+    NodeF32(const String& name, f32 value = 0.0f) : NodeValue(Node::Type::F32, name, value) {}
+
+};
+
+class NodeF64: public NodeValue<f64> {
+public:
+    NodeF64(const String& name, f64 value = 0.0) : NodeValue(Node::Type::F64, name, value) {}
+
+};
+
+class NodeF64: public NodeValue<String> {
+public:
+    NodeF64(const String& name, String value = "") : NodeValue(Node::Type::STRING, name, value) {}
 
 };
 

@@ -2,10 +2,10 @@
 
 namespace core::net {
 
-void router_t::on(const string_t &method, const string_t &path, handler_t handler) {
+void Router::on(const String &method, const String &path, Handler handler) {
 }
 
-void router_t::handle(request_t &req, response_t &res) {
+void Router::handle(request_t &req, Response &res) {
 }
 
 } /* namespace core::net */

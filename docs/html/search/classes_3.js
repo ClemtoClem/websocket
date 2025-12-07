@@ -1,7 +1,6 @@
 var searchData=
 [
-  ['false_5ftype_0',['false_type',['../structcore_1_1type_1_1false__type.html',1,'core::type']]],
-  ['file_5ft_1',['file_t',['../classcore_1_1file__t.html',1,'core']]],
-  ['function_5ft_2',['function_t',['../classcore_1_1function__t.html',1,'core']]],
-  ['function_5ft_3c_20void_20_3e_3',['function_t&lt; void &gt;',['../classcore_1_1function__t.html',1,'core']]]
+  ['enable_5fif_0',['enable_if',['../structcore_1_1type_1_1enable__if.html',1,'core::type']]],
+  ['enable_5fif_3c_20true_2c_20t_20_3e_1',['enable_if&lt; true, T &gt;',['../structcore_1_1type_1_1enable__if_3_01true_00_01T_01_4.html',1,'core::type']]],
+  ['eventloop_2',['EventLoop',['../classcore_1_1EventLoop.html',1,'core']]]
 ];

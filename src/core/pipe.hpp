@@ -21,20 +21,20 @@
 namespace core {
 
 /**
- * @class pipe_t
+ * @class Pipe
  * @brief A class representing a pipe for inter-process communication.
  *
  * This class provides functionality to create, read from, and write to a pipe.
  * It supports both Windows and POSIX systems.
  */
-class pipe_t {
+class Pipe {
 public:
     /**
      * @brief Constructs a new pipe.
      *
      * Initializes a pipe for inter-process communication.
      */
-    pipe_t() {
+    Pipe() {
 #if _KERNEL == CORE_KERNEL_WINDOWS
         if (!CreatePipe(&read_handle, &write_handle, nullptr, 0)) {
             read_handle = nullptr;
@@ -57,30 +57,30 @@ public:
     /**
      * @brief Destroys the pipe and closes any open handles or file descriptors.
      */
-    ~pipe_t() {
+    ~Pipe() {
         close();
     }
 
     // Non-copyable
-    pipe_t(const pipe_t&) = delete;
-    pipe_t& operator=(const pipe_t&) = delete;
+    Pipe(const Pipe&) = delete;
+    Pipe& operator=(const Pipe&) = delete;
 
     /**
-     * @brief Move constructor for pipe_t.
+     * @brief Move constructor for Pipe.
      *
-     * @param other The pipe_t object to move from.
+     * @param other The Pipe object to move from.
      */
-    pipe_t(pipe_t&& other) noexcept {
+    Pipe(Pipe&& other) noexcept {
         _move_(type::move(other));
     }
 
     /**
-     * @brief Move assignment operator for pipe_t.
+     * @brief Move assignment operator for Pipe.
      *
-     * @param other The pipe_t object to move from.
-     * @return pipe_t& A reference to this pipe_t object.
+     * @param other The Pipe object to move from.
+     * @return Pipe& A reference to this Pipe object.
      */
-    pipe_t& operator=(pipe_t&& other) noexcept {
+    Pipe& operator=(Pipe&& other) noexcept {
         if (this != &other) {
             close();
             _move_(type::move(other));
@@ -161,7 +161,7 @@ public:
      * @return s64 The number of bytes written, or -1 on error.
      */
     template<typename T>
-    s64 write(const ptr_t<T>& data) {
+    s64 write(const Pointer<T>& data) {
         return _write(data.get(), data.size() * sizeof(T));
     }
 
@@ -173,7 +173,7 @@ public:
      * @return s64 The number of bytes read, or -1 on error.
      */
     template<typename T>
-    s64 read(ptr_t<T>& buffer) {
+    s64 read(Pointer<T>& buffer) {
         return _read(buffer.get(), buffer.size() * sizeof(T));
     }
 
@@ -270,11 +270,11 @@ public:
 
 private:
     /**
-     * @brief Moves the contents of another pipe_t object into this one.
+     * @brief Moves the contents of another Pipe object into this one.
      *
-     * @param other The pipe_t object to move from.
+     * @param other The Pipe object to move from.
      */
-    void _move_(pipe_t&& other) {
+    void _move_(Pipe&& other) {
 #if _KERNEL == CORE_KERNEL_WINDOWS
         read_handle = other.read_handle;
         write_handle = other.write_handle;

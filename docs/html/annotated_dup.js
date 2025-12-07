@@ -1,8 +1,35 @@
 var annotated_dup =
 [
     [ "core", "namespacecore.html", [
+      [ "data_file", "namespacecore_1_1data__file.html", [
+        [ "Node", "classcore_1_1data__file_1_1Node.html", "classcore_1_1data__file_1_1Node" ],
+        [ "NodeBool", "classcore_1_1data__file_1_1NodeBool.html", "classcore_1_1data__file_1_1NodeBool" ],
+        [ "NodeF32", "classcore_1_1data__file_1_1NodeF32.html", "classcore_1_1data__file_1_1NodeF32" ],
+        [ "NodeF64", "classcore_1_1data__file_1_1NodeF64.html", "classcore_1_1data__file_1_1NodeF64" ],
+        [ "NodeNone", "classcore_1_1data__file_1_1NodeNone.html", "classcore_1_1data__file_1_1NodeNone" ],
+        [ "NodeS16", "classcore_1_1data__file_1_1NodeS16.html", "classcore_1_1data__file_1_1NodeS16" ],
+        [ "NodeS32", "classcore_1_1data__file_1_1NodeS32.html", "classcore_1_1data__file_1_1NodeS32" ],
+        [ "NodeS64", "classcore_1_1data__file_1_1NodeS64.html", "classcore_1_1data__file_1_1NodeS64" ],
+        [ "NodeS8", "classcore_1_1data__file_1_1NodeS8.html", "classcore_1_1data__file_1_1NodeS8" ],
+        [ "NodeU16", "classcore_1_1data__file_1_1NodeU16.html", "classcore_1_1data__file_1_1NodeU16" ],
+        [ "NodeU32", "classcore_1_1data__file_1_1NodeU32.html", "classcore_1_1data__file_1_1NodeU32" ],
+        [ "NodeU64", "classcore_1_1data__file_1_1NodeU64.html", "classcore_1_1data__file_1_1NodeU64" ],
+        [ "NodeU8", "classcore_1_1data__file_1_1NodeU8.html", "classcore_1_1data__file_1_1NodeU8" ],
+        [ "NodeValue", "classcore_1_1data__file_1_1NodeValue.html", "classcore_1_1data__file_1_1NodeValue" ]
+      ] ],
+      [ "net", "namespacecore_1_1net.html", [
+        [ "Client", "classcore_1_1net_1_1Client.html", "classcore_1_1net_1_1Client" ],
+        [ "request_t", "classcore_1_1net_1_1request__t.html", "classcore_1_1net_1_1request__t" ],
+        [ "Response", "classcore_1_1net_1_1Response.html", "classcore_1_1net_1_1Response" ],
+        [ "Router", "classcore_1_1net_1_1Router.html", "classcore_1_1net_1_1Router" ],
+        [ "Server", "classcore_1_1net_1_1Server.html", "classcore_1_1net_1_1Server" ],
+        [ "TCPSocket", "classcore_1_1net_1_1TCPSocket.html", "classcore_1_1net_1_1TCPSocket" ]
+      ] ],
       [ "stdio", "namespacecore_1_1stdio.html", [
-        [ "ostream_t", "classcore_1_1stdio_1_1ostream__t.html", "classcore_1_1stdio_1_1ostream__t" ]
+        [ "Ostream", "classcore_1_1stdio_1_1Ostream.html", "classcore_1_1stdio_1_1Ostream" ]
+      ] ],
+      [ "system", "namespacecore_1_1system.html", [
+        [ "Device", "classcore_1_1system_1_1Device.html", "classcore_1_1system_1_1Device" ]
       ] ],
       [ "type", "namespacecore_1_1type.html", [
         [ "add_const", "structcore_1_1type_1_1add__const.html", "structcore_1_1type_1_1add__const" ],
@@ -133,21 +160,25 @@ var annotated_dup =
         [ "remove_volatile< volatile T >", "structcore_1_1type_1_1remove__volatile_3_01volatile_01T_01_4.html", "structcore_1_1type_1_1remove__volatile_3_01volatile_01T_01_4" ],
         [ "true_type", "structcore_1_1type_1_1true__type.html", "structcore_1_1type_1_1true__type" ]
       ] ],
-      [ "array_t", "classcore_1_1array__t.html", "classcore_1_1array__t" ],
-      [ "atomic_t", "classcore_1_1atomic__t.html", "classcore_1_1atomic__t" ],
-      [ "circular_vector_t", "classcore_1_1circular__vector__t.html", "classcore_1_1circular__vector__t" ],
-      [ "file_t", "classcore_1_1file__t.html", "classcore_1_1file__t" ],
-      [ "function_t", "classcore_1_1function__t.html", "classcore_1_1function__t" ],
-      [ "map_t", "classcore_1_1map__t.html", "classcore_1_1map__t" ],
-      [ "optional_t", "classcore_1_1optional__t.html", "classcore_1_1optional__t" ],
-      [ "pair_t", "classcore_1_1pair__t.html", "classcore_1_1pair__t" ],
-      [ "pipe_t", "classcore_1_1pipe__t.html", "classcore_1_1pipe__t" ],
-      [ "ptr_t", "classcore_1_1ptr__t.html", "classcore_1_1ptr__t" ],
-      [ "queue_t", "classcore_1_1queue__t.html", "classcore_1_1queue__t" ],
-      [ "semaphore_t", "classcore_1_1semaphore__t.html", "classcore_1_1semaphore__t" ],
-      [ "string_t", "classcore_1_1string__t.html", "classcore_1_1string__t" ],
-      [ "thread_t", "classcore_1_1thread__t.html", "classcore_1_1thread__t" ],
-      [ "vector_t", "classcore_1_1vector__t.html", "classcore_1_1vector__t" ]
+      [ "Array", "classcore_1_1Array.html", "classcore_1_1Array" ],
+      [ "Atomic", "classcore_1_1Atomic.html", "classcore_1_1Atomic" ],
+      [ "CircularVector", "classcore_1_1CircularVector.html", "classcore_1_1CircularVector" ],
+      [ "EventLoop", "classcore_1_1EventLoop.html", "classcore_1_1EventLoop" ],
+      [ "File", "classcore_1_1File.html", "classcore_1_1File" ],
+      [ "Function", "classcore_1_1Function.html", null ],
+      [ "Function< V(T...)>", "classcore_1_1Function_3_01V_07T_8_8_8_08_4.html", "classcore_1_1Function_3_01V_07T_8_8_8_08_4" ],
+      [ "IOHandle", "classcore_1_1IOHandle.html", "classcore_1_1IOHandle" ],
+      [ "Map", "classcore_1_1Map.html", "classcore_1_1Map" ],
+      [ "monitored_handle_t", "structcore_1_1monitored__handle__t.html", "structcore_1_1monitored__handle__t" ],
+      [ "Optional", "classcore_1_1Optional.html", "classcore_1_1Optional" ],
+      [ "Pair", "classcore_1_1Pair.html", "classcore_1_1Pair" ],
+      [ "Pipe", "classcore_1_1Pipe.html", "classcore_1_1Pipe" ],
+      [ "Pointer", "classcore_1_1Pointer.html", "classcore_1_1Pointer" ],
+      [ "Queue", "classcore_1_1Queue.html", "classcore_1_1Queue" ],
+      [ "Semaphore", "classcore_1_1Semaphore.html", "classcore_1_1Semaphore" ],
+      [ "String", "classcore_1_1String.html", "classcore_1_1String" ],
+      [ "Thread", "classcore_1_1Thread.html", "classcore_1_1Thread" ],
+      [ "Vector", "classcore_1_1Vector.html", "classcore_1_1Vector" ]
     ] ],
     [ "is_array", "structis__array.html", null ],
     [ "is_array< T[]>", "structis__array_3_01T_0f_0e_4.html", null ],
@@ -174,6 +205,6 @@ var annotated_dup =
     [ "is_same< T, T >", "structis__same_3_01T_00_01T_01_4.html", null ],
     [ "is_signed< s32 >", "structis__signed_3_01s32_01_4.html", null ],
     [ "is_unsigned< u32 >", "structis__unsigned_3_01u32_01_4.html", null ],
-    [ "mutex_t", "classmutex__t.html", null ],
+    [ "Mutex", "classMutex.html", null ],
     [ "remove_pointer< T *const >", "structremove__pointer_3_01T_01_5const_01_4.html", null ]
 ];

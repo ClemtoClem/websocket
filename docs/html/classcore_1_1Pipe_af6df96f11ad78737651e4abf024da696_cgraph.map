@@ -1,0 +1,6 @@
+<map id="core::Pipe::~Pipe" name="core::Pipe::~Pipe">
+<area shape="rect" id="Node000001" title="Destroys the pipe and closes any open handles or file descriptors." alt="" coords="5,29,139,55"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Pipe.html#af99db701b3e8b45263ceaec46a7e8efb" title="Closes the pipe." alt="" coords="187,29,315,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,39,173,39,173,45,139,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="221,31,215,21,218,11,230,5,251,3,275,6,286,15,282,19,273,11,251,8,232,10,222,15,220,20,225,28"/>
+</map>

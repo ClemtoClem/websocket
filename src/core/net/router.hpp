@@ -13,19 +13,19 @@
 namespace core::net {
 
 // Le type de callback que vos utilisateurs fourniront
-using handler_t = function_t<void(request_t&, response_t&)>;
+using Handler = Function<void(request_t&, Response&)>;
 
-class router_t {
+class Router {
 private:
     // Une map pour les routes GET, une pour les POST, etc.
-    map_t<string_t, handler_t> get_routes_;
-    map_t<string_t, handler_t> post_routes_;
+    Map<String, Handler> get_routes_;
+    Map<String, Handler> post_routes_;
     
 public:
-    void on(const string_t& method, const string_t& path, handler_t handler);
+    void on(const String& method, const String& path, Handler handler);
 
     // Trouve et exécute le bon handler pour une requête
-    void handle(request_t& req, response_t& res);
+    void handle(request_t& req, Response& res);
 };
 
 } /* namespace core::net */

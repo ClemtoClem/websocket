@@ -10,7 +10,7 @@ var searchData=
   ['add_5freference_7',['add_reference',['../structcore_1_1type_1_1add__reference.html',1,'core::type']]],
   ['add_5frvalue_5freference_8',['add_rvalue_reference',['../structcore_1_1type_1_1add__rvalue__reference.html',1,'core::type']]],
   ['add_5fvolatile_9',['add_volatile',['../structcore_1_1type_1_1add__volatile.html',1,'core::type']]],
-  ['array_5ft_10',['array_t',['../classcore_1_1array__t.html',1,'core']]],
-  ['atomic_5ft_11',['atomic_t',['../classcore_1_1atomic__t.html',1,'core']]],
-  ['atomic_5ft_3c_20u32_20_3e_12',['atomic_t&lt; u32 &gt;',['../classcore_1_1atomic__t.html',1,'core']]]
+  ['array_10',['Array',['../classcore_1_1Array.html',1,'core']]],
+  ['atomic_11',['Atomic',['../classcore_1_1Atomic.html',1,'core']]],
+  ['atomic_3c_20u32_20_3e_12',['Atomic&lt; u32 &gt;',['../classcore_1_1Atomic.html',1,'core']]]
 ];

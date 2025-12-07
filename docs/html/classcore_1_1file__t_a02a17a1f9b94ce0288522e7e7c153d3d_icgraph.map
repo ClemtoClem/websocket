@@ -1,9 +1,0 @@
-<map id="core::file_t::write" name="core::file_t::write">
-<area shape="rect" id="Node000001" title=" " alt="" coords="392,31,523,56"/>
-<area shape="rect" id="Node000002" href="$classcore_1_1file__t.html#a6a4ad6d606f1553f41765679e4d3353e" title=" " alt="" coords="199,31,344,56"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="378,46,345,46,345,41,378,41"/>
-<area shape="rect" id="Node000003" href="$classcore_1_1file__t.html#abeed0477193f0075ef37257641aa458a" title=" " alt="" coords="9,5,147,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="185,35,147,30,148,24,185,29"/>
-<area shape="rect" id="Node000004" href="$classcore_1_1file__t.html#a8cf23f79b937f53742bdd13df7e937e6" title=" " alt="" coords="5,55,151,80"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="185,57,152,61,151,56,185,51"/>
-</map>

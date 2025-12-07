@@ -1,0 +1,5 @@
+<map id="core::string::to_wchar" name="core::string::to_wchar">
+<area shape="rect" id="Node000001" title="Converts a String to a wide character." alt="" coords="5,5,168,31"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Vector.html#a85a7a062114fc9b5928bab837fcd2620" title="Checks if the vector is empty." alt="" coords="216,5,365,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,15,202,15,202,21,168,21"/>
+</map>

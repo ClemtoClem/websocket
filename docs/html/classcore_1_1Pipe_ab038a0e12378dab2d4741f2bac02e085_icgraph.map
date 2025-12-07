@@ -1,0 +1,6 @@
+<map id="core::Pipe::read" name="core::Pipe::read">
+<area shape="rect" id="Node000001" title="Reads data from the pipe." alt="" coords="184,5,307,31"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Pipe.html#a65c5b4a2b4a4ce5c0cb6198f1cff34f7" title="Reads raw data from the pipe." alt="" coords="5,5,136,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,30,136,29,137,24,170,24"/>
+<area shape="poly" id="edge2_Node000002_Node000001" title=" " alt="" coords="150,6,184,7,184,12,150,12"/>
+</map>

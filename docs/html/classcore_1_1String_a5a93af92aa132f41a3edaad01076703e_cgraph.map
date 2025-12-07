@@ -1,0 +1,5 @@
+<map id="core::String::String" name="core::String::String">
+<area shape="rect" id="Node000001" title="Constructs a String from a C&#45;style string with a specified size." alt="" coords="5,5,148,31"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1str.html#af9caed6614e2f8d2e52202c114077de1" title="Copies a C&#45;style string." alt="" coords="196,5,311,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,15,182,15,182,21,148,21"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="core::Vector::Vector" name="core::Vector::Vector">
+<area shape="rect" id="Node000001" title="Constructor from a single element." alt="" coords="5,5,153,31"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Pointer.html#af860b19a2d65e31de70ba4998c2aec4c" title=" " alt="" coords="201,5,349,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="154,15,187,15,187,21,154,21"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1mem.html#a790032686ffff0fec6afa2094f44f768" title="Sets the bytes of the block of memory pointed by pointer to the specified value." alt="" coords="397,5,513,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="350,15,384,15,384,21,350,21"/>
+</map>

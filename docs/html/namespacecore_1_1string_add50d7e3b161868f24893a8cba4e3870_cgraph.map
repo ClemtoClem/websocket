@@ -1,9 +1,0 @@
-<map id="core::string::to_addr" name="core::string::to_addr">
-<area shape="rect" id="Node000001" title="Converts a string_t to an address." alt="" coords="5,55,157,80"/>
-<area shape="rect" id="Node000002" href="$classcore_1_1vector__t.html#aecca8f97de6930e9504a68a6e9927ef9" title="Checks if the vector is empty." alt="" coords="205,5,367,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,52,219,31,220,37,135,57"/>
-<area shape="rect" id="Node000003" href="$classcore_1_1string__t.html#a3114b21f2e3470693789cf15b6fe02d0" title="Gets to char array pointer." alt="" coords="219,55,353,80"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="158,65,205,65,205,70,158,70"/>
-<area shape="rect" id="Node000004" href="$namespacecore_1_1str.html#a1d4eb10667f05217e10d7e5ab38d697c" title="Converts a string stored in a ptr_t to a 64&#45;bit unsigned integer." alt="" coords="223,104,349,129"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="135,77,220,98,219,103,134,83"/>
-</map>

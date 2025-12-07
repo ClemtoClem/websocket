@@ -20,9 +20,9 @@ namespace core {
  * @tparam Value The type of the value.
  */
 template <typename Key, typename Value>
-class map_t {
+class Map {
 public:
-    map_t() noexcept;
+    Map() noexcept;
 
     /* --------------------------------------------------------------------- */
 
@@ -36,23 +36,23 @@ public:
     /**
      * @brief Accesses the value at a specified index.
      * @param index The index of the value to access.
-     * @return A optional_t to the value at the specified index.
+     * @return A Optional to the value at the specified index.
      */
-    optional_t<Value> get(u64 index);
+    Optional<Value> get(u64 index);
 
     /**
      * @brief Retrieves the value associated with a key.
      * @param key The key.
      * @return An optional containing the value associated with the key, or an empty optional if the key is not found.
      */
-    optional_t<Value> at(const Key& key);
+    Optional<Value> at(const Key& key);
 
     /**
      * @brief Overload of the [] operator to access the value associated with a key.
      * @param key The key.
      * @return An optional containing the value associated with the key, or an empty optional if the key is not found.
      */
-    optional_t<Value> operator[](const Key& key);
+    Optional<Value> operator[](const Key& key);
 
     /* --------------------------------------------------------------------- */
 
@@ -89,13 +89,13 @@ public:
 
 protected:
 
-    struct OBJECT {
-        queue_t<pair_t<Key, Value>> queue_; /**< Queue of key-value pairs. */
+    struct HOLD {
+        Queue<Pair<Key, Value>> queue; /**< Queue of key-value pairs. */
     };
 
-    ptr_t<OBJECT> obj; /**< Pointer to the node. */
+    Pointer<HOLD> hold_; /**< Pointer to the node. */
 
-    void _copy_(const map_t& other) noexcept;
+    void _copy_(const Map& other) noexcept;
 };
 
 }

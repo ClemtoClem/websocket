@@ -1,5 +1,0 @@
-<map id="core::str::to_ld" name="core::str::to_ld">
-<area shape="rect" id="Node000001" title="Converts a string stored in a ptr_t to a long double." alt="" coords="185,5,300,31"/>
-<area shape="rect" id="Node000002" href="$namespacecore_1_1string.html#aad941d78f7cd8876078e6e3bc13b1185" title="Converts a string_t to a ld." alt="" coords="5,5,137,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,21,137,21,137,15,172,15"/>
-</map>

@@ -1,14 +1,17 @@
 var searchData=
 [
-  ['read_0',['read',['../classcore_1_1pipe__t.html#a266225dea438c2381ebb6868b3302cea',1,'core::pipe_t::read()'],['../classcore_1_1file__t.html#a29553d40183491d05bbaebd6cc71b01d',1,'core::file_t::read(u64 size=CHUNK_SIZE) const noexcept']]],
-  ['read_5fchar_1',['read_char',['../classcore_1_1file__t.html#abc65133a44ebe5b9d3e277d6d11bcf33',1,'core::file_t']]],
-  ['read_5fline_2',['read_line',['../classcore_1_1file__t.html#a9194bbc573b01a05cf6ebc1e64866937',1,'core::file_t']]],
-  ['read_5funtil_3',['read_until',['../classcore_1_1file__t.html#ae0abcff57a7f288fa48b568d3c0ec430',1,'core::file_t']]],
-  ['remove_4',['remove',['../classcore_1_1map__t.html#adb891342a20c3a824a05893afc7f00f4',1,'core::map_t::remove()'],['../classcore_1_1queue__t.html#a2a72dcee28ef4ff2587843b37a248070',1,'core::queue_t::remove(u64 index)'],['../classcore_1_1queue__t.html#acbdc0629b20a79cffd263244c3808840',1,'core::queue_t::remove(u64 begin, u64 len)']]],
-  ['replace_5',['replace',['../classcore_1_1string__t.html#a8ef34135d5f7c2d7404bacbb26d9cacd',1,'core::string_t']]],
-  ['reset_6',['reset',['../namespacecore_1_1stdio.html#a8529a1f3a74d5182bdb2478ca231c4fd',1,'core::stdio::reset()'],['../classcore_1_1ptr__t.html#a970bfab779e15771721c2fb1051bdf52',1,'core::ptr_t::reset()'],['../classcore_1_1file__t.html#ac6ac3aa767daedf9bd604441a677991e',1,'core::file_t::reset()']]],
-  ['resize_7',['resize',['../classcore_1_1array__t.html#a586feb12a9070f8e51d65409d07b98a5',1,'core::array_t::resize()'],['../classcore_1_1circular__vector__t.html#a1243426801620e92b027bf92c854b92f',1,'core::circular_vector_t::resize()'],['../classcore_1_1ptr__t.html#ae66ba17595f64d97601d2a154b939218',1,'core::ptr_t::resize()'],['../classcore_1_1vector__t.html#aa291642dd80889f2f866c483ad486253',1,'core::vector_t::resize()']]],
-  ['resume_8',['resume',['../classcore_1_1file__t.html#a4577f44c73647911e64dd55616bd4015',1,'core::file_t']]],
-  ['reverse_9',['reverse',['../classcore_1_1string__t.html#ab36f372e614ba1f925a1150fed1fb9f1',1,'core::string_t']]],
-  ['rotate_10',['rotate',['../classcore_1_1circular__vector__t.html#af6793ea74a5b0366a3450d9cbfd633c5',1,'core::circular_vector_t']]]
+  ['read_0',['read',['../classcore_1_1Pipe.html#ab038a0e12378dab2d4741f2bac02e085',1,'core::Pipe::read()'],['../classcore_1_1File.html#acdb034cc24cff25fe68c0a36af5d7273',1,'core::File::read(u64 size=CHUNK_SIZE) const noexcept']]],
+  ['read_5fchar_1',['read_char',['../classcore_1_1File.html#a80cd3ea3aa9f7b4aa4fa0f9e6b746ad8',1,'core::File']]],
+  ['read_5fline_2',['read_line',['../classcore_1_1File.html#a6049da0ae355d6e5abfd2b9785d14064',1,'core::File']]],
+  ['read_5fsome_3',['read_some',['../classcore_1_1net_1_1TCPSocket.html#a7afbac773eef9b6ef623ab4543beac57',1,'core::net::TCPSocket']]],
+  ['read_5funtil_4',['read_until',['../classcore_1_1File.html#add15e4754ce84e060655ca99ef5f1cab',1,'core::File']]],
+  ['register_5fhandle_5',['register_handle',['../classcore_1_1EventLoop.html#a195408cebe5f186cc5633852907cc5ac',1,'core::EventLoop']]],
+  ['remove_6',['remove',['../classcore_1_1Map.html#adcf147544715fd4b649925dcbd9fd019',1,'core::Map::remove()'],['../classcore_1_1Queue.html#a17eb042da9e41485340cdc7e345c548f',1,'core::Queue::remove(u64 index)'],['../classcore_1_1Queue.html#abb4464501eaf66bf325178ca69ae6d12',1,'core::Queue::remove(u64 begin, u64 len)']]],
+  ['replace_7',['replace',['../classcore_1_1String.html#a2671a9198f7df6b9a26669b07a51fbd1',1,'core::String']]],
+  ['reset_8',['reset',['../namespacecore_1_1stdio.html#a8529a1f3a74d5182bdb2478ca231c4fd',1,'core::stdio::reset()'],['../classcore_1_1Pointer.html#a6f9fbb736f1db77696967cab19dfeb79',1,'core::Pointer::reset()'],['../classcore_1_1File.html#ae7c63f86223547c676d63a7925870642',1,'core::File::reset()']]],
+  ['resize_9',['resize',['../classcore_1_1Array.html#a6f413e97483cfde818ab3ee61d8e1d1e',1,'core::Array::resize()'],['../classcore_1_1CircularVector.html#a3be44ad1b81778ea4f42fd2b8985f0da',1,'core::CircularVector::resize()'],['../classcore_1_1Pointer.html#a128f4700c0a9de313ebcd3836c3d616f',1,'core::Pointer::resize()'],['../classcore_1_1Vector.html#a1894621c24b1ff3d574ac1f9bbe5dec9',1,'core::Vector::resize()']]],
+  ['resume_10',['resume',['../classcore_1_1File.html#a245e3a24174c48e170afc35f3b36819f',1,'core::File']]],
+  ['reverse_11',['reverse',['../classcore_1_1String.html#adab994846bb6f6ba38cbdf6c7c1c73f1',1,'core::String']]],
+  ['rotate_12',['rotate',['../classcore_1_1CircularVector.html#a77223d429c5597fcf92605509185cde9',1,'core::CircularVector']]],
+  ['run_13',['run',['../classcore_1_1EventLoop.html#a8dea7724dd4ae48bb675cc54836286cb',1,'core::EventLoop']]]
 ];

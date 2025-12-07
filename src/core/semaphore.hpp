@@ -15,18 +15,18 @@ namespace core {
 /**
  * @brief A cross-platform semaphore class.
  */
-class semaphore_t {
+class Semaphore {
 public:
     /**
-     * @brief Constructor for semaphore_t.
+     * @brief Constructor for Semaphore.
      * @param initial_count The initial count.
      */
-    semaphore_t(u32 initial_count);
+    Semaphore(u32 initial_count);
 
     /**
-     * @brief Destructor for semaphore_t.
+     * @brief Destructor for Semaphore.
      */
-    ~semaphore_t();
+    ~Semaphore();
 
     /**
      * @brief Waits on the semaphore.
@@ -50,7 +50,7 @@ private:
 #elif _KERNEL == CORE_KERNEL_POSIX
     sem_t semaphore_;
 #endif
-    atomic_t<u32> count_;
+    Atomic<u32> count_;
 };
 
 }

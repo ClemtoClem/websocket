@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['wait_0',['wait',['../classcore_1_1semaphore__t.html#a827661be3cf87fb498239da90fb04d1e',1,'core::semaphore_t']]],
+  ['wait_0',['wait',['../classcore_1_1Semaphore.html#ab4efa9a549ab7c2b4c69e486350db2bc',1,'core::Semaphore']]],
   ['warn_1',['warn',['../namespacecore_1_1stdio.html#a87818994e7bb26f5ad9aaa6e082ca89b',1,'core::stdio']]],
-  ['write_2',['write',['../classcore_1_1file__t.html#a02a17a1f9b94ce0288522e7e7c153d3d',1,'core::file_t::write()'],['../classcore_1_1pipe__t.html#ab1f315b32e2aac1afd4ed5f3a3eb8ecc',1,'core::pipe_t::write()']]]
+  ['write_2',['write',['../classcore_1_1File.html#a066d6a436962459c04d7729cf126e02e',1,'core::File::write()'],['../classcore_1_1net_1_1TCPSocket.html#a96830dbf505e55af575f3d60a031b563',1,'core::net::TCPSocket::write()'],['../classcore_1_1Pipe.html#a19ce419f7656c7b3a8f8aca237e634aa',1,'core::Pipe::write()']]]
 ];

@@ -1,9 +1,9 @@
 <map id="core::str::cat" name="core::str::cat">
-<area shape="rect" id="Node000001" title="Concatenates two C&#45;style strings." alt="" coords="245,55,348,80"/>
-<area shape="rect" id="Node000002" href="$namespacecore_1_1str.html#a07e8277bab56d068629cf04d00af7bf9" title="Concatenates a C&#45;style string to a ptr_t." alt="" coords="50,5,153,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="233,54,197,45,152,33,153,28,198,39,234,49"/>
-<area shape="rect" id="Node000003" href="$namespacecore_1_1str.html#a8f66a82ff3eddfb22bc4e8fff9585cd4" title="Concatenates a string stored in a ptr_t." alt="" coords="50,55,153,80"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="232,70,153,70,153,65,232,65"/>
-<area shape="rect" id="Node000004" href="$classcore_1_1string__t.html#a7b0e66013f8754597d708e5ab8f8b7ee" title="Concatenates another string_t to this string_t." alt="" coords="5,104,197,129"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="233,86,153,107,152,101,232,81"/>
+<area shape="rect" id="Node000001" title="Concatenates two C&#45;style strings." alt="" coords="235,55,337,80"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1str.html#a2e57664c85bf44f6552ee293bd3a3795" title="Concatenates a C&#45;style string to a Pointer." alt="" coords="45,5,147,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,54,145,33,147,28,224,49"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1str.html#ab94c288b724c07bdb4490e31a51a8995" title="Concatenates a string stored in a Pointer." alt="" coords="45,55,147,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="221,70,148,70,148,65,221,65"/>
+<area shape="rect" id="Node000004" href="$classcore_1_1String.html#a04c2ba1eff4a9626c8a71a1bd5b6782a" title="Concatenates another String to this String." alt="" coords="5,104,187,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="224,86,147,106,145,101,223,81"/>
 </map>

@@ -1,0 +1,9 @@
+<map id="core::File::File" name="core::File::File">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,117,80"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1String.html#abc3060868da8681fe77d613dc175b0b7" title="Gets the C&#45;style string." alt="" coords="222,5,347,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,52,165,39,208,30,209,35,166,45,113,57"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1File.html#a64dcdb887a494b6526eac7060fa1f079" title=" " alt="" coords="191,55,378,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="118,65,178,65,178,70,118,70"/>
+<area shape="rect" id="Node000004" href="$classcore_1_1File.html#a4698d7bd673200330c7b5bd49e540027" title=" " alt="" coords="165,104,404,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="117,77,166,89,210,99,209,104,165,94,116,83"/>
+</map>

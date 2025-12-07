@@ -7,32 +7,32 @@
 namespace core {
 
     // Représente un handle surveillable (socket, pipe, etc.)
-    class io_handle_t {
+    class IOHandle {
     public:
-        virtual ~io_handle_t() = default;
+        virtual ~IOHandle() = default;
         virtual int get_fd() const = 0; // Retourne le descripteur natif
     };
 
-    class event_loop_t {
+    class EventLoop {
     private:
         // Map pour lier un descripteur à des callbacks
-        // ex: map<int_fd, function_t<void()>> on_readable_callbacks;
+        // ex: Map<int_fd, Function<void()>> on_readable_callbacks;
 
         // Le handle de polling natif (epoll_fd, kqueue_fd, etc.)
 
     public:
-        event_loop_t();
-        ~event_loop_t();
+        EventLoop();
+        ~EventLoop();
 
         // Enregistre un handle pour un événement
         void register_handle(
-            io_handle_t* handle, 
-            function_t<void()> on_readable,
-            function_t<void()> on_writable
+            IOHandle* handle, 
+            Function<void()> on_readable,
+            Function<void()> on_writable
         );
 
         // Désenregistre un handle
-        void unregister_handle(io_handle_t* handle);
+        void unregister_handle(IOHandle* handle);
 
         // Fait tourner la boucle (bloquant)
         void run();

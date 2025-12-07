@@ -1,9 +1,0 @@
-<map id="core::string::to_s32" name="core::string::to_s32">
-<area shape="rect" id="Node000001" title="Converts a string_t to a 32&#45;bit signed integer." alt="" coords="5,55,152,80"/>
-<area shape="rect" id="Node000002" href="$classcore_1_1vector__t.html#aecca8f97de6930e9504a68a6e9927ef9" title="Checks if the vector is empty." alt="" coords="200,5,361,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,52,214,31,215,37,132,57"/>
-<area shape="rect" id="Node000003" href="$classcore_1_1string__t.html#a3114b21f2e3470693789cf15b6fe02d0" title="Gets to char array pointer." alt="" coords="214,55,347,80"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="153,65,200,65,200,70,153,70"/>
-<area shape="rect" id="Node000004" href="$namespacecore_1_1str.html#a9e6374cbb1f771761beaa73bf27f61b4" title="Converts a string stored in a ptr_t to a 32&#45;bit signed integer." alt="" coords="217,104,344,129"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="132,77,215,98,214,103,131,83"/>
-</map>

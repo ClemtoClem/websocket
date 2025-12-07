@@ -1,0 +1,9 @@
+<map id="src/core/net/router.hpp" name="src/core/net/router.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="101,5,269,31"/>
+<area shape="rect" id="Node000002" href="$router_8cpp.html" title=" " alt="" coords="5,79,172,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,41,106,81,103,76,157,37"/>
+<area shape="rect" id="Node000003" href="$server_8hpp.html" title=" " alt="" coords="197,79,367,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,37,268,76,265,81,210,41"/>
+<area shape="rect" id="Node000004" href="$server_8cpp.html" title=" " alt="" coords="197,152,367,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="285,118,285,152,279,152,279,118"/>
+</map>

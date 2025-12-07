@@ -1,0 +1,9 @@
+<map id="core::string::to_f64" name="core::string::to_f64">
+<area shape="rect" id="Node000001" title="Converts a String to a f64." alt="" coords="5,55,149,80"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Vector.html#a85a7a062114fc9b5928bab837fcd2620" title="Checks if the vector is empty." alt="" coords="197,5,347,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,52,207,32,208,37,129,57"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1String.html#ab569156a51f8783d032b88c4d4b00ac1" title="Gets to char array pointer." alt="" coords="211,55,333,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="150,65,197,65,197,70,150,70"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1str.html#a3920598051c6a1441e0a6515479e0bd8" title="Converts a string stored in a Pointer to a 64&#45;bit floating point number." alt="" coords="210,104,334,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="129,77,208,98,207,103,127,83"/>
+</map>

@@ -1,5 +1,0 @@
-<map id="core::str::to_f64" name="core::str::to_f64">
-<area shape="rect" id="Node000001" title="Converts a string stored in a ptr_t to a 64&#45;bit floating point number." alt="" coords="197,5,321,31"/>
-<area shape="rect" id="Node000002" href="$namespacecore_1_1string.html#a73b9d572e48f7972d7ef5f0980360f57" title="Converts a string_t to a f64." alt="" coords="5,5,149,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,21,150,21,150,15,184,15"/>
-</map>

@@ -1,6 +1,6 @@
 var queue_8hpp =
 [
-    [ "core::queue_t< V >", "classcore_1_1queue__t.html", "classcore_1_1queue__t" ],
-    [ "core::queue_t< V >::OBJECT", "classcore_1_1queue__t_1_1NODE.html", "classcore_1_1queue__t_1_1NODE" ],
-    [ "core::queue_t< V >::HOLD", "structcore_1_1queue__t_1_1HOLD.html", "structcore_1_1queue__t_1_1HOLD" ]
+    [ "core::Queue< V >", "classcore_1_1Queue.html", "classcore_1_1Queue" ],
+    [ "core::Queue< V >::HOLD", "classcore_1_1Queue_1_1OBJECT.html", "classcore_1_1Queue_1_1OBJECT" ],
+    [ "core::Queue< V >::HOLD", "structcore_1_1Queue_1_1HOLD.html", "structcore_1_1Queue_1_1HOLD" ]
 ];

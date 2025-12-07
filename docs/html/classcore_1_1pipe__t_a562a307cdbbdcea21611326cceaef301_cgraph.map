@@ -1,6 +1,0 @@
-<map id="core::pipe_t::close_writer" name="core::pipe_t::close_writer">
-<area shape="rect" id="Node000001" title="Closes the pipe writer." alt="" coords="5,22,145,62"/>
-<area shape="rect" id="Node000002" href="$classcore_1_1pipe__t.html#ac18bd90aee1c5c602ebc2f6f09323157" title="Closes the pipe." alt="" coords="193,29,333,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,39,179,39,179,45,146,45"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="232,31,226,21,229,11,242,5,263,3,289,6,300,15,296,19,287,11,263,8,244,10,233,15,231,20,237,28"/>
-</map>

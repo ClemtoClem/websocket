@@ -11,80 +11,80 @@ namespace core {
 /**
  * @brief A simple string class.
  */
-class string_t : public vector_t<char> {
+class String : public Vector<char> {
 public:
     /**
      * @brief Default constructor.
      */
-    string_t() noexcept;
+    String() noexcept;
 
     /**
      * @brief Constructor from a char.
      * @param c The char.
      */
-    string_t(const char& c) noexcept;
+    String(const char& c) noexcept;
 
     /**
      * @brief Constructor from a C-style string.
      * @param str The C-style string.
      */
-    string_t(const char* str) noexcept;
+    String(const char* str) noexcept;
 
     /**
-     * @brief Constructs a string_t from a C-style string with a specified size.
+     * @brief Constructs a String from a C-style string with a specified size.
      * @param str The C-style string.
      * @param count Number of characters to copy of the string.
      * @param pos Begin index to copy string.
      */
-    string_t(const char* str, u64 count, u64 pos = 0) noexcept;
+    String(const char* str, u64 count, u64 pos = 0) noexcept;
 
     /**
-     * @brief Constructs a string_t with a specified size filled with a character.
+     * @brief Constructs a String with a specified size filled with a character.
      * @param n The size of the string.
      * @param c The character to fill the string with.
      */
-    string_t(const u64& n, char c) noexcept;
+    String(const u64& n, char c) noexcept;
 
     /**
      * @brief Copy constructor.
-     * @param other The string_t to copy from.
+     * @param other The String to copy from.
      */
-    string_t(const string_t& other) noexcept;
+    String(const String& other) noexcept;
 
     /**
      * @brief Copy constructor.
-     * @param other The string_t to copy from.
+     * @param other The String to copy from.
      * @param count Number of characters to copy.
      * @param pos Begin index to copy string.
      */
-    string_t(const string_t& other, u64 count, u64 pos = 0) noexcept;
+    String(const String& other, u64 count, u64 pos = 0) noexcept;
 
     /**
-     * @brief Constructs a string_t from a ptr_t to characters.
+     * @brief Constructs a String from a Pointer to characters.
      * @param buffer The pointer to characters.
      */
-    string_t(const ptr_t<char>& buffer) noexcept;
+    String(const Pointer<char>& buffer) noexcept;
 
     /**
      * @brief Destructor.
      */
-    ~string_t();
+    ~String();
 
     /* --------------------------------------------------------------------- */
 
     /**
      * @brief Assignment operator.
      * @param other The c-string to copy from.
-     * @return Reference to this string_t.
+     * @return Reference to this String.
      */
-    string_t& operator=(const char* other);
+    String& operator=(const char* other);
 
     /**
      * @brief Assignment operator.
-     * @param other The string_t to copy from.
-     * @return Reference to this string_t.
+     * @param other The String to copy from.
+     * @return Reference to this String.
      */
-    string_t& operator=(const string_t& other);
+    String& operator=(const String& other);
 
     /**
      * @brief Gets the C-style string.
@@ -96,30 +96,30 @@ public:
      * @brief Gets to char array pointer.
      * @return The pointer.
      */
-    ptr_t<char>& ptr() const;
+    Pointer<char>& ptr() const;
 
     /* --------------------------------------------------------------------- */
 
     /**
-     * @brief Concatenates another string_t to this string_t.
-     * @param oth The string_t to concatenate.
-     * @return The concatenated string_t.
+     * @brief Concatenates another String to this String.
+     * @param oth The String to concatenate.
+     * @return The concatenated String.
      */
-    string_t operator+=(const string_t& oth);
+    String operator+=(const String& oth);
 
     /**
      * @brief Equality operator.
-     * @param oth The string_t to compare with.
-     * @return True if this string_t is equal to the other.
+     * @param oth The String to compare with.
+     * @return True if this String is equal to the other.
      */
-    bool operator==(const string_t& oth) const noexcept;
+    bool operator==(const String& oth) const noexcept;
 
     /**
      * @brief Inequality operator.
-     * @param oth The string_t to compare with.
-     * @return True if this string_t is not equal to the other.
+     * @param oth The String to compare with.
+     * @return True if this String is not equal to the other.
      */
-    bool operator!=(const string_t& oth) const noexcept;
+    bool operator!=(const String& oth) const noexcept;
 
     /* --------------------------------------------------------------------- */
 
@@ -132,11 +132,11 @@ public:
     void insert(const u64& index, const char* value, const u64& len) noexcept;
 
     /**
-     * @brief Inserts a string_t at a specified index.
+     * @brief Inserts a String at a specified index.
      * @param index The index to insert at.
-     * @param value The string_t to insert.
+     * @param value The String to insert.
      */
-    void insert(const u64& index, const string_t& value) noexcept;
+    void insert(const u64& index, const String& value) noexcept;
 
     /* --------------------------------------------------------------------- */
 
@@ -144,17 +144,17 @@ public:
      * @brief Finds the positions of a substring in the string.
      * @param data The substring to find.
      * @param offset The starting index.
-     * @return A ptr_t to the positions.
+     * @return A Pointer to the positions.
      */
-    ptr_t<s32> find(const string_t& data, const u64& offset=0) const noexcept;
+    Pointer<s32> find(const String& data, const u64& offset=0) const noexcept;
 
     /**
      * @brief Finds the positions of a character in the string.
      * @param data The character to find.
      * @param offset The starting index.
-     * @return A ptr_t to the positions.
+     * @return A Pointer to the positions.
      */
-    ptr_t<s32> find(const char& data, const u64& offset=0) const noexcept;
+    Pointer<s32> find(const char& data, const u64& offset=0) const noexcept;
 
     /* --------------------------------------------------------------------- */
 
@@ -164,11 +164,11 @@ public:
     void verify_length() noexcept;
 
     /**
-     * @brief Compares this string_t with another string_t.
-     * @param other The string_t to compare with.
-     * @return 1 if this string_t is greater, -1 if less, 0 if equal.
+     * @brief Compares this String with another String.
+     * @param other The String to compare with.
+     * @return 1 if this String is greater, -1 if less, 0 if equal.
      */
-    s32 compare(const string_t& other) const noexcept;
+    s32 compare(const String& other) const noexcept;
 
     /**
      * @brief Extracts a substring from the string.
@@ -176,86 +176,86 @@ public:
      * @param len The length of the substring.
      * @return The substring.
      */
-    string_t sub(const u64& offset, const u64& len) const noexcept;
+    String sub(const u64& offset, const u64& len) const noexcept;
 
     /**
      * @brief Reverses the string.
-     * @return The reversed string_t.
+     * @return The reversed String.
      */
-    string_t reverse() const noexcept;
+    String reverse() const noexcept;
 
     /**
      * @brief Replaces characters in the string based on a function.
      * @param func The function to determine replacement.
      * @param targ The replacement character.
-     * @return The modified string_t.
+     * @return The modified String.
      */
-    string_t replace(function_t<bool(char)> func, const char& targ) const noexcept;
+    String replace(Function<bool(char)> func, const char& targ) const noexcept;
 
     /**
      * @brief Sorts the string using a comparison function.
      * @param func The comparison function.
-     * @return The sorted string_t.
+     * @return The sorted String.
      */
-    string_t sort(function_t<bool(char, char)> func) const noexcept;
+    String sort(Function<bool(char, char)> func) const noexcept;
 
     /* --------------------------------------------------------------------- */
 
     /**
      * @brief Concatenates two strings
-     * @param str1 The string_t to copy.
-     * @param str2 The string_t to concatenate after first.
-     * @return The concatenated string_t.
+     * @param str1 The String to copy.
+     * @param str2 The String to concatenate after first.
+     * @return The concatenated String.
      */
-    friend string_t operator+(const string_t& str1, const string_t& str2);
+    friend String operator+(const String& str1, const String& str2);
 
     /**
      * @brief Concatenates two strings
      * @param str1 The c-string to copy.
-     * @param str2 The string_t to concatenate after first.
-     * @return The concatenated string_t.
+     * @param str2 The String to concatenate after first.
+     * @return The concatenated String.
      */
-    friend string_t operator+(const char* str1, const string_t& str2);
+    friend String operator+(const char* str1, const String& str2);
 
     /**
      * @brief Concatenates two strings
-     * @param str1 The string_t to copy.
+     * @param str1 The String to copy.
      * @param str2 The c-string to concatenate after first.
-     * @return The concatenated string_t.
+     * @return The concatenated String.
      */
-    friend string_t operator+(const string_t& str1, const char* str2);
+    friend String operator+(const String& str1, const char* str2);
 
     /**
      * @brief Equality operator.
-     * @param str1 The first string_t to compare.
+     * @param str1 The first String to compare.
      * @param str2 The c-string to compare with first.
      * @return True if these strings are equal.
      */
-    friend bool operator==(const string_t& str1, const char* str2);
+    friend bool operator==(const String& str1, const char* str2);
 
     /**
      * @brief Equality operator.
      * @param str1 The c-string to compare.
-     * @param str2 The string_t to compare with first.
+     * @param str2 The String to compare with first.
      * @return True if these strings are equal.
      */
-    friend bool operator==(const char* str1, const string_t& str2);
+    friend bool operator==(const char* str1, const String& str2);
 
     /**
      * @brief Inequality operator.
-     * @param str1 The first string_t to compare.
+     * @param str1 The first String to compare.
      * @param str2 The c-string to compare with first.
      * @return True if these strings are not equal.
      */
-    friend bool operator!=(const string_t& str1, const char* str2);
+    friend bool operator!=(const String& str1, const char* str2);
 
     /**
      * @brief Inequality operator.
      * @param str1 The first c-string to compare.
-     * @param str2 The string_t to compare with first.
+     * @param str2 The String to compare with first.
      * @return True if these strings are not equal.
      */
-    friend bool operator!=(const char* str1, const string_t& str2);
+    friend bool operator!=(const char* str1, const String& str2);
 };
 
 namespace string {
@@ -396,109 +396,109 @@ namespace string {
     }
 
     /**
-     * @brief Converts a string_t to a boolean.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a boolean.
+     * @param buffer The String to convert.
      * @return The boolean value.
      */
-    bool to_bool(const string_t& buffer);
+    bool to_bool(const String& buffer);
 
     /**
-     * @brief Converts a string_t to a character.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a character.
+     * @param buffer The String to convert.
      * @return The character value.
      */
-    char to_char(const string_t& buffer);
+    char to_char(const String& buffer);
 
     /**
-     * @brief Converts a string_t to a wide character.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a wide character.
+     * @param buffer The String to convert.
      * @return The wide character value.
      */
-    wchar to_wchar(const string_t& buffer);
+    wchar to_wchar(const String& buffer);
 
     /**
-     * @brief Converts a string_t to an 8-bit unsigned integer.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to an 8-bit unsigned integer.
+     * @param buffer The String to convert.
      * @return The 8-bit unsigned integer value.
      */
-    u8 to_u8(const string_t& buffer);
+    u8 to_u8(const String& buffer);
 
     /**
-     * @brief Converts a string_t to a 16-bit unsigned integer.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a 16-bit unsigned integer.
+     * @param buffer The String to convert.
      * @return The 16-bit unsigned integer value.
      */
-    u16 to_u16(const string_t& buffer);
+    u16 to_u16(const String& buffer);
 
     /**
-     * @brief Converts a string_t to a 32-bit unsigned integer.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a 32-bit unsigned integer.
+     * @param buffer The String to convert.
      * @return The 32-bit unsigned integer value.
      */
-    u32 to_u32(const string_t& buffer);
+    u32 to_u32(const String& buffer);
 
     /**
-     * @brief Converts a string_t to a 64-bit unsigned integer.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a 64-bit unsigned integer.
+     * @param buffer The String to convert.
      * @return The 64-bit unsigned integer value.
      */
-    u64 to_u64(const string_t& buffer);
+    u64 to_u64(const String& buffer);
 
     /**
-     * @brief Converts a string_t to an 8-bit signed integer.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to an 8-bit signed integer.
+     * @param buffer The String to convert.
      * @return The 8-bit signed integer value.
      */
-    s8 to_s8(const string_t& buffer);
+    s8 to_s8(const String& buffer);
 
     /**
-     * @brief Converts a string_t to a 16-bit signed integer.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a 16-bit signed integer.
+     * @param buffer The String to convert.
      * @return The 16-bit signed integer value.
      */
-    s16 to_s16(const string_t& buffer);
+    s16 to_s16(const String& buffer);
 
     /**
-     * @brief Converts a string_t to a 32-bit signed integer.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a 32-bit signed integer.
+     * @param buffer The String to convert.
      * @return The 32-bit signed integer value.
      */
-    s32 to_s32(const string_t& buffer);
+    s32 to_s32(const String& buffer);
 
     /**
-     * @brief Converts a string_t to a 64-bit signed integer.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a 64-bit signed integer.
+     * @param buffer The String to convert.
      * @return The 64-bit signed integer value.
      */
-    s64 to_s64(const string_t& buffer);
+    s64 to_s64(const String& buffer);
 
     /**
-     * @brief Converts a string_t to a float.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a float.
+     * @param buffer The String to convert.
      * @return The float value.
      */
-    f32 to_f32(const string_t& buffer);
+    f32 to_f32(const String& buffer);
 
     /**
-     * @brief Converts a string_t to a f64.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a f64.
+     * @param buffer The String to convert.
      * @return The f64 value.
      */
-    f64 to_f64(const string_t& buffer);
+    f64 to_f64(const String& buffer);
 
     /**
-     * @brief Converts a string_t to a ld.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to a ld.
+     * @param buffer The String to convert.
      * @return The ld value.
      */
-    ld to_lf(const string_t& buffer);
+    ld to_lf(const String& buffer);
 
     /**
-     * @brief Converts a string_t to an address.
-     * @param buffer The string_t to convert.
+     * @brief Converts a String to an address.
+     * @param buffer The String to convert.
      * @return The address value.
      */
-    void* to_addr(const string_t& buffer);
+    void* to_addr(const String& buffer);
 }
 
 }

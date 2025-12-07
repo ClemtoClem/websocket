@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['textformat_0',['TextFormat',['../namespacecore_1_1stdio.html#a427f836361d5b49dc12e2f23b826dd46',1,'core::stdio']]]
+  ['socketstate_0',['SocketState',['../namespacecore_1_1net.html#a675649f95f1652e26fddff8213f9ca91',1,'core::net']]]
 ];

@@ -8,17 +8,17 @@
 
 namespace core::net {
     
-using headers_t = map_t<string_t, string_t>;
+using Headers = Map<String, String>;
 
-class response_t {
+class Response {
 public:
     u16 status_code; // 200, 404
-    string_t status_message; // OK, Not Found
-    headers_t headers;
-    string_t body;
+    String status_message; // OK, Not Found
+    Headers headers;
+    String body;
 
     // Fonction utilitaire
-    void set_content(const string_t& data, const string_t& mime_type);
+    void set_content(const String& data, const String& mime_type);
 };
 
 } /* namespace core::net */

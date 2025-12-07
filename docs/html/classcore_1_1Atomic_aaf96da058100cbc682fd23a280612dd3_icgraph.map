@@ -1,0 +1,5 @@
+<map id="core::Atomic::fetch_sub" name="core::Atomic::fetch_sub">
+<area shape="rect" id="Node000001" title=" " alt="" coords="221,5,396,31"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Semaphore.html#ab4efa9a549ab7c2b4c69e486350db2bc" title="Waits on the semaphore." alt="" coords="5,5,173,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,21,173,21,173,15,208,15"/>
+</map>

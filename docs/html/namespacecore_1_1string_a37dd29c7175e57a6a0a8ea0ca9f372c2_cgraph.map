@@ -1,9 +1,0 @@
-<map id="core::string::to_f32" name="core::string::to_f32">
-<area shape="rect" id="Node000001" title="Converts a string_t to a float." alt="" coords="5,55,149,80"/>
-<area shape="rect" id="Node000002" href="$classcore_1_1vector__t.html#aecca8f97de6930e9504a68a6e9927ef9" title="Checks if the vector is empty." alt="" coords="197,5,359,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,52,212,31,213,37,130,57"/>
-<area shape="rect" id="Node000003" href="$classcore_1_1string__t.html#a3114b21f2e3470693789cf15b6fe02d0" title="Gets to char array pointer." alt="" coords="211,55,345,80"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="150,65,197,65,197,70,150,70"/>
-<area shape="rect" id="Node000004" href="$namespacecore_1_1str.html#a11c6a9880f22b706a0b2c05fb6a03e70" title="Converts a string stored in a ptr_t to a 32&#45;bit floating point number." alt="" coords="216,104,340,129"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="130,77,213,98,212,103,129,83"/>
-</map>

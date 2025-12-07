@@ -1,0 +1,11 @@
+<map id="core::File::HOLD" name="core::File::HOLD">
+<area shape="rect" id="Node000001" title=" " alt="" coords="74,271,211,296"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Pointer.html" title=" " alt="" coords="5,183,168,208"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,218,137,269,133,272,99,221"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1String.html" title="A simple string class." alt="" coords="192,183,288,208"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="218,219,158,272,154,268,215,215"/>
+<area shape="rect" id="Node000004" href="$classcore_1_1Vector.html" title=" " alt="" coords="161,108,319,133"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="243,148,243,182,237,182,237,148"/>
+<area shape="rect" id="Node000005" href="$classcore_1_1Pointer.html" title=" " alt="" coords="167,5,313,45"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="243,59,243,108,237,108,237,59"/>
+</map>

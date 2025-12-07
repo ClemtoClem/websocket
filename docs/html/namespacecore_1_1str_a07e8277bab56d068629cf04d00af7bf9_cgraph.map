@@ -1,5 +1,0 @@
-<map id="core::str::cat" name="core::str::cat">
-<area shape="rect" id="Node000001" title="Concatenates a C&#45;style string to a ptr_t." alt="" coords="5,5,108,31"/>
-<area shape="rect" id="Node000002" href="$namespacecore_1_1str.html#a074237c8c4bbd8ddc9eb5c523e2d89c7" title="Concatenates two C&#45;style strings." alt="" coords="156,5,259,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,15,142,15,142,21,108,21"/>
-</map>

@@ -8,10 +8,10 @@ namespace core {
 
 // Définition principale (pour une signature de fonction)
 template<typename Signature>
-class function_t;
+class Function;
 
 /**
- * @class function_t
+ * @class Function
  * @brief A generic function wrapper class.
  *
  * This class provides a way to store and invoke callable objects with a specified return type and argument types.
@@ -20,32 +20,32 @@ class function_t;
  * @tparam T The types of the function arguments.
  */
 template<typename V, typename... T>
-class function_t<V(T...)> {
+class Function<V(T...)> {
 public:
 
     /**
-     * @brief Constructs a function_t from a callable object.
+     * @brief Constructs a Function from a callable object.
      * @tparam F The type of the callable object.
      * @param f The callable object.
      */
     template<class F>
-    function_t(F f) : func_ptr_(new func_impl<F>(f)) {}
+    Function(F f) : func_ptr_(new func_impl<F>(f)) {}
 
     /**
      * @brief Default constructor.
      */
-    function_t() noexcept : func_ptr_(nullptr) {}
+    Function() noexcept : func_ptr_(nullptr) {}
 
     /**
      * @brief Destructor.
      */
-    virtual ~function_t() noexcept = default;
+    virtual ~Function() noexcept = default;
 
     /* --------------------------------------------------------------------- */
 
     /**
-     * @brief Checks if the function_t has a value.
-     * @return True if the function_t has a value, false otherwise.
+     * @brief Checks if the Function has a value.
+     * @return True if the Function has a value, false otherwise.
      */
     bool has_value() const noexcept { return func_ptr_.has_value(); }
 
@@ -56,8 +56,8 @@ public:
     u64 count() const noexcept { return func_ptr_.count(); }
 
     /**
-     * @brief Checks if the function_t is empty.
-     * @return True if the function_t is empty, false otherwise.
+     * @brief Checks if the Function is empty.
+     * @return True if the Function is empty, false otherwise.
      */
     bool empty() const noexcept { return func_ptr_.null(); }
 
@@ -70,7 +70,7 @@ public:
 
     /**
      * @brief Boolean conversion operator.
-     * @return True if the function_t is null.
+     * @return True if the Function is null.
      */
     explicit operator bool(void) const noexcept { return func_ptr_.null(); }
 
@@ -144,7 +144,7 @@ private:
 
     /* --------------------------------------------------------------------- */
 
-    ptr_t<func_base> func_ptr_; /**< ptr_t to the stored function. */
+    Pointer<func_base> func_ptr_; /**< Pointer to the stored function. */
 };
 
 }

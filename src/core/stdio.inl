@@ -11,7 +11,7 @@ namespace stdio {
         return std::fputs(args, stderr);
     }
 
-    inline s32 perr(const string_t &args) {
+    inline s32 perr(const String &args) {
         if (args.empty()) return 0;
         return std::fputs(args.get(), stderr);
     }
@@ -21,7 +21,7 @@ namespace stdio {
         return std::fputs(args, stdout);
     }
 
-    inline s32 pout(const string_t &args) {
+    inline s32 pout(const String &args) {
         if (args.empty()) return 0;
         return std::fputs(args.get(), stdout);
     }

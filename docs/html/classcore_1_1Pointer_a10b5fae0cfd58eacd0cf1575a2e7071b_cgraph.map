@@ -1,0 +1,5 @@
+<map id="core::Pointer::copy" name="core::Pointer::copy">
+<area shape="rect" id="Node000001" title="Creates a copy of the Pointer." alt="" coords="5,5,148,31"/>
+<area shape="rect" id="Node000002" href="$namespacecore_1_1mem.html#aedcd6507a7ec89c7f51e3df71ce6ee7d" title="Copies n bytes from the memory area src to the memory area dest." alt="" coords="196,5,327,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,15,182,15,182,21,148,21"/>
+</map>

@@ -1,5 +1,0 @@
-<map id="core::function_t::free" name="core::function_t::free">
-<area shape="rect" id="Node000001" title="Frees the stored function." alt="" coords="5,5,163,31"/>
-<area shape="rect" id="Node000002" href="$classcore_1_1ptr__t.html#a822c9da191ea584d0b640412132be6aa" title="Frees the ptr_t, decrementing the reference count." alt="" coords="211,5,333,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,15,197,15,197,21,163,21"/>
-</map>

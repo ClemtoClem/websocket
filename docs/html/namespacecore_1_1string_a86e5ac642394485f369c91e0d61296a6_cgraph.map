@@ -1,0 +1,9 @@
+<map id="core::string::to_lf" name="core::string::to_lf">
+<area shape="rect" id="Node000001" title="Converts a String to a ld." alt="" coords="5,55,137,80"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Vector.html#a85a7a062114fc9b5928bab837fcd2620" title="Checks if the vector is empty." alt="" coords="185,5,335,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,52,197,32,198,37,121,57"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1String.html#ab569156a51f8783d032b88c4d4b00ac1" title="Gets to char array pointer." alt="" coords="199,55,321,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="138,65,185,65,185,70,138,70"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1str.html#a3dd03aa2eca0098c183fb7d4a1996833" title="Converts a string stored in a Pointer to a long double." alt="" coords="203,104,317,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="121,77,198,98,197,103,120,83"/>
+</map>

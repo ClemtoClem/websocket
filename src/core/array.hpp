@@ -11,24 +11,24 @@ namespace core {
  * @brief A class to manage dynamic arrays.
  */
 template<typename T>
-class array_t {
+class Array {
 public:
-    array_t() noexcept;
+    Array() noexcept;
 
-    explicit array_t(u64 size);
+    explicit Array(u64 size);
 
-    array_t(const array_t &other);
+    Array(const Array &other);
 
-    ~array_t();
+    ~Array();
 
     /* --------------------------------------------------------------------- */
 
     /**
      * @brief Assignment operator.
-     * @param other The array_t to copy from.
-     * @return Reference to this array_t.
+     * @param other The Array to copy from.
+     * @return Reference to this Array.
      */
-    array_t& operator=(const array_t& other) noexcept;
+    Array& operator=(const Array& other) noexcept;
 
     /**
      * @brief Array index operator.
@@ -83,7 +83,7 @@ public:
      * @param begin The staring position to read in other array.
      * @return The sub-array.
      */
-    void set(array_t<T> other, u64 pos = 0, u64 begin = 0) const noexcept;
+    void set(Array<T> other, u64 pos = 0, u64 begin = 0) const noexcept;
 
     /**
      * @brief Extracts a sub-array.
@@ -91,7 +91,7 @@ public:
      * @param len The length of the sub-array.
      * @return The sub-array.
      */
-    optional_t<array_t<T>> sub(u64 begin, u64 len) const noexcept;
+    Optional<Array<T>> sub(u64 begin, u64 len) const noexcept;
 
     /**
      * @brief Gets the begin address of the array.
@@ -108,7 +108,7 @@ public:
     /* --------------------------------------------------------------------- */
 
     /**
-     * @brief Gets the C-style array of the array_t.
+     * @brief Gets the C-style array of the Array.
      * @return The C-style array.
      */
     const T* c_arr() const noexcept;
@@ -116,9 +116,9 @@ public:
     /* --------------------------------------------------------------------- */
 
 private:
-    ptr_t<T> data_;
+    Pointer<T> data_;
 
-    void _copy_(const array_t& other) noexcept;
+    void _copy_(const Array& other) noexcept;
 
 };
 

@@ -12,26 +12,26 @@
 
 namespace core::net {
 
-class tcp_socket_t : public io_handle_t {
+class TCPSocket : public IOHandle {
 private:
     int socket_fd_ = -1;
-    event_loop_t* loop_;
+    EventLoop* loop_;
 
     // Callbacks pour les opérations asynchrones
-    function_t<void()> on_connect_cb_;
-    function_t<void(string_t)> on_read_cb_;
-    function_t<void(int_error_code)> on_error_cb_;
+    Function<void()> on_connect_cb_;
+    Function<void(String)> on_read_cb_;
+    Function<void(int_error_code)> on_error_cb_;
 
 public:
-    tcp_socket_t(event_loop_t* loop);
-    ~tcp_socket_t();
+    TCPSocket(EventLoop* loop);
+    ~TCPSocket();
 
     int get_fd() const override { return socket_fd_; }
 
     // Opérations asynchrones
-    void connect(const string_t& host, u16 port, function_t<void()> callback);
-    void write(const string_t& data, function_t<void()> on_write_done_cb);
-    void read_some(function_t<void(string_t)> on_read_cb);
+    void connect(const String& host, u16 port, Function<void()> callback);
+    void write(const String& data, Function<void()> on_write_done_cb);
+    void read_some(Function<void(String)> on_read_cb);
     void close();
 
     // Fonctions internes appelées par l'event_loop

@@ -1,15 +1,15 @@
 <map id="max" name="max">
-<area shape="rect" id="Node000001" title="Returns the maximum of two values." alt="" coords="312,73,363,99"/>
-<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="353,62,348,55,337,52,328,54,323,58,322,64,325,72,320,74,317,65,319,56,326,49,337,47,351,50,357,59"/>
-<area shape="rect" id="Node000002" href="$coroutine_8hpp.html#a2224bfb5648e59be0be333eeb29af798" title="Clamps a value between a minimum and a maximum." alt="" coords="56,5,119,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="310,67,288,51,263,39,225,29,186,23,119,19,119,14,187,17,226,23,265,34,290,47,313,62"/>
-<area shape="rect" id="Node000003" href="$coroutine_8hpp.html#ade46c907d4d4387c1ee6eb44a837bfc0" title="Returns the minimum of two values." alt="" coords="217,73,264,99"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="298,98,264,96,265,91,298,92"/>
-<area shape="poly" id="edge6_Node000003_Node000001" title=" " alt="" coords="278,75,312,75,312,81,278,80"/>
-<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="204,73,168,56,116,33,119,28,170,52,206,68"/>
-<area shape="poly" id="edge7_Node000003_Node000003" title=" " alt="" coords="256,62,251,55,241,52,231,54,227,58,225,64,228,72,223,74,220,65,222,56,229,49,241,47,254,50,261,59"/>
-<area shape="rect" id="Node000004" href="$namespacecore_1_1mem.html#a972e6d92260d49f95c97160a4fbebd69" title="Compares the integrity of bytes of the block of memory pointed by ptr1 to the block of memory pointed..." alt="" coords="23,67,151,92"/>
-<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="204,87,151,85,152,79,204,82"/>
-<area shape="rect" id="Node000005" href="$classcore_1_1string__t.html#a346c8467a683d835c287360764f23bbb" title="Copy constructor." alt="" coords="5,116,169,141"/>
-<area shape="poly" id="edge8_Node000003_Node000005" title=" " alt="" coords="205,99,134,119,133,113,203,93"/>
+<area shape="rect" id="Node000001" title="Returns the maximum of two values." alt="" coords="291,73,341,99"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="332,62,327,55,316,52,307,54,302,58,301,64,304,72,299,74,295,65,297,56,304,49,316,47,330,50,336,59"/>
+<area shape="rect" id="Node000002" href="$coroutine_8hpp.html#a2224bfb5648e59be0be333eeb29af798" title="Clamps a value between a minimum and a maximum." alt="" coords="45,5,108,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="288,67,266,51,242,39,207,29,171,23,108,20,108,14,172,18,208,24,244,34,269,47,291,62"/>
+<area shape="rect" id="Node000003" href="$coroutine_8hpp.html#ade46c907d4d4387c1ee6eb44a837bfc0" title="Returns the minimum of two values." alt="" coords="196,73,243,99"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="277,98,243,96,243,91,277,92"/>
+<area shape="poly" id="edge6_Node000003_Node000001" title=" " alt="" coords="257,75,291,75,290,81,257,80"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="182,71,103,33,105,28,184,67"/>
+<area shape="poly" id="edge7_Node000003_Node000003" title=" " alt="" coords="235,62,230,55,219,52,210,54,205,58,204,64,207,72,202,74,199,65,201,56,208,49,219,47,233,50,239,59"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1mem.html#a473e71ab14d41dff93ca0ed0c5aa9b55" title="Compares the integrity of bytes of the block of memory pointed by ptr1 to the block of memory pointed..." alt="" coords="13,67,141,92"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="182,87,141,85,141,80,182,82"/>
+<area shape="rect" id="Node000005" href="$classcore_1_1String.html#a295389a573b27860c0a4047b8daa85ff" title="Copy constructor." alt="" coords="5,116,148,141"/>
+<area shape="poly" id="edge8_Node000003_Node000005" title=" " alt="" coords="183,99,120,119,119,113,182,94"/>
 </map>

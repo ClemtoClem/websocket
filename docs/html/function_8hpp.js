@@ -1,4 +1,4 @@
 var function_8hpp =
 [
-    [ "core::function_t< V, T >", "classcore_1_1function__t.html", "classcore_1_1function__t" ]
+    [ "core::Function< V(T...)>", "classcore_1_1Function_3_01V_07T_8_8_8_08_4.html", "classcore_1_1Function_3_01V_07T_8_8_8_08_4" ]
 ];

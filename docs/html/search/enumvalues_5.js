@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['info_0',['INFO',['../namespacecore_1_1stdio.html#a7fc1e17587dd34da24961add95707059a159f32eb77f8aa50b0f91c5eae02afbe',1,'core::stdio']]],
-  ['inverse_1',['INVERSE',['../namespacecore_1_1stdio.html#a427f836361d5b49dc12e2f23b826dd46aec440179c1aa8058965141005caca65d',1,'core::stdio']]]
+  ['f32_0',['F32',['../classcore_1_1data__file_1_1Node.html#a1d93e55bff92ed9fed2d01a08cfc17dea7c311dd47618c833797cbbce20005930',1,'core::data_file::Node']]],
+  ['f64_1',['F64',['../classcore_1_1data__file_1_1Node.html#a1d93e55bff92ed9fed2d01a08cfc17dea490ddf42bfa1fe68144c7a5f2e8214bf',1,'core::data_file::Node']]]
 ];

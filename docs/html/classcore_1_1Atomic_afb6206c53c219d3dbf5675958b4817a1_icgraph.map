@@ -1,0 +1,5 @@
+<map id="core::Atomic::load" name="core::Atomic::load">
+<area shape="rect" id="Node000001" title=" " alt="" coords="215,13,355,38"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Semaphore.html#aa4badb5105e4afc88437b71019848360" title="Gets the current count of the semaphore." alt="" coords="5,5,167,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,28,167,28,167,23,201,23"/>
+</map>

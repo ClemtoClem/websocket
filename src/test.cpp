@@ -13,11 +13,11 @@ using namespace core;
 
 TEST(array, {
     stdio::cout() << "Create empty array:\n";
-    array_t<s32> array0;
+    Array<s32> array0;
     EXPECT_TRUE(array0.empty());
     
     stdio::cout() << "Create array:\n";
-    array_t<s32> array1(5);
+    Array<s32> array1(5);
 
     EXPECT_FALSE(array1.empty());
     EXPECT_EQ(array1.size(), 5);
@@ -33,7 +33,7 @@ TEST(array, {
     EXPECT_EQ(array1[4], 16);
 
     stdio::cout() << "Copy array:\n";
-    array_t<s32> array2(array1);
+    Array<s32> array2(array1);
 
     EXPECT_EQ(array2.size(), 5);
     EXPECT_EQ(array2[0], 0);
@@ -67,18 +67,18 @@ TEST(array, {
 })
 
 TEST(string, {
-    string_t s0 ("Initial string");
+    String s0 ("Initial string");
 
     // constructors used in the same order as described above:
-    string_t s1("A character sequence");
-    string_t s2(s0);
-    string_t s3(s0, 8, 9);
-    string_t s4 = "A second character";
+    String s1("A character sequence");
+    String s2(s0);
+    String s3(s0, 8, 9);
+    String s4 = "A second character";
     s4 += " sequence";
-    string_t s5("Another character sequence", 12);
-    string_t s6a(10, 'x');
-    string_t s6b(10, 42);  // 42 is the ASCII code for '*'
-    string_t s7;
+    String s5("Another character sequence", 12);
+    String s6a(10, 'x');
+    String s6b(10, 42);  // 42 is the ASCII code for '*'
+    String s7;
     s7 = s6a + s6b;
 
     stdio::cout() << "s1: " << s1 << "\ns2: " << s2 << "\ns3: " << s3;
@@ -87,7 +87,7 @@ TEST(string, {
 });
 
 TEST(atomic, {
-    atomic_t<s32> a(10);
+    Atomic<s32> a(10);
 
     stdio::cout() << "Initial value: " << a.load() << "\n";
     EXPECT_EQ(a.load(), 10);
@@ -145,16 +145,16 @@ TEST(atomic, {
 })
 
 TEST(thread_pipe_semaphore, {
-    core::pipe_t pipe;
-    core::semaphore_t semaphore(0); // Initial count is 0
+    core::Pipe pipe;
+    core::Semaphore semaphore(0); // Initial count is 0
 
-    string_t test_message = "Hello, Thread!";
-    string_t buffer(50, '\0');
+    String test_message = "Hello, Thread!";
+    String buffer(50, '\0');
 
     EXPECT_EQ(buffer.size(), 50);
 
     // Thread writer
-    core::thread_t writer([&pipe, &semaphore, test_message, TEST_REF_ARG]() {
+    core::Thread writer([&pipe, &semaphore, test_message, TEST_REF_ARG]() {
         stdio::cout() << "Writer thread started\n";
         u64 written = pipe.write(test_message.ptr());
         stdio::cout() << "Writer thread wrote " << written << " bytes\n";
@@ -166,7 +166,7 @@ TEST(thread_pipe_semaphore, {
     });
 
     // Thread reader
-    core::thread_t reader([&pipe, &semaphore, &buffer, TEST_REF_ARG]() {
+    core::Thread reader([&pipe, &semaphore, &buffer, TEST_REF_ARG]() {
         stdio::cout() << "Reader thread started\n";
         semaphore.wait(); // Wait for data to be ready
         s64 read_bytes = 0, n;
@@ -193,7 +193,7 @@ TEST(thread_pipe_semaphore, {
 
 
 TEST(multi_thread, {
-    vector_t<thread_t> threads;
+    Vector<Thread> threads;
 })
 
 void test_all() {

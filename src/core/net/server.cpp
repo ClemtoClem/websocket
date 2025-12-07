@@ -2,26 +2,26 @@
 
 namespace core::net {
 
-server_t::server_t() {
+Server::Server() {
 }
 
-void server_t::get(const string_t &path, handler_t handler)
+void Server::get(const String &path, Handler handler)
 {
 }
 
-void server_t::post(const string_t &path, handler_t handler)
+void Server::post(const String &path, Handler handler)
 {
 }
 
-void server_t::listen(const string_t &host, u16 port)
+void Server::listen(const String &host, u16 port)
 {
 }
 
-void server_t::on_new_connection()
+void Server::on_new_connection()
 {
 }
 
-void server_t::on_client_data(int client_fd, string_t data)
+void Server::on_client_data(int client_fd, String data)
 {
 }
 

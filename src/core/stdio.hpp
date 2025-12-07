@@ -58,7 +58,7 @@ s32 perr(const char *args);
  * @param args The string to print.
  * @return The number of characters printed.
  */
-s32 perr(const string_t &args);
+s32 perr(const String &args);
 
 /**
  * @brief Prints a message to stdout.
@@ -74,7 +74,7 @@ s32 pout(const char *args);
  * @param args The string to print.
  * @return The number of characters printed.
  */
-s32 pout(const string_t &args);
+s32 pout(const String &args);
 
 /**
  * @brief Scans input based on a format string.
@@ -208,34 +208,34 @@ s32 warn(const char *msg);
 /* --------------------------------------------------------------------- */
 
 template <LogLevel level>
-class ostream_t {
+class Ostream {
 public:
-    ostream_t() {
+    Ostream() {
         foreground(get_color());
         pout(log_prefix());
     }
 
-    ~ostream_t() {
+    ~Ostream() {
         reset();
     }
 
-    ostream_t& operator<<(char* str) {
+    Ostream& operator<<(char* str) {
         pout(str);
         return *this;
     }
 
-    ostream_t& operator<<(const char* str) {
+    Ostream& operator<<(const char* str) {
         pout(str);
         return *this;
     }
 
-    ostream_t& operator<<(const string_t& str) {
+    Ostream& operator<<(const String& str) {
         pout(str.get());
         return *this;
     }
 
     template<typename T>
-    constexpr ostream_t& operator<<(const T& value) {
+    constexpr Ostream& operator<<(const T& value) {
         char buffer[BUFFER_SIZE];
         if constexpr (type::is_integral<T>()) {
             if constexpr (type::is_unsigned<T>()) {
@@ -268,7 +268,7 @@ public:
                 // Affichage UTF-16 (en hexadécimal ou avec conversion selon ton encodage cible)
                 snprintf(buffer, BUFFER_SIZE, "U+%04x", static_cast<u16>(value));
             } elif constexpr (type::is_same<T, uchar32>() || type::is_same<T, schar32>()) {
-                string_t utf8 = string::utf32_to_utf8(static_cast<u32>(value));
+                String utf8 = string::utf32_to_utf8(static_cast<u32>(value));
                 strncpy(buffer, utf8.get(), BUFFER_SIZE);
             } else {
                 snprintf(buffer, BUFFER_SIZE, "[CHAR?] %x", value);
@@ -309,12 +309,12 @@ private:
     }
 };
 
-typedef ostream_t<LogLevel::DEBUG>  cdebug;
-typedef ostream_t<LogLevel::INFO>   cinfo;
-typedef ostream_t<LogLevel::DONE>   cdone;
-typedef ostream_t<LogLevel::WARN>   cwarn;
-typedef ostream_t<LogLevel::ERROR>  cerr;
-typedef ostream_t<LogLevel::OUT>    cout;
+typedef Ostream<LogLevel::DEBUG>  cdebug;
+typedef Ostream<LogLevel::INFO>   cinfo;
+typedef Ostream<LogLevel::DONE>   cdone;
+typedef Ostream<LogLevel::WARN>   cwarn;
+typedef Ostream<LogLevel::ERROR>  cerr;
+typedef Ostream<LogLevel::OUT>    cout;
 
 } // namespace stdio
 } // namespace core

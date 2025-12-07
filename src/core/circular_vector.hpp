@@ -11,24 +11,24 @@ namespace core {
  * @brief A class to manage circular dynamic vectors.
  */
 template<typename T>
-class circular_vector_t {
+class CircularVector {
 public:
-    circular_vector_t() noexcept;
+    CircularVector() noexcept;
 
-    explicit circular_vector_t(u64 size);
+    explicit CircularVector(u64 size);
 
-    circular_vector_t(const circular_vector_t &other);
+    CircularVector(const CircularVector &other);
 
-    ~circular_vector_t();
+    ~CircularVector();
 
     /* --------------------------------------------------------------------- */
 
     /**
      * @brief Assignment operator.
-     * @param other The circular_vector_t to copy from.
-     * @return Reference to this circular_vector_t.
+     * @param other The CircularVector to copy from.
+     * @return Reference to this CircularVector.
      */
-    circular_vector_t& operator=(const circular_vector_t& other) noexcept;
+    CircularVector& operator=(const CircularVector& other) noexcept;
 
     /**
      * @brief vector index operator.
@@ -99,15 +99,15 @@ public:
 
     /**
      * @brief Removes a value from the front of the string.
-     * @return The removed value in optional_t.
+     * @return The removed value in Optional.
      */
-    optional_t<T> pop_front() noexcept;
+    Optional<T> pop_front() noexcept;
 
     /**
      * @brief Removes a value from the back of the string.
-     * @return The removed value in optional_t.
+     * @return The removed value in Optional.
      */
-    optional_t<T> pop_back() noexcept;
+    Optional<T> pop_back() noexcept;
 
     /**
      * @brief Inserts a value at a specified index.
@@ -145,7 +145,7 @@ public:
     /* --------------------------------------------------------------------- */
 
     /**
-     * @brief Gets the C-style vector of the vector_t.
+     * @brief Gets the C-style vector of the Vector.
      * @return The C-style vector.
      */
     const T* c_arr() const noexcept;
@@ -153,15 +153,15 @@ public:
     /* --------------------------------------------------------------------- */
 
 protected:
-    struct OBJECT {
-        ptr_t<T> data_;
-        u64 length_ = 0;
-        u64 head_ = 0;   // Index of the first element
-        u64 tail_ = 0;   // Index of the last element
+    struct HOLD {
+        Pointer<T> data;
+        u64 length = 0;
+        u64 head = 0;   // Index of the first element
+        u64 tail = 0;   // Index of the last element
     };
-    ptr_t<OBJECT> obj;
+    Pointer<HOLD> hold_;
 
-    void _copy_(const circular_vector_t& other) noexcept;
+    void _copy_(const CircularVector& other) noexcept;
 };
 
 }

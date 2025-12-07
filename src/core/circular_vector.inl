@@ -1,68 +1,70 @@
+#include "circular_vector.hpp"
+
 namespace core {
 
 template<typename T>
-inline circular_vector_t<T>::circular_vector_t() noexcept {
-    obj = ptr_t<OBJECT>(new OBJECT{});
+inline CircularVector<T>::CircularVector() noexcept {
+    hold_ = Pointer<HOLD>(new HOLD{});
 }
 
 template<typename T>
-inline circular_vector_t<T>::circular_vector_t(u64 size) {
-    obj = ptr_t<OBJECT>(new OBJECT{});
-    obj->data_ = ptr_t<T>::make(size);
-    obj->length_ = size;
-    obj->head_ = obj->tail_ = 0;
-    obj->full_ = false;
+inline CircularVector<T>::CircularVector(u64 size) {
+    hold_ = Pointer<HOLD>(new HOLD{});
+    hold_->data = Pointer<T>::make(size);
+    hold_->length = size;
+    hold_->head = hold_->tail = 0;
+    hold_->full_ = false;
 }
 
 template<typename T>
-inline circular_vector_t<T>::circular_vector_t(const circular_vector_t &other) {
+inline CircularVector<T>::CircularVector(const CircularVector &other) {
     _copy_(other);
 }
 
 template<typename T>
-inline circular_vector_t<T>::~circular_vector_t() {
-    // Destruction automatique par ptr_t
+inline CircularVector<T>::~CircularVector() {
+    // Destruction automatique par Pointer
 }
 
 template<typename T>
-inline circular_vector_t<T>& circular_vector_t<T>::operator=(const circular_vector_t& other) noexcept {
+inline CircularVector<T>& CircularVector<T>::operator=(const CircularVector& other) noexcept {
     if (this != &other)
         _copy_(other);
     return *this;
 }
 
 template<typename T>
-inline T& circular_vector_t<T>::operator[](u64 i) const noexcept {
-    return obj->data_[(obj->head_ + i) % obj->length_];
+inline T& CircularVector<T>::operator[](u64 i) const noexcept {
+    return hold_->data[(hold_->head + i) % hold_->length];
 }
 
 template<typename T>
-inline u64 circular_vector_t<T>::size() const noexcept {
-    return obj->data_.size();
+inline u64 CircularVector<T>::size() const noexcept {
+    return hold_->data.size();
 }
 
 template<typename T>
-inline u64 circular_vector_t<T>::length() const noexcept {
-    if (obj->full_)
-        return obj->length_;
-    if (obj->tail_ >= obj->head_)
-        return obj->tail_ - obj->head_;
-    return obj->length_ - obj->head_ + obj->tail_;
+inline u64 CircularVector<T>::length() const noexcept {
+    if (hold_->full_)
+        return hold_->length;
+    if (hold_->tail >= hold_->head)
+        return hold_->tail - hold_->head;
+    return hold_->length - hold_->head + hold_->tail;
 }
 
 template<typename T>
-inline bool circular_vector_t<T>::empty() const noexcept {
-    return !obj->full_ && obj->head_ == obj->tail_;
+inline bool CircularVector<T>::empty() const noexcept {
+    return !hold_->full_ && hold_->head == hold_->tail;
 }
 
 template<typename T>
-inline bool circular_vector_t<T>::full() const noexcept {
-    return obj->full_;
+inline bool CircularVector<T>::full() const noexcept {
+    return hold_->full_;
 }
 
 template<typename T>
-inline void circular_vector_t<T>::resize(u64 n) noexcept {
-    circular_vector_t<T> tmp(n);
+inline void CircularVector<T>::resize(u64 n) noexcept {
+    CircularVector<T> tmp(n);
     u64 count = size();
     for (u64 i = 0; i < count && i < n; ++i)
         tmp.push_back((*this)[i]);
@@ -70,95 +72,95 @@ inline void circular_vector_t<T>::resize(u64 n) noexcept {
 }
 
 template<typename T>
-inline void circular_vector_t<T>::fill(const T& c) noexcept {
-    for (u64 i = 0; i < obj->length_; ++i)
-        obj->data_[i] = c;
-    obj->head_ = 0;
-    obj->tail_ = 0;
-    obj->full_ = true;
+inline void CircularVector<T>::fill(const T& c) noexcept {
+    for (u64 i = 0; i < hold_->length; ++i)
+        hold_->data[i] = c;
+    hold_->head = 0;
+    hold_->tail = 0;
+    hold_->full_ = true;
 }
 
 template<typename T>
-inline void circular_vector_t<T>::rotate(int positions) noexcept {
-    if (obj->length_ == 0) return;
-    obj->head_ = (obj->head_ + positions + obj->length_) % obj->length_;
-    obj->tail_ = (obj->head_ + size()) % obj->length_;
+inline void CircularVector<T>::rotate(int positions) noexcept {
+    if (hold_->length == 0) return;
+    hold_->head = (hold_->head + positions + hold_->length) % hold_->length;
+    hold_->tail = (hold_->head + size()) % hold_->length;
 }
 
 template<typename T>
-inline void circular_vector_t<T>::push_back(const T& c) noexcept {
-    obj->data_[obj->tail_] = c;
-    if (obj->full_)
-        obj->head_ = (obj->head_ + 1) % obj->length_;
-    obj->tail_ = (obj->tail_ + 1) % obj->length_;
-    obj->full_ = (obj->head_ == obj->tail_);
+inline void CircularVector<T>::push_back(const T& c) noexcept {
+    hold_->data[hold_->tail] = c;
+    if (hold_->full_)
+        hold_->head = (hold_->head + 1) % hold_->length;
+    hold_->tail = (hold_->tail + 1) % hold_->length;
+    hold_->full_ = (hold_->head == hold_->tail);
 }
 
 template<typename T>
-inline void circular_vector_t<T>::push_front(const T& c) noexcept {
-    obj->head_ = (obj->head_ + obj->length_ - 1) % obj->length_;
-    obj->data_[obj->head_] = c;
-    if (obj->full_)
-        obj->tail_ = (obj->tail_ + obj->length_ - 1) % obj->length_;
-    obj->full_ = (obj->head_ == obj->tail_);
+inline void CircularVector<T>::push_front(const T& c) noexcept {
+    hold_->head = (hold_->head + hold_->length - 1) % hold_->length;
+    hold_->data[hold_->head] = c;
+    if (hold_->full_)
+        hold_->tail = (hold_->tail + hold_->length - 1) % hold_->length;
+    hold_->full_ = (hold_->head == hold_->tail);
 }
 
 template<typename T>
-inline optional_t<T> circular_vector_t<T>::pop_back() noexcept {
-    if (empty()) return optional_t<T>();
-    obj->tail_ = (obj->tail_ + obj->length_ - 1) % obj->length_;
-    obj->full_ = false;
-    return optional_t<T>(obj->data_[obj->tail_]);
+inline Optional<T> CircularVector<T>::pop_back() noexcept {
+    if (empty()) return Optional<T>();
+    hold_->tail = (hold_->tail + hold_->length - 1) % hold_->length;
+    hold_->full_ = false;
+    return Optional<T>(hold_->data[hold_->tail]);
 }
 
 template<typename T>
-optional_t<T> circular_vector_t<T>::pop_front() noexcept {
-    if (empty()) return optional_t<T>();
-    T val = obj->data_[obj->head_];
-    obj->head_ = (obj->head_ + 1) % obj->length_;
-    obj->full_ = false;
-    return optional_t<T>(val);
+Optional<T> CircularVector<T>::pop_front() noexcept {
+    if (empty()) return Optional<T>();
+    T val = hold_->data[hold_->head];
+    hold_->head = (hold_->head + 1) % hold_->length;
+    hold_->full_ = false;
+    return Optional<T>(val);
 }
 
 template<typename T>
-void circular_vector_t<T>::insert(const u64& index, const T& value) noexcept {
-    u64 idx = (obj->head_ + index) % obj->length_;
-    obj->data_[idx] = value;
+void CircularVector<T>::insert(const u64& index, const T& value) noexcept {
+    u64 idx = (hold_->head + index) % hold_->length;
+    hold_->data[idx] = value;
 }
 
 template<typename T>
-T* circular_vector_t<T>::begin() const noexcept {
-    return &obj->data_[obj->head_];
+T* CircularVector<T>::begin() const noexcept {
+    return &hold_->data[hold_->head];
 }
 
 template<typename T>
-T* circular_vector_t<T>::end() const noexcept {
-    return &obj->data_[obj->tail_];
+T* CircularVector<T>::end() const noexcept {
+    return &hold_->data[hold_->tail];
 }
 
 template<typename T>
-T* circular_vector_t<T>::first() const noexcept {
-    return &obj->data_[0];
+T* CircularVector<T>::first() const noexcept {
+    return &hold_->data[0];
 }
 
 template<typename T>
-T* circular_vector_t<T>::last() const noexcept {
-    return &obj->data_[obj->length_ - 1];
+T* CircularVector<T>::last() const noexcept {
+    return &hold_->data[hold_->length - 1];
 }
 
 template<typename T>
-const T* circular_vector_t<T>::c_arr() const noexcept {
-    return obj->data_.get();
+const T* CircularVector<T>::c_arr() const noexcept {
+    return hold_->data.get();
 }
 
 template<typename T>
-void circular_vector_t<T>::_copy_(const circular_vector_t& other) noexcept {
-    obj = ptr_t<OBJECT>(new OBJECT{});
-    obj->data_ = other.obj->data_;
-    obj->length_ = other.obj->length_;
-    obj->head_ = other.obj->head_;
-    obj->tail_ = other.obj->tail_;
-    obj->full_ = other.obj->full_;
+void CircularVector<T>::_copy_(const CircularVector& other) noexcept {
+    hold_ = Pointer<HOLD>(new HOLD{});
+    hold_->data = other.hold_->data;
+    hold_->length = other.hold_->length;
+    hold_->head = other.hold_->head;
+    hold_->tail = other.hold_->tail;
+    hold_->full_ = other.hold_->full_;
 }
 
 } // namespace core

@@ -1,71 +1,71 @@
 namespace core {
 
     template <class V>
-    inline queue_t<V>::queue_t() : obj(new HOLD) {}
+    inline Queue<V>::Queue() : hold_(new HOLD) {}
 
     template <class V>
-    inline void queue_t<V>::push_front(const V& value) {
-        OBJECT* newNode = new OBJECT(value);
-        if (obj->size == 0) {
-            obj->first = obj->last = newNode;
+    inline void Queue<V>::push_front(const V& value) {
+        NODE* newNode = new NODE(value);
+        if (hold_->size == 0) {
+            hold_->first = hold_->last = newNode;
         } else {
-            newNode->next = obj->first;
-            obj->first->prev = newNode;
-            obj->first = newNode;
+            newNode->next = hold_->first;
+            hold_->first->prev = newNode;
+            hold_->first = newNode;
         }
-        obj->size++;
+        hold_->size++;
     }
 
     template <class V>
-    inline void queue_t<V>::push_back(const V& value) {
-        OBJECT* newNode = new OBJECT(value);
-        if (obj->size == 0) {
-            obj->first = obj->last = newNode;
+    inline void Queue<V>::push_back(const V& value) {
+        NODE* newNode = new NODE(value);
+        if (hold_->size == 0) {
+            hold_->first = hold_->last = newNode;
         } else {
-            newNode->prev = obj->last;
-            obj->last->next = newNode;
-            obj->last = newNode;
+            newNode->prev = hold_->last;
+            hold_->last->next = newNode;
+            hold_->last = newNode;
         }
-        obj->size++;
+        hold_->size++;
     }
 
     template <class V>
-    inline void queue_t<V>::pop_front() {
-        if (obj->size == 0) return;
+    inline void Queue<V>::pop_front() {
+        if (hold_->size == 0) return;
 
-        OBJECT* temp = obj->first;
-        obj->first = obj->first->next;
-        if (obj->first) {
-            obj->first->prev = nullptr;
+        NODE* temp = hold_->first;
+        hold_->first = hold_->first->next;
+        if (hold_->first) {
+            hold_->first->prev = nullptr;
         } else {
-            obj->last = nullptr;
-        }
-        delete temp;
-        obj->size--;
-    }
-
-    template <class V>
-    inline void queue_t<V>::pop_back() {
-        if (obj->size == 0) return;
-
-        OBJECT* temp = obj->last;
-        obj->last = obj->last->prev;
-        if (obj->last) {
-            obj->last->next = nullptr;
-        } else {
-            obj->first = nullptr;
+            hold_->last = nullptr;
         }
         delete temp;
-        obj->size--;
+        hold_->size--;
     }
 
     template <class V>
-    inline bool queue_t<V>::remove(u64 index) {
-        if (index >= obj->size) {
+    inline void Queue<V>::pop_back() {
+        if (hold_->size == 0) return;
+
+        NODE* temp = hold_->last;
+        hold_->last = hold_->last->prev;
+        if (hold_->last) {
+            hold_->last->next = nullptr;
+        } else {
+            hold_->first = nullptr;
+        }
+        delete temp;
+        hold_->size--;
+    }
+
+    template <class V>
+    inline bool Queue<V>::remove(u64 index) {
+        if (index >= hold_->size) {
             return false;
         }
 
-        OBJECT* current = obj->first;
+        NODE* current = hold_->first;
         for (u64 i = 0; i < index; ++i) {
             current = current->next;
         }
@@ -73,28 +73,28 @@ namespace core {
         if (current->prev) {
             current->prev->next = current->next;
         } else {
-            obj->first = current->next;
+            hold_->first = current->next;
         }
 
         if (current->next) {
             current->next->prev = current->prev;
         } else {
-            obj->last = current->prev;
+            hold_->last = current->prev;
         }
 
         delete current;
-        obj->size--;
+        hold_->size--;
         return true;
     }
 
     template <class V>
-    inline bool queue_t<V>::remove(u64 begin, u64 len) {
-        if (begin + len > obj->size) {
+    inline bool Queue<V>::remove(u64 begin, u64 len) {
+        if (begin + len > hold_->size) {
             return false;
         }
 
         for (u64 i = 0; i < len; ++i) {
-            OBJECT* current = obj->first;
+            NODE* current = hold_->first;
             for (u64 j = 0; j < begin; ++j) {
                 current = current->next;
             }
@@ -102,82 +102,82 @@ namespace core {
             if (current->prev) {
                 current->prev->next = current->next;
             } else {
-                obj->first = current->next;
+                hold_->first = current->next;
             }
 
             if (current->next) {
                 current->next->prev = current->prev;
             } else {
-                obj->last = current->prev;
+                hold_->last = current->prev;
             }
 
-            OBJECT* toDelete = current;
+            NODE* toDelete = current;
             current = current->next;
             delete toDelete;
-            obj->size--;
+            hold_->size--;
         }
         return true;
     }
 
     template <class V>
-    inline V& queue_t<V>::front(bool& success) {
-        if (obj->size == 0) {
+    inline V& Queue<V>::front(bool& success) {
+        if (hold_->size == 0) {
             success = false;
             static V defaultValue;
             return defaultValue;
         }
         success = true;
-        return obj->first->data;
+        return hold_->first->data;
     }
 
     template <class V>
-    inline V& queue_t<V>::back(bool& success) {
-        if (obj->size == 0) {
+    inline V& Queue<V>::back(bool& success) {
+        if (hold_->size == 0) {
             success = false;
             static V defaultValue;
             return defaultValue;
         }
         success = true;
-        return obj->last->data;
+        return hold_->last->data;
     }
 
     template <class V>
-    inline bool queue_t<V>::insert(u64 index, const V& value) {
-        if (index > obj->size) {
+    inline bool Queue<V>::insert(u64 index, const V& value) {
+        if (index > hold_->size) {
             return false;
         }
 
         if (index == 0) {
             push_front(value);
-        } elif (index == obj->size) {
+        } elif (index == hold_->size) {
             push_back(value);
         } else {
-            OBJECT* current = obj->first;
+            NODE* current = hold_->first;
             for (u64 i = 0; i < index - 1; ++i) {
                 current = current->next;
             }
-            OBJECT* newNode = new OBJECT(value);
+            NODE* newNode = new NODE(value);
             newNode->next = current->next;
             newNode->prev = current;
             current->next->prev = newNode;
             current->next = newNode;
-            obj->size++;
+            hold_->size++;
         }
         return true;
     }
 
     template <class V>
-    inline bool queue_t<V>::swap(u64 index1, u64 index2) {
-        if (index1 >= obj->size || index2 >= obj->size) {
+    inline bool Queue<V>::swap(u64 index1, u64 index2) {
+        if (index1 >= hold_->size || index2 >= hold_->size) {
             return false;
         }
 
-        OBJECT* node1 = obj->first;
+        NODE* node1 = hold_->first;
         for (u64 i = 0; i < index1; ++i) {
             node1 = node1->next;
         }
 
-        OBJECT* node2 = obj->first;
+        NODE* node2 = hold_->first;
         for (u64 i = 0; i < index2; ++i) {
             node2 = node2->next;
         }
@@ -189,23 +189,23 @@ namespace core {
     }
 
     template <class V>
-    inline u64 queue_t<V>::size() const {
-        return obj->size;
+    inline u64 Queue<V>::size() const {
+        return hold_->size;
     }
 
     template <class V>
-    inline bool queue_t<V>::empty() const {
-        return obj->size == 0;
+    inline bool Queue<V>::empty() const {
+        return hold_->size == 0;
     }
 
     template <class V>
-    inline queue_t<V> queue_t<V>::sub(u64 begin, u64 len) {
-        if (begin + len > obj->size) {
-            return queue_t<V>(); // Return an empty queue
+    inline Queue<V> Queue<V>::sub(u64 begin, u64 len) {
+        if (begin + len > hold_->size) {
+            return Queue<V>(); // Return an empty queue
         }
 
-        queue_t<V> subQueue;
-        OBJECT* current = obj->first;
+        Queue<V> subQueue;
+        NODE* current = hold_->first;
         for (u64 i = 0; i < begin; ++i) {
             current = current->next;
         }
@@ -219,69 +219,69 @@ namespace core {
     }
 
     template <class V>
-    inline typename queue_t<V>::OBJECT* queue_t<V>::iter_from_top() {
-        obj->active = obj->first;
-        return obj->first;
+    inline typename Queue<V>::NODE* Queue<V>::iter_from_top() {
+        hold_->active = hold_->first;
+        return hold_->first;
     }
 
     template <class V>
-    inline typename queue_t<V>::OBJECT* queue_t<V>::iter_from_back() {
-        obj->active = obj->last;
-        return obj->last;
+    inline typename Queue<V>::NODE* Queue<V>::iter_from_back() {
+        hold_->active = hold_->last;
+        return hold_->last;
     }
 
     template <class V>
-    inline typename queue_t<V>::OBJECT* queue_t<V>::next() const noexcept {
-        if (obj->active == nullptr) {
-            obj->active = obj->first;
+    inline typename Queue<V>::NODE* Queue<V>::next() const noexcept {
+        if (hold_->active == nullptr) {
+            hold_->active = hold_->first;
         } else {
-            obj->active = obj->active->next;
-            if (obj->active == nullptr) {
-                obj->active = obj->first;
+            hold_->active = hold_->active->next;
+            if (hold_->active == nullptr) {
+                hold_->active = hold_->first;
             }
         }
-        return obj->active;
+        return hold_->active;
     }
 
     template <class V>
-    inline typename queue_t<V>::OBJECT* queue_t<V>::prev() const noexcept {
-        if (obj->active == nullptr) {
-            obj->active = obj->last;
+    inline typename Queue<V>::NODE* Queue<V>::prev() const noexcept {
+        if (hold_->active == nullptr) {
+            hold_->active = hold_->last;
         } else {
-            obj->active = obj->active->prev;
-            if (obj->active == nullptr) {
-                obj->active = obj->last;
+            hold_->active = hold_->active->prev;
+            if (hold_->active == nullptr) {
+                hold_->active = hold_->last;
             }
         }
-        return obj->active;
+        return hold_->active;
     }
 
     template <class V>
-    inline optional_t<V> queue_t<V>::at(u64 index) {
-        if (index >= obj->size) {
-            return optional_t<V>();
+    inline Optional<V> Queue<V>::at(u64 index) {
+        if (index >= hold_->size) {
+            return Optional<V>();
         }
 
-        OBJECT* current = obj->first;
+        NODE* current = hold_->first;
         for (u64 i = 0; i < index; ++i) {
             current = current->next;
         }
 
-        return optional_t<V>(current->data);
+        return Optional<V>(current->data);
     }
 
     template <class V>
-    inline optional_t<V> queue_t<V>::operator[](u64 index) {
+    inline Optional<V> Queue<V>::operator[](u64 index) {
         return at(index);
     }
 
     template <class V>
-    inline typename queue_t<V>::OBJECT* queue_t<V>::get(u64 index) {
-        if (index >= obj->size) {
+    inline typename Queue<V>::NODE* Queue<V>::get(u64 index) {
+        if (index >= hold_->size) {
             return nullptr;
         }
 
-        OBJECT* current = obj->first;
+        NODE* current = hold_->first;
         for (u64 i = 0; i < index; ++i) {
             current = current->next;
         }
@@ -290,8 +290,8 @@ namespace core {
     }
 
     template <class V>
-    inline typename queue_t<V>::OBJECT* queue_t<V>::get() {
-        return obj->active;
+    inline typename Queue<V>::NODE* Queue<V>::get() {
+        return hold_->active;
     }
 
 }

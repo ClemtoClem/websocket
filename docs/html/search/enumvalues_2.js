@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['debug_0',['DEBUG',['../namespacecore_1_1stdio.html#a7fc1e17587dd34da24961add95707059ad04ef6003ed2844c990e0d0a7bb82707',1,'core::stdio']]],
-  ['done_1',['DONE',['../namespacecore_1_1stdio.html#a7fc1e17587dd34da24961add95707059a1ae31e55e0688a0e1a246d9647b82464',1,'core::stdio']]]
+  ['closed_0',['Closed',['../namespacecore_1_1net.html#a675649f95f1652e26fddff8213f9ca91a03f4a47830f97377a35321051685071e',1,'core::net']]],
+  ['connected_1',['Connected',['../namespacecore_1_1net.html#a675649f95f1652e26fddff8213f9ca91a2ec0d16e4ca169baedb9b2d50ec5c6d7',1,'core::net']]],
+  ['cyan_2',['CYAN',['../namespacecore_1_1stdio.html#a42c2759a8437a034cdb426088cebf49aaf71e47c9d49b7a29f44b4a466a58618a',1,'core::stdio']]]
 ];

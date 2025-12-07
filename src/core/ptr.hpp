@@ -13,80 +13,80 @@ namespace core {
  * @brief Smart-pointer
  */
 template<typename T>
-class ptr_t {
+class Pointer {
 public:
-    static ptr_t<T> make(const u64& size);                      // allocation
+    static Pointer<T> make(const u64& size);                      // allocation
     
-    static ptr_t<T> make(const T* raw);                         // allocation + copie d’un élément
+    static Pointer<T> make(const T* raw);                         // allocation + copie d’un élément
     
-    static ptr_t<T> make(const T* raw, const u64& size);        // allocation + copie d’un tableau
+    static Pointer<T> make(const T* raw, const u64& size);        // allocation + copie d’un tableau
     
-    static ptr_t<T> make(const u64& size, const T& value);      // allocation + remplissage
+    static Pointer<T> make(const u64& size, const T& value);      // allocation + remplissage
 
     /**
      * @brief Default constructor.
      */
-    ptr_t() noexcept;
+    Pointer() noexcept;
 
     /**
-     * @brief Constructs a ptr_t from an existing array with unknown size.
+     * @brief Constructs a Pointer from an existing array with unknown size.
      * @param raw pointer to the array.
      */
-    ptr_t(T* raw) noexcept;
+    Pointer(T* raw) noexcept;
 
     /**
-     * @brief Constructs a ptr_t from an existing array.
+     * @brief Constructs a Pointer from an existing array.
      * @param raw pointer to the array.
      * @param size The size of the array.
      */
-    ptr_t(T* raw, u64 size) noexcept;
+    Pointer(T* raw, u64 size) noexcept;
 
     /**
-     * @brief Constructs a ptr_t from an existing array.
+     * @brief Constructs a Pointer from an existing array.
      * @param raw pointer to the array.
      * @param size The size of the array.
      * @param offset The offset on the array.
      */
-    ptr_t(T* raw, u64 size, u64 offset) noexcept;
+    Pointer(T* raw, u64 size, u64 offset) noexcept;
 
     /**
      * @brief Destructor.
      */
-    virtual ~ptr_t() noexcept;
+    virtual ~Pointer() noexcept;
 
     /* --------------------------------------------------------------------- */
 
     /**
      * @brief Copy constructor.
-     * @param other The ptr_t to copy from.
+     * @param other The Pointer to copy from.
      */
-    ptr_t(const ptr_t<T> &other) noexcept;
+    Pointer(const Pointer<T> &other) noexcept;
     
     /**
      * @brief Move constructor.
-     * @param other The ptr_t to move from.
+     * @param other The Pointer to move from.
      */
-    ptr_t(ptr_t<T> &&other) noexcept;
+    Pointer(Pointer<T> &&other) noexcept;
 
     /* --------------------------------------------------------------------- */
 
     /**
      * @brief Assignment operator.
-     * @param other The ptr_t to copy from.
-     * @return Reference to this ptr_t.
+     * @param other The Pointer to copy from.
+     * @return Reference to this Pointer.
      */
-    ptr_t& operator=(const ptr_t<T> &other) noexcept;
+    Pointer& operator=(const Pointer<T> &other) noexcept;
 
     /**
      * @brief Move assignment operator.
-     * @param other The ptr_t to move from.
-     * @return Reference to this ptr_t.
+     * @param other The Pointer to move from.
+     * @return Reference to this Pointer.
      */
-    ptr_t& operator=(ptr_t<T> &&other) noexcept;
+    Pointer& operator=(Pointer<T> &&other) noexcept;
 
     /**
      * @brief Boolean conversion operator.
-     * @return True if the ptr_t has a value.
+     * @return True if the Pointer has a value.
      */
     explicit operator bool(void) const;
 
@@ -128,19 +128,19 @@ public:
      */
     T* operator()(u64 index) const noexcept;
 
-    bool operator==(const ptr_t<T>& other) const;
+    bool operator==(const Pointer<T>& other) const;
 
     bool operator==(T *raw) const;
 
-    bool operator!=(const ptr_t<T>& other) const;
+    bool operator!=(const Pointer<T>& other) const;
 
     bool operator!=(T *raw) const;
 
     /* --------------------------------------------------------------------- */
 
     /**
-     * @brief Checks if the ptr_t has a value.
-     * @return True if the ptr_t has a value.
+     * @brief Checks if the Pointer has a value.
+     * @return True if the Pointer has a value.
      */
     bool has_value() const noexcept;
 
@@ -212,12 +212,12 @@ public:
     T* begin() const noexcept;
 
     /**
-     * @brief Frees the ptr_t, decrementing the reference count.
+     * @brief Frees the Pointer, decrementing the reference count.
      */
     void free() const noexcept;
 
     /**
-     * @brief Resets the ptr_t, releasing any allocated memory.
+     * @brief Resets the Pointer, releasing any allocated memory.
      */
     void reset() noexcept;
 
@@ -247,26 +247,26 @@ public:
     void fill(const T& c) const noexcept;
     
     /**
-     * @brief Creates a copy of the ptr_t.
-     * @return A new ptr_t that is a copy of this ptr_t.
+     * @brief Creates a copy of the Pointer.
+     * @return A new Pointer that is a copy of this Pointer.
      */
-    ptr_t copy() const noexcept;
+    Pointer copy() const noexcept;
 
     /* --------------------------------------------------------------------- */
 
 private:
 
     /**
-     * @brief Copies the contents of another ptr_t.
-     * @param other The ptr_t to copy from.
+     * @brief Copies the contents of another Pointer.
+     * @param other The Pointer to copy from.
      */
-    void _copy_(const ptr_t<T>& other) noexcept;
+    void _copy_(const Pointer<T>& other) noexcept;
 
     /**
-     * @brief Moves the contents of another ptr_t.
-     * @param other The ptr_t to move from.
+     * @brief Moves the contents of another Pointer.
+     * @param other The Pointer to move from.
      */
-    void _move_(ptr_t<T>&& other) noexcept;
+    void _move_(Pointer<T>&& other) noexcept;
     
     /* --------------------------------------------------------------------- */
 

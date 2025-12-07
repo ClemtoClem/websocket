@@ -29,40 +29,40 @@ namespace core::fs {
      * @brief Opens a file in read mode.
      * @param path The path to the file.
      * @param _size The size of the buffer.
-     * @return A file_t object opened in read mode.
+     * @return A File object opened in read mode.
      */
-    file_t readable(const string_t& path, const u64& _size = CHUNK_SIZE) { return file_t(path, file_t::Mode::READ, _size); }
+    File readable(const String& path, const u64& _size = CHUNK_SIZE) { return File(path, File::Mode::READ, _size); }
 
     /**
      * @brief Opens a file in write mode.
      * @param path The path to the file.
      * @param _size The size of the buffer.
-     * @return A file_t object opened in write mode.
+     * @return A File object opened in write mode.
      */
-    file_t writable(const string_t& path, const u64& _size = CHUNK_SIZE) { return file_t(path, file_t::Mode::WRITE, _size); }
+    File writable(const String& path, const u64& _size = CHUNK_SIZE) { return File(path, File::Mode::WRITE, _size); }
 
     /* --------------------------------------------------------------------- */
 
     /**
      * @brief Opens the standard output stream.
      * @param _size The size of the buffer.
-     * @return A file_t object representing the standard output.
+     * @return A File object representing the standard output.
      */
-    file_t std_output(const u64& _size=CHUNK_SIZE) { return file_t(STDOUT_FILENO, _size); }
+    File std_output(const u64& _size=CHUNK_SIZE) { return File(STDOUT_FILENO, _size); }
 
     /**
      * @brief Opens the standard input stream.
      * @param _size The size of the buffer.
-     * @return A file_t object representing the standard input.
+     * @return A File object representing the standard input.
      */
-    file_t std_input(const u64& _size=CHUNK_SIZE) { return file_t(STDIN_FILENO, _size); }
+    File std_input(const u64& _size=CHUNK_SIZE) { return File(STDIN_FILENO, _size); }
 
     /**
      * @brief Opens the standard error stream.
      * @param _size The size of the buffer.
-     * @return A file_t object representing the standard error.
+     * @return A File object representing the standard error.
      */
-    file_t std_error(const u64& _size=CHUNK_SIZE) { return file_t(STDERR_FILENO, _size); }
+    File std_error(const u64& _size=CHUNK_SIZE) { return File(STDERR_FILENO, _size); }
 
     /* --------------------------------------------------------------------- */
 
@@ -71,7 +71,7 @@ namespace core::fs {
      * @param path The path to the file.
      * @return The last modification time of the file.
      */
-    time_t file_modification_time(const string_t& path) {
+    time_t file_modification_time(const String& path) {
         #if _KERNEL == CORE_KERNEL_WINDOWS
             WIN32_FILE_ATTRIBUTE_DATA fileData; ULARGE_INTEGER uli;
 
@@ -96,7 +96,7 @@ namespace core::fs {
      * @param path The path to the file.
      * @return The last access time of the file.
      */
-    time_t file_access_time(const string_t& path) {
+    time_t file_access_time(const String& path) {
         #if _KERNEL == CORE_KERNEL_WINDOWS
         #elif _KERNEL == CORE_KERNEL_POSIX
         struct stat fileStat; if(stat(path.data(), &fileStat) < 0) {
@@ -111,7 +111,7 @@ namespace core::fs {
      * @param path The path to the file.
      * @return The creation time of the file.
      */
-    time_t file_creation_time(const string_t& path) {
+    time_t file_creation_time(const String& path) {
         #if _KERNEL == CORE_KERNEL_WINDOWS
         #elif _KERNEL == CORE_KERNEL_POSIX
         struct stat fileStat; if(stat(path.data(), &fileStat) < 0) {
@@ -126,12 +126,12 @@ namespace core::fs {
     /**
      * @brief Reads the content of a file.
      * @param path The path to the file.
-     * @return The content of the file as a string_t.
+     * @return The content of the file as a String.
      */
-    string_t read_file(const string_t& path) {
-        string_t s;
+    String read_file(const String& path) {
+        String s;
         if(path.empty()) { return s; }
-        file_t _file(path, file_t::Mode::READ);
+        File _file(path, File::Mode::READ);
         return stream::await(_file);
     }
 
@@ -143,11 +143,11 @@ namespace core::fs {
      * @param des The destination file path.
      * @return true on success, false on failure.
      */
-    s32 copy_file(const string_t& src, const string_t& des) {
+    s32 copy_file(const String& src, const String& des) {
         if(src.empty() || des.empty()) return -1;
-        file_t _file_a (src, file_t::Mode::READ);
+        File _file_a (src, File::Mode::READ);
         if (!_file_a.is_open()) return false;
-        file_t _file_b (des, file_t::Mode::WRITE);
+        File _file_b (des, File::Mode::WRITE);
         if (!_file_b.is_open()) return false;
 
         stream::pipe(_file_a, _file_b);
@@ -162,7 +162,7 @@ namespace core::fs {
      * @param nname The new file name.
      * @return 0 on success, -1 on failure.
      */
-    s32 rename_file(const string_t& oname, const string_t& nname) {
+    s32 rename_file(const String& oname, const String& nname) {
         if(oname.empty() || nname.empty()) return -1;
         return rename(oname.get(), nname.get());
     }
@@ -175,7 +175,7 @@ namespace core::fs {
      * @param nname The new file name.
      * @return 0 on success, -1 on failure.
      */
-    s32 move_file(const string_t& oname, const string_t& nname) {
+    s32 move_file(const String& oname, const String& nname) {
         return rename_file(oname, nname);
     }
 
@@ -186,7 +186,7 @@ namespace core::fs {
      * @param path The path to the file.
      * @return 0 on success, -1 on failure.
      */
-    s32 remove_file(const string_t& path) {
+    s32 remove_file(const String& path) {
         if(path.empty()) { return -1; }
         return remove(path.get());
     }
@@ -198,9 +198,9 @@ namespace core::fs {
      * @param path The path to the file.
      * @return True if the file exists, false otherwise.
      */
-    bool exists_file(const string_t& path) {
+    bool exists_file(const String& path) {
         if (path.empty()) { return 0; }
-        file_t(path, file_t::Mode::READ);
+        File(path, File::Mode::READ);
         return file.is_open();
     }
 
@@ -211,9 +211,9 @@ namespace core::fs {
      * @param path The path to the file.
      * @return true on success, false on failure.
      */
-    bool create_file(const string_t& path) {
+    bool create_file(const String& path) {
         if(path.empty()) { return -1; }
-        file_t(path, file_t::Mode::READ_WRITE);
+        File(path, File::Mode::READ_WRITE);
         return file.is_open();
     }
 
@@ -224,8 +224,8 @@ namespace core::fs {
      * @param path The path to the file.
      * @return The size of the file.
      */
-    u64 file_size(const string_t& path) {
-        file_t file(path, file_t::Mode::READ);
+    u64 file_size(const String& path) {
+        File file(path, File::Mode::READ);
         if (!file.is_open()) return 0;
         return file.size();
     }
@@ -237,8 +237,8 @@ namespace core::fs {
      * @param path The path to the file.
      * @param data The data to write.
      */
-    bool write_file(const string_t& path, const string_t& data) {
-        file_t file(path, file_t::Mode::WRITE);
+    bool write_file(const String& path, const String& data) {
+        File file(path, File::Mode::WRITE);
         if (!file.is_open()) return false;
         file.write(data);
         return true;
@@ -251,8 +251,8 @@ namespace core::fs {
      * @param path The path to the file.
      * @param data The data to append.
      */
-    void append_file(const string_t& path, const string_t& data) {
-        file_t file(path, file_t::Mode::APPEND);
+    void append_file(const String& path, const String& data) {
+        File file(path, File::Mode::APPEND);
         if (!file.is_open()) return false;
         file.write(data);
         return true;
@@ -266,7 +266,7 @@ namespace core::fs {
      * @param nname The new folder name.
      * @return 0 on success, -1 on failure.
      */
-    s32 rename_folder(const string_t& oname, const string_t& nname) {
+    s32 rename_folder(const String& oname, const String& nname) {
         return rename_file(oname, nname);
     }
 
@@ -278,7 +278,7 @@ namespace core::fs {
      * @param nname The new folder name.
      * @return 0 on success, -1 on failure.
      */
-    s32 move_folder(const string_t& oname, const string_t& nname) {
+    s32 move_folder(const String& oname, const String& nname) {
         return rename_file(oname, nname);
     }
 
@@ -290,7 +290,7 @@ namespace core::fs {
      * @param permission The permission settings for the folder.
      * @return 0 on success, -1 on failure.
      */
-    s32 create_folder(const string_t& path, u32 permission=0777) {
+    s32 create_folder(const String& path, u32 permission=0777) {
         if(path.empty()) { return -1; }
         return mkdir(path.get(), permission);
     }
@@ -302,7 +302,7 @@ namespace core::fs {
      * @param path The path to the folder.
      * @return 0 on success, -1 on failure.
      */
-    s32 remove_folder(const string_t& path) {
+    s32 remove_folder(const String& path) {
         if(path.empty()) { return -1; }
         return rmdir(path.get());
     }
@@ -314,7 +314,7 @@ namespace core::fs {
      * @param path The path to the folder.
      * @return True if the folder exists, false otherwise.
      */
-    s32 exists_folder(const string_t& path) {
+    s32 exists_folder(const String& path) {
         if(path.empty()) { return 0; }
         DIR* dir = opendir(path.get());
         if(dir) { return closedir(dir)==0 ? 1 : 0; }
@@ -328,16 +328,16 @@ namespace core::fs {
      * @param path The path to the folder.
      * @return An array of strings representing the contents of the folder.
      */
-    array_t<string_t> read_folder(const string_t& path) {
+    Array<String> read_folder(const String& path) {
         if(path.empty()) return { 0, "" };
         DIR* dir = opendir(path.get()); struct dirent* entry;
 
-        array_t<string_t> list;
+        Array<String> list;
 
         if (dir) {
             while ((entry = readdir(dir)) != NULL) {
-                if (string_t(entry->d_name) == "..") continue;
-                if (string_t(entry->d_name) == ".") continue;
+                if (String(entry->d_name) == "..") continue;
+                if (String(entry->d_name) == ".") continue;
                 list.push(entry->d_name);
             }
             closedir(dir);
@@ -354,7 +354,7 @@ namespace core::fs {
      * @param path The path to the folder.
      * @return The size of the folder.
      */
-    s64 folder_size(const string_t& path) {
+    s64 folder_size(const String& path) {
             auto list = read_folder(path);
         return list.size();
     }
@@ -366,14 +366,14 @@ namespace core::fs {
      * @param path The path to check.
      * @return True if the path is a folder, false otherwise.
      */
-    bool is_folder(const string_t& path) { return exists_folder(path); }
+    bool is_folder(const String& path) { return exists_folder(path); }
 
     /**
      * @brief Checks if a path is a file.
      * @param path The path to check.
      * @return True if the path is a file, false otherwise.
      */
-    bool is_file(const string_t& path) { return exists_file(path); }
+    bool is_file(const String& path) { return exists_file(path); }
 
     /* --------------------------------------------------------------------- */
 
@@ -383,7 +383,7 @@ namespace core::fs {
      * @param npath The new folder path.
      * @return 0 on success, -1 on failure.
      */
-    s32 copy_folder(const string_t& opath, const string_t& npath) {
+    s32 copy_folder(const String& opath, const String& npath) {
         auto cmd = string::format("cp -R %s %s", (char*)opath, (char*)npath);
         return system(cmd.get());
     }

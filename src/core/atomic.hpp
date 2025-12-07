@@ -12,10 +12,10 @@
 namespace core {
 
 template<typename T>
-class atomic_t {
+class Atomic {
 public:
-    atomic_t() noexcept : value_(0) {}
-    atomic_t(T value) noexcept : value_(value) {}
+    Atomic() noexcept : value_(0) {}
+    Atomic(T value) noexcept : value_(value) {}
 
     T load() const noexcept;
     void store(T value) noexcept;
@@ -24,26 +24,26 @@ public:
     T fetch_add(T delta) noexcept;
     T fetch_sub(T delta) noexcept;
 
-    atomic_t operator=(const T& value) noexcept;
-    atomic_t operator=(const atomic_t& other) noexcept;
+    Atomic operator=(const T& value) noexcept;
+    Atomic operator=(const Atomic& other) noexcept;
 
-    atomic_t operator++() noexcept;
-    atomic_t operator--() noexcept;
+    Atomic operator++() noexcept;
+    Atomic operator--() noexcept;
 
-    atomic_t operator+=(const T& value) noexcept;
-    atomic_t operator+=(const atomic_t& other) noexcept;
+    Atomic operator+=(const T& value) noexcept;
+    Atomic operator+=(const Atomic& other) noexcept;
 
-    atomic_t operator-=(const T& value) noexcept;
-    atomic_t operator-=(const atomic_t& other) noexcept;
+    Atomic operator-=(const T& value) noexcept;
+    Atomic operator-=(const Atomic& other) noexcept;
 
-    atomic_t operator&=(const T& value) noexcept;
-    atomic_t operator&=(const atomic_t& other) noexcept;
+    Atomic operator&=(const T& value) noexcept;
+    Atomic operator&=(const Atomic& other) noexcept;
 
-    atomic_t operator|=(const T& value) noexcept;
-    atomic_t operator|=(const atomic_t& other) noexcept;
+    Atomic operator|=(const T& value) noexcept;
+    Atomic operator|=(const Atomic& other) noexcept;
 
-    atomic_t operator^=(const T& value) noexcept;
-    atomic_t operator^=(const atomic_t& other) noexcept;
+    Atomic operator^=(const T& value) noexcept;
+    Atomic operator^=(const Atomic& other) noexcept;
 
 private:
     volatile T value_;

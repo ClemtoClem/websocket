@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['hold_0',['HOLD',['../structcore_1_1queue__t_1_1HOLD.html',1,'core::queue_t']]]
+  ['get_5fsize_0',['get_size',['../structcore_1_1type_1_1get__size.html',1,'core::type']]]
 ];

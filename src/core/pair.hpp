@@ -10,28 +10,28 @@ namespace core {
  * @tparam Value The type of the value.
  */
 template <typename Key, typename Value>
-class pair_t {
+class Pair {
 public:
     Key first;   /**< The key. */
     Value second; /**< The value. */
 
     /**
-     * @brief Constructor for pair_t.
+     * @brief Constructor for Pair.
      * @param key The key.
      * @param value The value.
      */
-    pair_t(const Key& key, const Value& value) : first(key), second(value) {}
+    Pair(const Key& key, const Value& value) : first(key), second(value) {}
 
     /**
      * @brief Creates the Pair from another pair.
      * @param pair Another pair
      */
-    pair_t(const pair_t& other) : first(other.first), second(other.second) {}
+    Pair(const Pair& other) : first(other.first), second(other.second) {}
 
     /**
-     * @brief Default constructor for pair_t.
+     * @brief Default constructor for Pair.
      */
-    pair_t() = default;
+    Pair() = default;
 };
 
 }

@@ -1,0 +1,10 @@
+<map id="core::Pipe::operator=" name="core::Pipe::operator=">
+<area shape="rect" id="Node000001" title="Move assignment operator for Pipe." alt="" coords="5,55,165,80"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1Pipe.html#af99db701b3e8b45263ceaec46a7e8efb" title="Closes the pipe." alt="" coords="215,29,343,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="165,54,201,49,202,55,166,60"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1type.html#ace0e215671dc2f398bc4ed923c75ec09" title="Moves a value by removing its reference." alt="" coords="213,79,345,104"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="166,75,200,79,199,84,165,80"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="248,31,241,21,244,11,258,5,279,3,306,6,317,15,313,19,304,11,279,8,259,10,248,15,246,20,252,28"/>
+<area shape="rect" id="Node000004" href="$namespacecore_1_1type.html#a58c6231054ebda57e14db71cc03c1833" title=" " alt="" coords="393,79,556,104"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="345,89,380,89,380,94,345,94"/>
+</map>

@@ -1,0 +1,20 @@
+<map id="core::File::_read" name="core::File::_read">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,80,131,105"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1File.html#a5d702eb87a5b2f513caec6c96a579536" title=" " alt="" coords="179,80,311,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,90,165,90,165,95,131,95"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1File.html#aefec0966d937137a4fbc807d0485f648" title=" " alt="" coords="376,5,499,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="271,77,358,40,378,32,380,37,360,44,273,82"/>
+<area shape="rect" id="Node000004" href="$classcore_1_1File.html#afa35fa03957cf7560ad56036426c7b3b" title=" " alt="" coords="359,55,516,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="311,81,345,77,345,82,311,87"/>
+<area shape="rect" id="Node000005" href="$classcore_1_1File.html#af47fb84da30e22a5e7d5f394c57561f2" title=" " alt="" coords="363,104,512,129"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="311,98,349,103,349,108,311,104"/>
+<area shape="rect" id="Node000007" href="$classcore_1_1File.html#acdb034cc24cff25fe68c0a36af5d7273" title=" " alt="" coords="378,159,497,184"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="277,103,360,138,392,151,390,156,358,143,275,108"/>
+<area shape="rect" id="Node000006" href="$classcore_1_1File.html#a6429be09765f36fe61aeee2b0a48833b" title=" " alt="" coords="564,97,697,123"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="512,111,550,110,551,115,512,117"/>
+<area shape="rect" id="Node000008" href="$classcore_1_1File.html#a2ce309de9cd17896f75f1b0a2d46dd15" title=" " alt="" coords="573,171,688,196"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="497,172,559,176,559,182,497,178"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="602,172,596,162,599,153,611,146,631,144,654,147,664,156,661,160,652,152,631,149,613,151,603,156,601,162,607,169"/>
+<area shape="rect" id="Node000009" href="$classcore_1_1File.html#a3b90d1dbf34d86f8b0e0d68fb1a5220a" title=" " alt="" coords="745,171,857,196"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="688,181,732,181,732,186,688,186"/>
+</map>

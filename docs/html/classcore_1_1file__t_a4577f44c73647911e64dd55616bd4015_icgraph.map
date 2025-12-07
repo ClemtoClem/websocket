@@ -1,9 +1,0 @@
-<map id="core::file_t::resume" name="core::file_t::resume">
-<area shape="rect" id="Node000001" title=" " alt="" coords="373,31,520,56"/>
-<area shape="rect" id="Node000002" href="$classcore_1_1file__t.html#a04c32171d86ade81585cff0ffbaf6428" title=" " alt="" coords="198,5,322,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="360,34,322,29,322,24,360,29"/>
-<area shape="rect" id="Node000004" href="$classcore_1_1file__t.html#ac6ac3aa767daedf9bd604441a677991e" title=" " alt="" coords="195,55,325,80"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="360,57,326,62,325,56,359,52"/>
-<area shape="rect" id="Node000003" href="$classcore_1_1file__t.html#ad3492a5a20ff7ffad8ddd0fd8b0675df" title=" " alt="" coords="5,5,147,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="184,21,147,21,147,15,184,15"/>
-</map>

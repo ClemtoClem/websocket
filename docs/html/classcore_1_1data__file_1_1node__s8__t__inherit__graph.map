@@ -1,0 +1,7 @@
+<map id="core::data_file::NodeS8" name="core::data_file::NodeS8">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,167,193,192"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1data__file_1_1node__value__t.html" title=" " alt="" coords="22,79,177,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,132,102,166,97,166,97,132"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1data__file_1_1Node.html" title=" " alt="" coords="21,5,177,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="102,44,102,79,97,79,97,44"/>
+</map>

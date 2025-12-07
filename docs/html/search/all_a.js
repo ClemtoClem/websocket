@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['join_0',['join',['../classcore_1_1thread__t.html#a1850cd45620be13c1c2d097f9daba4f4',1,'core::thread_t']]]
+  ['join_0',['join',['../classcore_1_1Thread.html#a9ba3b9a5127dcfa0ee2c5f315d6a648d',1,'core::Thread']]],
+  ['joystick_2ehpp_1',['joystick.hpp',['../joystick_8hpp.html',1,'']]]
 ];

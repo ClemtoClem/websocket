@@ -15,60 +15,60 @@ namespace core {
  * @brief A class to manage dynamic vectors.
  */
 template<typename T>
-class vector_t {
+class Vector {
 public:
     /**
      * @brief Default constructor.
      */
-    vector_t() noexcept;
+    Vector() noexcept;
 
     /**
      * @brief Constructor from a single element.
      * @param element The element.
      */
-    vector_t(const T& element) noexcept;
+    Vector(const T& element) noexcept;
 
     /**
      * @brief Constructor from a pointer.
      * @param ptr The pointer.
      */
-    vector_t(const ptr_t<T>& ptr) noexcept;
+    Vector(const Pointer<T>& ptr) noexcept;
 
-    explicit vector_t(u64 size);
+    explicit Vector(u64 size);
 
     /**
      * @brief Constructor from a C-style array.
      * @param array The C-style array.
      * @param size The size of the array.
      */
-    vector_t(const T* array, u64 size) noexcept;
+    Vector(const T* array, u64 size) noexcept;
 
     /**
      * @brief Copy constructor.
-     * @param other The vector_t to copy from.
+     * @param other The Vector to copy from.
      */
-    vector_t(const vector_t &other) noexcept;
+    Vector(const Vector &other) noexcept;
 
      /**
-     * @brief Constructs a vector_t with a specified size filled with a value.
+     * @brief Constructs a Vector with a specified size filled with a value.
      * @param n The size of the vector.
      * @param value The value to fill the vector with.
      */
-    vector_t(const u64& n, const T& value) noexcept;
+    Vector(const u64& n, const T& value) noexcept;
 
     /**
      * @brief Destructor.
      */
-    ~vector_t() = default;
+    ~Vector() = default;
 
     /* --------------------------------------------------------------------- */
 
     /**
      * @brief Assignment operator.
-     * @param other The vector_t to copy from.
-     * @return Reference to this vector_t.
+     * @param other The Vector to copy from.
+     * @return Reference to this Vector.
      */
-    vector_t& operator=(const vector_t& other) noexcept;
+    Vector& operator=(const Vector& other) noexcept;
 
     /**
      * @brief Array index operator.
@@ -134,29 +134,29 @@ public:
 
     /**
      * @brief Removes a value from the front of the string.
-     * @return The removed value in optional_t.
+     * @return The removed value in Optional.
      */
-    optional_t<T> pop_front() noexcept;
+    Optional<T> pop_front() noexcept;
 
     /**
      * @brief Removes a value from the back of the string.
-     * @return The removed value in optional_t.
+     * @return The removed value in Optional.
      */
-    optional_t<T> pop_back() noexcept;
+    Optional<T> pop_back() noexcept;
 
     /**
      * @brief Equality operator.
-     * @param oth The vector_t to compare with.
-     * @return True if this vector_t is equal to the other.
+     * @param oth The Vector to compare with.
+     * @return True if this Vector is equal to the other.
      */
-    bool operator==(const vector_t& oth) const noexcept;
+    bool operator==(const Vector& oth) const noexcept;
 
     /**
      * @brief Inequality operator.
-     * @param oth The vector_t to compare with.
-     * @return True if this vector_t is not equal to the other.
+     * @param oth The Vector to compare with.
+     * @return True if this Vector is not equal to the other.
      */
-    bool operator!=(const vector_t& oth) const noexcept;
+    bool operator!=(const Vector& oth) const noexcept;
 
     /**
      * @brief Inserts a value at a specified index.
@@ -193,7 +193,7 @@ public:
     /* --------------------------------------------------------------------- */
 
     /**
-     * @brief Gets the C-style vector of the vector_t.
+     * @brief Gets the C-style vector of the Vector.
      * @return The C-style array.
      */
     const T* get() const noexcept;
@@ -202,18 +202,18 @@ public:
      * @brief Gets the pointer to the array.
      * @return The pointer.
      */
-    ptr_t<T>& ptr() const noexcept;
+    Pointer<T>& ptr() const noexcept;
 
     /* --------------------------------------------------------------------- */
 
 protected:
-    struct OBJECT {
-        ptr_t<T> data_;
-        u64 length_ = 0;
+    struct HOLD {
+        Pointer<T> data;
+        u64 length = 0;
     };
-    ptr_t<OBJECT> obj;
+    Pointer<HOLD> hold_;
 
-    void _copy_(const vector_t& other) noexcept;
+    void _copy_(const Vector& other) noexcept;
 };
 
 }

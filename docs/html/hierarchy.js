@@ -11,14 +11,17 @@ var hierarchy =
     [ "core::type::add_pointer< T >", "structcore_1_1type_1_1add__pointer.html", null ],
     [ "core::type::add_rvalue_reference< T >", "structcore_1_1type_1_1add__rvalue__reference.html", null ],
     [ "core::type::add_volatile< T >", "structcore_1_1type_1_1add__volatile.html", null ],
-    [ "core::array_t< T >", "classcore_1_1array__t.html", null ],
-    [ "core::atomic_t< T >", "classcore_1_1atomic__t.html", null ],
-    [ "core::atomic_t< u32 >", "classcore_1_1atomic__t.html", null ],
-    [ "core::circular_vector_t< T >", "classcore_1_1circular__vector__t.html", null ],
+    [ "core::Array< T >", "classcore_1_1Array.html", null ],
+    [ "core::Atomic< T >", "classcore_1_1Atomic.html", null ],
+    [ "core::Atomic< u32 >", "classcore_1_1Atomic.html", null ],
+    [ "core::CircularVector< T >", "classcore_1_1CircularVector.html", null ],
+    [ "core::net::Client", "classcore_1_1net_1_1Client.html", null ],
     [ "core::type::conditional< B, T, F >", "structcore_1_1type_1_1conditional.html", null ],
     [ "core::type::conditional< false, T, F >", "structcore_1_1type_1_1conditional_3_01false_00_01T_00_01F_01_4.html", null ],
+    [ "core::system::Device", "classcore_1_1system_1_1Device.html", null ],
     [ "core::type::enable_if< B, T >", "structcore_1_1type_1_1enable__if.html", null ],
     [ "core::type::enable_if< true, T >", "structcore_1_1type_1_1enable__if_3_01true_00_01T_01_4.html", null ],
+    [ "core::EventLoop", "classcore_1_1EventLoop.html", null ],
     [ "core::type::false_type", "structcore_1_1type_1_1false__type.html", [
       [ "core::type::is_array_t< T >", "structcore_1_1type_1_1is__array__t.html", null ],
       [ "core::type::is_character_t< T >", "structcore_1_1type_1_1is__character__t.html", null ],
@@ -38,12 +41,18 @@ var hierarchy =
       [ "core::type::is_void_t< T >", "structcore_1_1type_1_1is__void__t.html", null ],
       [ "core::type::is_volatile_t< T >", "structcore_1_1type_1_1is__volatile__t.html", null ]
     ] ],
-    [ "core::file_t", "classcore_1_1file__t.html", null ],
-    [ "core::function_t< V, T >", "classcore_1_1function__t.html", null ],
-    [ "core::function_t< void >", "classcore_1_1function__t.html", null ],
+    [ "core::File", "classcore_1_1File.html", null ],
+    [ "core::Function< Signature >", "classcore_1_1Function.html", null ],
+    [ "core::Function< V(T...)>", "classcore_1_1Function_3_01V_07T_8_8_8_08_4.html", null ],
+    [ "core::Function< void()>", "classcore_1_1Function.html", null ],
+    [ "core::Function< void(core::String)>", "classcore_1_1Function.html", null ],
+    [ "core::Function< void(int_error_code)>", "classcore_1_1Function.html", null ],
     [ "core::type::get_size< Ts >", "structcore_1_1type_1_1get__size.html", null ],
-    [ "core::queue_t< V >::HOLD", "structcore_1_1queue__t_1_1HOLD.html", null ],
+    [ "core::Queue< V >::HOLD", "structcore_1_1Queue_1_1HOLD.html", null ],
     [ "core::type::integral_constant< T, v >", "structcore_1_1type_1_1integral__constant.html", null ],
+    [ "core::IOHandle", "classcore_1_1IOHandle.html", [
+      [ "core::net::TCPSocket", "classcore_1_1net_1_1TCPSocket.html", null ]
+    ] ],
     [ "core::type::is_abstract_t< T >", "structcore_1_1type_1_1is__abstract__t.html", null ],
     [ "is_array", "structis__array.html", null ],
     [ "is_array< T[]>", "structis__array_3_01T_0f_0e_4.html", null ],
@@ -93,31 +102,79 @@ var hierarchy =
     [ "core::type::make_unsigned< s32 >", "structcore_1_1type_1_1make__unsigned_3_01s32_01_4.html", null ],
     [ "core::type::make_unsigned< s64 >", "structcore_1_1type_1_1make__unsigned_3_01s64_01_4.html", null ],
     [ "core::type::make_unsigned< s8 >", "structcore_1_1type_1_1make__unsigned_3_01s8_01_4.html", null ],
-    [ "core::map_t< Key, Value >", "classcore_1_1map__t.html", null ],
+    [ "core::Map< Key, Value >", "classcore_1_1Map.html", null ],
+    [ "core::Map< core::String, core::Function >", "classcore_1_1Map.html", null ],
+    [ "core::Map< core::String, core::Pointer< core::data_file::Node > >", "classcore_1_1Map.html", null ],
+    [ "core::Map< String, String >", "classcore_1_1Map.html", null ],
     [ "core::type::max< T1, T2, Ts >", "structcore_1_1type_1_1max.html", null ],
     [ "core::type::max< T1, T2 >", "structcore_1_1type_1_1max_3_01T1_00_01T2_01_4.html", null ],
     [ "core::type::min< T1, T2, Ts >", "structcore_1_1type_1_1min.html", null ],
     [ "core::type::min< T1, T2 >", "structcore_1_1type_1_1min_3_01T1_00_01T2_01_4.html", null ],
-    [ "mutex_t", "classmutex__t.html", null ],
-    [ "core::circular_vector_t< T >::OBJECT", "structcore_1_1circular__vector__t_1_1NODE.html", null ],
-    [ "core::file_t::OBJECT", "structcore_1_1file__t_1_1NODE.html", null ],
-    [ "core::queue_t< V >::OBJECT", "classcore_1_1queue__t_1_1NODE.html", null ],
-    [ "core::vector_t< T >::OBJECT", "structcore_1_1vector__t_1_1NODE.html", null ],
-    [ "core::optional_t< T >", "classcore_1_1optional__t.html", null ],
-    [ "core::stdio::ostream_t< level >", "classcore_1_1stdio_1_1ostream__t.html", null ],
+    [ "core::monitored_handle_t", "structcore_1_1monitored__handle__t.html", null ],
+    [ "Mutex", "classMutex.html", null ],
+    [ "core::data_file::Node", "classcore_1_1data__file_1_1Node.html", [
+      [ "core::data_file::NodeValue< bool >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeBool", "classcore_1_1data__file_1_1NodeBool.html", null ]
+      ] ],
+      [ "core::data_file::NodeValue< f32 >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeF32", "classcore_1_1data__file_1_1NodeF32.html", null ]
+      ] ],
+      [ "core::data_file::NodeValue< f64 >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeF64", "classcore_1_1data__file_1_1NodeF64.html", null ]
+      ] ],
+      [ "core::data_file::NodeValue< String >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeF64", "classcore_1_1data__file_1_1NodeF64.html", null ]
+      ] ],
+      [ "core::data_file::NodeValue< s16 >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeS16", "classcore_1_1data__file_1_1NodeS16.html", null ]
+      ] ],
+      [ "core::data_file::NodeValue< s32 >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeS32", "classcore_1_1data__file_1_1NodeS32.html", null ]
+      ] ],
+      [ "core::data_file::NodeValue< s64 >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeS64", "classcore_1_1data__file_1_1NodeS64.html", null ]
+      ] ],
+      [ "core::data_file::NodeValue< s8 >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeS8", "classcore_1_1data__file_1_1NodeS8.html", null ]
+      ] ],
+      [ "core::data_file::NodeValue< u16 >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeU16", "classcore_1_1data__file_1_1NodeU16.html", null ]
+      ] ],
+      [ "core::data_file::NodeValue< u32 >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeU32", "classcore_1_1data__file_1_1NodeU32.html", null ]
+      ] ],
+      [ "core::data_file::NodeValue< u64 >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeU64", "classcore_1_1data__file_1_1NodeU64.html", null ]
+      ] ],
+      [ "core::data_file::NodeValue< u8 >", "classcore_1_1data__file_1_1NodeValue.html", [
+        [ "core::data_file::NodeU8", "classcore_1_1data__file_1_1NodeU8.html", null ]
+      ] ],
+      [ "core::data_file::NodeNone", "classcore_1_1data__file_1_1NodeNone.html", null ],
+      [ "core::data_file::NodeValue< T >", "classcore_1_1data__file_1_1NodeValue.html", null ]
+    ] ],
+    [ "core::CircularVector< T >::HOLD", "structcore_1_1CircularVector_1_1OBJECT.html", null ],
+    [ "core::data_file::Node::HOLD", "structcore_1_1data__file_1_1Node_1_1OBJECT.html", null ],
+    [ "core::File::HOLD", "structcore_1_1File_1_1OBJECT.html", null ],
+    [ "core::Map< Key, Value >::HOLD", "structcore_1_1Map_1_1OBJECT.html", null ],
+    [ "core::Queue< V >::HOLD", "classcore_1_1Queue_1_1OBJECT.html", null ],
+    [ "core::Vector< T >::HOLD", "structcore_1_1Vector_1_1OBJECT.html", null ],
+    [ "core::Optional< T >", "classcore_1_1Optional.html", null ],
+    [ "core::stdio::Ostream< level >", "classcore_1_1stdio_1_1Ostream.html", null ],
+    [ "core::Pair< Key, Value >", "classcore_1_1Pair.html", null ],
     [ "core::type::pair< T1, T2 >", "structcore_1_1type_1_1pair.html", null ],
-    [ "core::pair_t< Key, Value >", "classcore_1_1pair__t.html", null ],
-    [ "core::pipe_t", "classcore_1_1pipe__t.html", null ],
-    [ "core::ptr_t< T >", "classcore_1_1ptr__t.html", null ],
-    [ "core::ptr_t< char >", "classcore_1_1ptr__t.html", null ],
-    [ "core::ptr_t< core::circular_vector_t::OBJECT >", "classcore_1_1ptr__t.html", null ],
-    [ "core::ptr_t< core::file_t::OBJECT >", "classcore_1_1ptr__t.html", null ],
-    [ "core::ptr_t< core::queue_t::HOLD >", "classcore_1_1ptr__t.html", null ],
-    [ "core::ptr_t< core::vector_t::OBJECT >", "classcore_1_1ptr__t.html", null ],
-    [ "core::ptr_t< func_base >", "classcore_1_1ptr__t.html", null ],
-    [ "core::ptr_t< OBJECT >", "classcore_1_1ptr__t.html", null ],
-    [ "core::queue_t< V >", "classcore_1_1queue__t.html", null ],
-    [ "core::queue_t< core::pair_t< Key, Value > >", "classcore_1_1queue__t.html", null ],
+    [ "core::Pipe", "classcore_1_1Pipe.html", null ],
+    [ "core::Pointer< T >", "classcore_1_1Pointer.html", null ],
+    [ "core::Pointer< char >", "classcore_1_1Pointer.html", null ],
+    [ "core::Pointer< core::CircularVector::HOLD >", "classcore_1_1Pointer.html", null ],
+    [ "core::Pointer< core::data_file::Node >", "classcore_1_1Pointer.html", null ],
+    [ "core::Pointer< core::data_file::Node::HOLD >", "classcore_1_1Pointer.html", null ],
+    [ "core::Pointer< core::File::HOLD >", "classcore_1_1Pointer.html", null ],
+    [ "core::Pointer< core::Map::HOLD >", "classcore_1_1Pointer.html", null ],
+    [ "core::Pointer< core::Queue::HOLD >", "classcore_1_1Pointer.html", null ],
+    [ "core::Pointer< core::Vector::HOLD >", "classcore_1_1Pointer.html", null ],
+    [ "core::Pointer< func_base >", "classcore_1_1Pointer.html", null ],
+    [ "core::Queue< V >", "classcore_1_1Queue.html", null ],
+    [ "core::Queue< core::Pair< Key, Value > >", "classcore_1_1Queue.html", null ],
     [ "core::type::remove_const< T >", "structcore_1_1type_1_1remove__const.html", null ],
     [ "core::type::remove_const< const T >", "structcore_1_1type_1_1remove__const_3_01const_01T_01_4.html", null ],
     [ "core::type::remove_cv< T >", "structcore_1_1type_1_1remove__cv.html", null ],
@@ -134,8 +191,12 @@ var hierarchy =
     [ "core::type::remove_reference< T && >", "structcore_1_1type_1_1remove__reference_3_01T_01_6_6_01_4.html", null ],
     [ "core::type::remove_volatile< T >", "structcore_1_1type_1_1remove__volatile.html", null ],
     [ "core::type::remove_volatile< volatile T >", "structcore_1_1type_1_1remove__volatile_3_01volatile_01T_01_4.html", null ],
-    [ "core::semaphore_t", "classcore_1_1semaphore__t.html", null ],
-    [ "core::thread_t", "classcore_1_1thread__t.html", null ],
+    [ "core::net::request_t", "classcore_1_1net_1_1request__t.html", null ],
+    [ "core::net::Response", "classcore_1_1net_1_1Response.html", null ],
+    [ "core::net::Router", "classcore_1_1net_1_1Router.html", null ],
+    [ "core::Semaphore", "classcore_1_1Semaphore.html", null ],
+    [ "core::net::Server", "classcore_1_1net_1_1Server.html", null ],
+    [ "core::Thread", "classcore_1_1Thread.html", null ],
     [ "core::type::true_type", "structcore_1_1type_1_1true__type.html", [
       [ "core::type::is_array_t< T[N]>", "structcore_1_1type_1_1is__array__t_3_01T_0fN_0e_4.html", null ],
       [ "core::type::is_array_t< T[]>", "structcore_1_1type_1_1is__array__t_3_01T_0f_0e_4.html", null ],
@@ -186,8 +247,8 @@ var hierarchy =
       [ "core::type::is_void_t< volatile void >", "structcore_1_1type_1_1is__void__t_3_01volatile_01void_01_4.html", null ],
       [ "core::type::is_volatile_t< volatile T >", "structcore_1_1type_1_1is__volatile__t_3_01volatile_01T_01_4.html", null ]
     ] ],
-    [ "core::vector_t< T >", "classcore_1_1vector__t.html", null ],
-    [ "core::vector_t< char >", "classcore_1_1vector__t.html", [
-      [ "core::string_t", "classcore_1_1string__t.html", null ]
+    [ "core::Vector< T >", "classcore_1_1Vector.html", null ],
+    [ "core::Vector< char >", "classcore_1_1Vector.html", [
+      [ "core::String", "classcore_1_1String.html", null ]
     ] ]
 ];

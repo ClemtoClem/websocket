@@ -1,0 +1,7 @@
+<map id="core::stdio::Ostream::operator&lt;&lt;" name="core::stdio::Ostream::operator&lt;&lt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,23,160,63"/>
+<area shape="rect" id="Node000002" href="$classcore_1_1String.html#abc3060868da8681fe77d613dc175b0b7" title="Gets the C&#45;style string." alt="" coords="209,5,334,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,30,195,26,195,31,161,36"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1stdio.html#ac69e54780abba78416762c48cb4f97ee" title="Prints a message to stdout." alt="" coords="208,55,335,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="161,51,195,55,194,60,160,56"/>
+</map>

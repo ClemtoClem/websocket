@@ -15,16 +15,16 @@ namespace core {
 
 // Structure pour lier un handle à ses callbacks
 struct monitored_handle_t {
-    io_handle_t* handle;
-    function_t<void()> on_readable;
-    function_t<void()> on_writable;
+    IOHandle* handle;
+    Function<void()> on_readable;
+    Function<void()> on_writable;
 };
 
 // Map pour lier un file descriptor (int) à sa structure
-static map_t<int, monitored_handle_t> handle_map;
+static Map<int, monitored_handle_t> handle_map;
 static int poll_fd = -1; // Le descripteur epoll/kqueue
 
-event_loop_t::event_loop_t() {
+EventLoop::EventLoop() {
 #if _POLL == CORE_POLL_EPOLL
     poll_fd = epoll_create1(0);
     if (poll_fd == -1) {
@@ -34,16 +34,16 @@ event_loop_t::event_loop_t() {
     // ... implémentation pour kqueue, IOCP, etc.
 }
 
-event_loop_t::~event_loop_t() {
+EventLoop::~EventLoop() {
 #if _POLL == CORE_POLL_EPOLL
     if (poll_fd != -1) ::close(poll_fd);
 #endif
 }
 
-void event_loop_t::register_handle(
-    io_handle_t* handle, 
-    function_t<void()> on_readable,
-    function_t<void()> on_writable
+void EventLoop::register_handle(
+    IOHandle* handle, 
+    Function<void()> on_readable,
+    Function<void()> on_writable
 ) {
     int fd = handle->get_fd();
     monitored_handle_t info = {handle, on_readable, on_writable};
@@ -60,7 +60,7 @@ void event_loop_t::register_handle(
     // ... implémentation pour kqueue, IOCP, etc.
 }
 
-void event_loop_t::unregister_handle(io_handle_t* handle) {
+void EventLoop::unregister_handle(IOHandle* handle) {
     int fd = handle->get_fd();
 #if _POLL == CORE_POLL_EPOLL
     if (epoll_ctl(poll_fd, EPOLL_CTL_DEL, fd, nullptr) == -1) {
@@ -70,7 +70,7 @@ void event_loop_t::unregister_handle(io_handle_t* handle) {
     handle_map.remove(fd);
 }
 
-void event_loop_t::run() {
+void EventLoop::run() {
     // La boucle principale
 #if _POLL == CORE_POLL_EPOLL
     const int MAX_EVENTS = 128;
@@ -104,7 +104,7 @@ void event_loop_t::run() {
 
 // poll() serait similaire à run(), mais avec un timeout de 0
 // à epoll_wait() pour être non-bloquant.
-void event_loop_t::poll() {// La boucle principale
+void EventLoop::poll() {// La boucle principale
 #if _POLL == CORE_POLL_EPOLL
     const int MAX_EVENTS = 128;
     struct epoll_event events[MAX_EVENTS];

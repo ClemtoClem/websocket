@@ -1,15 +1,15 @@
 <map id="min" name="min">
-<area shape="rect" id="Node000001" title="Returns the minimum of two values." alt="" coords="328,111,375,136"/>
-<area shape="poly" id="edge7_Node000001_Node000001" title=" " alt="" coords="378,100,370,93,351,90,336,92,327,96,326,102,330,110,326,112,320,103,323,93,334,87,351,84,372,88,381,96"/>
-<area shape="rect" id="Node000002" href="$coroutine_8hpp.html#a2224bfb5648e59be0be333eeb29af798" title="Clamps a value between a minimum and a maximum." alt="" coords="5,50,68,75"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="338,100,315,60,299,42,279,27,236,11,201,9,163,16,117,28,86,38,59,52,57,47,84,33,115,22,162,11,200,4,238,6,281,23,302,38,319,57,342,97"/>
-<area shape="rect" id="Node000003" href="$namespacecore_1_1mem.html#a972e6d92260d49f95c97160a4fbebd69" title="Compares the integrity of bytes of the block of memory pointed by ptr1 to the block of memory pointed..." alt="" coords="134,38,262,63"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="323,105,279,77,250,65,252,61,281,72,326,100"/>
-<area shape="rect" id="Node000004" href="$coroutine_8hpp.html#a7e38f853f3323ee20f96273b6dc57c4f" title="Returns the maximum of two values." alt="" coords="173,111,223,136"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="314,134,224,133,224,128,314,129"/>
-<area shape="rect" id="Node000005" href="$classcore_1_1string__t.html#a346c8467a683d835c287360764f23bbb" title="Copy constructor." alt="" coords="116,160,280,186"/>
-<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="316,138,281,150,241,163,240,158,279,145,314,133"/>
-<area shape="poly" id="edge6_Node000004_Node000001" title=" " alt="" coords="237,113,328,114,328,120,237,118"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="159,112,67,77,69,72,161,107"/>
-<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="224,100,217,93,198,90,182,92,174,96,172,102,177,110,172,112,167,103,170,93,180,87,198,84,219,88,228,96"/>
+<area shape="rect" id="Node000001" title="Returns the minimum of two values." alt="" coords="307,108,353,134"/>
+<area shape="poly" id="edge7_Node000001_Node000001" title=" " alt="" coords="354,98,347,90,330,87,315,89,308,94,306,99,311,107,306,110,301,100,304,90,314,84,330,82,350,85,358,94"/>
+<area shape="rect" id="Node000002" href="$coroutine_8hpp.html#a2224bfb5648e59be0be333eeb29af798" title="Clamps a value between a minimum and a maximum." alt="" coords="5,47,68,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="317,97,294,58,277,39,257,25,221,11,190,9,117,25,86,36,59,49,57,45,84,31,115,20,189,4,222,6,260,20,281,35,298,54,321,95"/>
+<area shape="rect" id="Node000003" href="$namespacecore_1_1mem.html#a473e71ab14d41dff93ca0ed0c5aa9b55" title="Compares the integrity of bytes of the block of memory pointed by ptr1 to the block of memory pointed..." alt="" coords="123,35,251,60"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="301,102,257,74,231,63,233,58,260,69,304,98"/>
+<area shape="rect" id="Node000004" href="$coroutine_8hpp.html#a7e38f853f3323ee20f96273b6dc57c4f" title="Returns the maximum of two values." alt="" coords="162,108,213,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="293,132,213,131,213,125,293,126"/>
+<area shape="rect" id="Node000005" href="$classcore_1_1String.html#a295389a573b27860c0a4047b8daa85ff" title="Copy constructor." alt="" coords="116,158,259,183"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="294,136,226,160,224,155,292,131"/>
+<area shape="poly" id="edge6_Node000004_Node000001" title=" " alt="" coords="226,110,306,112,306,117,226,116"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="148,108,67,75,69,70,150,103"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="212,98,204,90,187,87,173,89,165,94,164,99,168,107,163,110,158,100,161,90,171,84,187,82,207,85,215,94"/>
 </map>

@@ -2,7 +2,7 @@
 
 /* ========================================================================= */
 
-mutex_t::mutex_t(bool isRecursive) {
+Mutex::Mutex(bool isRecursive) {
 #if _KERNEL == CORE_KERNEL_POSIX
 	pthread_mutexattr_t attr;
 	pthread_mutexattr_init(&attr);
@@ -14,7 +14,7 @@ mutex_t::mutex_t(bool isRecursive) {
 #endif
 }
 
-mutex_t::~mutex_t() {
+Mutex::~Mutex() {
 #if _KERNEL == CORE_KERNEL_POSIX
     pthread_mutex_destroy(&mutex_);
 #elif _KERNEL == CORE_KERNEL_WINDOWS
@@ -22,7 +22,7 @@ mutex_t::~mutex_t() {
 #endif
 }
 
-bool mutex_t::lock() {
+bool Mutex::lock() {
 #if _KERNEL == CORE_KERNEL_POSIX
     return (pthread_mutex_lock(&mutex_) == 0);
 #elif _KERNEL == CORE_KERNEL_WINDOWS
@@ -30,7 +30,7 @@ bool mutex_t::lock() {
 #endif
 }
 
-bool mutex_t::try_lock() {
+bool Mutex::try_lock() {
 #if _KERNEL == CORE_KERNEL_POSIX
     return (pthread_mutex_trylock(&mutex_) == 0);
 #elif _KERNEL == CORE_KERNEL_WINDOWS
@@ -38,7 +38,7 @@ bool mutex_t::try_lock() {
 #endif
 }
 
-bool mutex_t::unlock() {
+bool Mutex::unlock() {
 #if _KERNEL == CORE_KERNEL_POSIX
     return (pthread_mutex_unlock(&mutex_) == 0);
 #elif _KERNEL == CORE_KERNEL_WINDOWS
